@@ -27,7 +27,7 @@
   }
 
   const word = document.querySelector(".word [data-scramble]");
-  const mission = document.querySelector(".mission [data-scramble]");
+  const missions = [...document.querySelectorAll(".mission [data-scramble]")];
   const labels = [...document.querySelectorAll(".label[data-scramble], h2[data-scramble], .unify [data-scramble]")];
   const rootLabel = document.querySelector(".node.root .label");
   const leafLabels = [...document.querySelectorAll(".leaves .label")];
@@ -35,7 +35,7 @@
 
   root.classList.add("booted");
   if (word) setTimeout(() => scramble(word, 1100), 900);
-  if (mission) setTimeout(() => scramble(mission, 1000), 1200);
+  missions.forEach((el, i) => setTimeout(() => scramble(el, 1000), 1200 + i * 160));
   if (rootLabel) setTimeout(() => scramble(rootLabel, 900), 1500);
   if (unify) setTimeout(() => scramble(unify, 900), 1500);
   leafLabels.forEach((el, i) => setTimeout(() => scramble(el, 800), 2300 + i * 120));
@@ -133,7 +133,7 @@
     mark.addEventListener("pointerenter", () => burst(false));
   }
 
-  // Wires: repair network to physics and AI, signals running both ways.
+  // Wires: repair network to fundamental physics and AGI, signals running both ways.
   const tree = document.getElementById("tree");
   const wires = document.getElementById("wires");
   // The wires start under the root: the line that names the common idea, or the root label's node.

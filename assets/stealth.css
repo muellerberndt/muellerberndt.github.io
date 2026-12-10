@@ -115,6 +115,7 @@ a:focus-visible { outline: 1px dashed var(--glow); outline-offset: 6px; }
   text-wrap: balance;
   color: var(--dim);
 }
+.mission > span { display: block; }
 
 /* The hierarchy */
 .tree {
@@ -263,6 +264,10 @@ a:focus-visible { outline: 1px dashed var(--glow); outline-offset: 6px; }
   .research .wires { display: none; }
   .research .leaves { grid-template-columns: minmax(0, 1fr); gap: 48px; margin-top: 56px; }
   .leaf { padding: 40px 18px 24px; }
+}
+/* Two narrow boxes side by side: tighter label spacing so FUNDAMENTAL PHYSICS fits */
+@media (min-width: 641px) and (max-width: 780px) {
+  .leaf > .label { letter-spacing: .2em; padding-right: calc(14px - .2em); }
 }
 
 /* Discreet link under the tree */
