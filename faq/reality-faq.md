@@ -703,7 +703,7 @@ Link: https://floatingpragma.ai/faq/#twin-paradox. Read more: [Chapter 17: Why I
 
 ### What is space?
 
-Space is a pattern in a tally of comparisons, with no container underneath it. Observers meet at shared boundaries, and distance is how many comparisons separate two of them. Each piece of the world has twelve readings, one per port, and repair splits them into bands that fade at different rates, and only the slowest band lasts long enough for two observers to compare a position in it. That band has three directions. An observer's position is six whole numbers, one per pair of opposite ports, each counting comparisons out through one port less those in through its opposite. Those points crowd in everywhere, and filling in their limits, as the real numbers fill the gaps between fractions, gives smooth continuous space. The only geometry put in was a list of which port is wired to which.
+In OPH, space is the geometry observers reconstruct by comparing their records. In the Reciprocal Seam simulation, one observer sent a pulse and heard a reply ten ticks later. A local echo took two ticks. Subtracting those two ticks and halving the rest gave a distance of four units. When the distant observer waited three extra ticks before replying, the sender counted thirteen and recovered the same distance. Switching off the reply removed the echo. The same rule gave consistent distances between all 27 marked stations on this small sphere. A unit measures how far the first detectable response travels between neighboring ports on the specified clock. The book also describes how counters on six pairs of opposite ports can be projected into three dimensions. Connecting the measured optical distances to a smooth three-dimensional geometry is a further test.
 
 Figure: Each pair of opposite ports gives one counter: comparisons out through one port less those in through the other. Six whole numbers fix a point in the three-direction slow band, one step per comparison along an axis. Such points crowd in everywhere, and filling in their limits gives continuous space.
 
@@ -714,6 +714,8 @@ $N^{\text{out}}_{k}$ counts comparisons completed out through port $k$, $N^{\tex
 $$ \cos\theta_{ij} \in \left\{ 1,\ \tfrac{1}{\sqrt{5}},\ -\tfrac{1}{\sqrt{5}},\ -1 \right\} $$
 
 The angles between the ports' shadows in the slow band, for a port with itself, with a neighbour across a seam, two seams away, and opposite. The table has rank 3. Since $\sqrt{5}$ is irrational, distinct tallies land on distinct points.
+
+Sources: [The clock and signal experiment at 27 face ports](https://floatingpragma.ai/experiments/reciprocal-seam-row-21.html)
 
 Link: https://floatingpragma.ai/faq/#what-is-space. Read more: [Chapter 15: Why Does Space Have Three Directions?](https://oph-book.floatingpragma.ai/chapter/chapter-15), [Chapter 12: Why Is the World Made of Relations and Not of Things?](https://oph-book.floatingpragma.ai/chapter/chapter-12), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
@@ -1510,7 +1512,9 @@ Link: https://floatingpragma.ai/faq/#what-is-everything-made-of. Read more: [Cha
 
 ### What is mass?
 
-Mass, on OPH's reading, is a standing cost, the upkeep a pattern demands to stay in one piece while its records go nowhere. In 1834 John Scott Russell chased a heap of water along a Scottish canal. The water kept changing and the shape traveled. A particle is a pattern of that kind, a knot in how records pass from patch to patch, and repair, the step where neighbors settle a disagreement, works on it at every event without flattening it. The proposal is that a balance reads that bill divided by the square of the speed of light. In a proton the three quarks account for about one percent of the mass, and the rest is upkeep. Matching this upkeep to measured rest mass and to gravity's source is still open. If one entry sets both how hard a thing is to push and how strongly it bends the geometry, those two masses agree, and equivalence tests at one part in 10¹⁵ are the bar it has to clear.
+Rest mass tells you how much energy a body has in its own rest frame. OPH proposes that maintaining a stable pattern of records costs energy. How could observers weigh the pattern? In a laboratory, light scattered through a measured angle loses energy to an electron. The angle and the energy loss let observers infer the electron’s rest mass. In the Reciprocal Seam simulation, observers sent a field pulse toward a charge they could identify. A distant detector registered extra energy. Reversing the pulse reversed that excess. Relative to a silent trial, the average gain was three field-energy units for the charge, its neutral partner and an empty instrument. Doubling the pulse amplitude gave twelve units in all three cases. The excess came from interference with a field produced when the charge formed. Weighing this charge by scattering still requires a measured transfer of energy and momentum to the same target.
+
+Sources: [Laboratory scattering and the simulated pulse control](https://floatingpragma.ai/experiments/reciprocal-seam-row-2.html)
 
 Link: https://floatingpragma.ai/faq/#what-is-mass. Read more: [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 18: Why Does Anything Have Energy?](https://oph-book.floatingpragma.ai/chapter/chapter-18), [Chapter 32: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28).
 
