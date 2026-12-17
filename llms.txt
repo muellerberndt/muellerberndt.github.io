@@ -2,7 +2,7 @@
 
 > OPH is a rigorous, consistent and complete description of the unified, self-creating computational Universe we inhabit.
 
-OPH stands for Observer Patch Holography. Finite observers keep records, compare them where their views overlap and repair their disagreements; public facts are the records that survive. In the Collider's Holographic World, observers on the reciprocal seam law record charges of -1, 0 and +1/3, three colours, the weak doublet and pairs of unlike charges that persist. Completed records obey the quantum measurement identities, and a realized null balance gives the Einstein equation. OPH is developed by Bernhard Mueller at Pragma Research.
+OPH stands for Observer Patch Holography. Finite observers keep records, compare them where their views overlap and repair their disagreements; public facts are the records that survive. Each observer reconstructs a three-dimensional ball around itself from the records on its patch of a two-dimensional screen, and gravity is the budget that makes the information of that ball fit on its boundary. In the Collider's Holographic World, observers on the reciprocal seam law record charges of -1, 0 and +1/3, three colours, the weak doublet and pairs of unlike charges that persist. Completed records obey the quantum measurement identities, and a realized null balance gives the Einstein equation. OPH is developed by Bernhard Mueller at Pragma Research.
 
 ## Main sources
 - [The main paper (synthesis), PhilPapers](https://philpapers.org/rec/MUEFOC): Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics
