@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Observers Who Read Their Universe into Existence | The Observer Patch Holography Paper</title>
-<meta name="description" content="The main OPH paper: on the reciprocal seam law observers reconstruct a three-dimensional world from their records, twelve currents give the Standard Model gauge algebra, and an area budget gives Einstein's equation.">
+<meta name="description" content="The main OPH paper: one fixed repair rule computes the laws of physics, observers reconstruct a shared spacetime with gravity from their records, and T(U) = U closes the loop.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
@@ -21,7 +21,7 @@
 <link rel="icon" href="/favicon.svg?v=8" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=8" sizes="180x180">
 <link rel="manifest" href="/site.webmanifest?v=8">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ScholarlyArticle", "headline": "Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics", "url": "https://floatingpragma.ai/paper/", "sameAs": "https://philpapers.org/rec/MUEFOC", "author": {"@type": "Person", "name": "Bernhard Mueller", "url": "https://floatingpragma.ai/work/"}, "publisher": {"@type": "Organization", "name": "Pragma Research", "url": "https://floatingpragma.ai/"}, "isAccessibleForFree": true, "about": [{"@id": "https://floatingpragma.ai/oph/#oph"}, {"@type": "Thing", "name": "Quantum gravity", "sameAs": "https://en.wikipedia.org/wiki/Quantum_gravity"}, {"@type": "Thing", "name": "Standard Model", "sameAs": "https://en.wikipedia.org/wiki/Standard_Model"}]}, {"@type": "Organization", "@id": "https://floatingpragma.ai/#org", "name": "Pragma Research", "url": "https://floatingpragma.ai/", "email": "info@floatingpragma.ai", "logo": "https://floatingpragma.ai/apple-touch-icon.png", "brand": [{"@type": "Brand", "name": "Observer Patch Holography", "alternateName": "OPH"}, {"@type": "Brand", "name": "Cadence Neural Networks", "alternateName": "Cadence"}]}, {"@type": "CreativeWork", "@id": "https://floatingpragma.ai/oph/#oph", "name": "Observer Patch Holography", "alternateName": ["OPH", "Observer-Patch Holography"], "description": "Observer Patch Holography (OPH) is a theory of fundamental physics by Pragma Research: the Universe is what its observers agree on. Observers keep records and repair their disagreements, and space, time and particles are read out of those records.", "genre": "Theoretical physics", "url": "https://floatingpragma.ai/oph/", "creator": {"@id": "https://floatingpragma.ai/#org"}, "isAccessibleForFree": true, "sameAs": ["https://github.com/FloatingPragma/observer-patch-holography", "https://philpapers.org/rec/MUEFOC", "https://doi.org/10.5281/zenodo.24191882", "https://oph-book.floatingpragma.ai/"]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ScholarlyArticle", "headline": "Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics", "url": "https://floatingpragma.ai/paper/", "sameAs": "https://philpapers.org/rec/MUEFOC", "author": {"@type": "Person", "name": "Bernhard Mueller", "url": "https://floatingpragma.ai/work/"}, "publisher": {"@type": "Organization", "name": "Pragma Research", "url": "https://floatingpragma.ai/"}, "isAccessibleForFree": true, "about": [{"@id": "https://floatingpragma.ai/oph/#oph"}, {"@type": "Thing", "name": "Quantum gravity", "sameAs": "https://en.wikipedia.org/wiki/Quantum_gravity"}, {"@type": "Thing", "name": "Standard Model", "sameAs": "https://en.wikipedia.org/wiki/Standard_Model"}]}, {"@type": "Organization", "@id": "https://floatingpragma.ai/#org", "name": "Pragma Research", "url": "https://floatingpragma.ai/", "email": "info@floatingpragma.ai", "logo": "https://floatingpragma.ai/apple-touch-icon.png", "brand": [{"@type": "Brand", "name": "Observer Patch Holography", "alternateName": "OPH"}, {"@type": "Brand", "name": "Cadence Neural Networks", "alternateName": "Cadence"}]}, {"@type": "CreativeWork", "@id": "https://floatingpragma.ai/oph/#oph", "name": "Observer Patch Holography", "alternateName": ["OPH", "Observer-Patch Holography"], "description": "Observer Patch Holography (OPH) is a theory of fundamental physics by Pragma Research: the Universe is what its observers agree on. Native observers repair their disagreements by one fixed rule, the laws of physics are what the repairs leave, and observers read space, time, particles and gravity out of the shared records.", "genre": "Theoretical physics", "url": "https://floatingpragma.ai/oph/", "creator": {"@id": "https://floatingpragma.ai/#org"}, "isAccessibleForFree": true, "sameAs": ["https://github.com/FloatingPragma/observer-patch-holography", "https://philpapers.org/rec/MUEFOC", "https://doi.org/10.5281/zenodo.24191882", "https://oph-book.floatingpragma.ai/"]}]}</script>
 <!-- Google tags. Consent defaults come first; EEA, UK and CH start denied until the visitor chooses. -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -39,7 +39,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HLGH209WMG"></script>
 <script src="/assets/consent.js?v=2" defer></script>
 <script src="/assets/xpixel.js?v=1" data-id="r90vy" defer></script>
-<link rel="stylesheet" href="/assets/stealth.css?v=13">
+<link rel="stylesheet" href="/assets/stealth.css?v=15">
 <script src="/assets/stealth.js?v=5" defer></script>
 <script>
   // Clicks to the paper (PhilPapers or the PDF) count as "Paper: read on PhilPapers"; other outbound clicks as going deeper.
@@ -79,27 +79,31 @@
   </section>
 
   <section aria-labelledby="h-results">
-    <h2 id="h-results" data-scramble>WHAT IT DERIVES</h2>
+    <h2 id="h-results" data-scramble>THE STORY IN FIVE PARTS</h2>
     <ol class="entries">
-      <li class="entry"><span class="when">records</span><div>
-        <h3>Public facts are the records that survive repair</h3>
-        <p>Observers compare overlapping records and repair disagreements, and repair in any order leaves one public history. On completed records the Born rule and the quantum bound on Bell correlations follow.</p>
+      <li class="entry"><span class="when">1 layer 1</span><div>
+        <h3>Layer 1 computes the laws</h3>
+        <p>The native observers are icosahedral cells with twelve ports, the echosahedra. They are not conscious and do not think. Each executes one fixed repair rule, the reciprocal seam law. Repair in any order leaves one history. Twelve faithful port answers leave exactly one algebra of forces, su(3) &oplus; su(2) &oplus; u(1), and on the level 202 records the twelve answers are independent, the weakest by 14.58 standard errors. Particles are what repair cannot remove.</p>
+        <span class="links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/reality_as_consensus_protocol.pdf" target="_blank" rel="noopener">consensus</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf" target="_blank" rel="noopener">gauge</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_the_particle_zoo_from_observer_consistency.pdf" target="_blank" rel="noopener">particles</a></span>
       </div></li>
-      <li class="entry"><span class="when">space</span><div>
-        <h3>A three-dimensional world from a two-dimensional patch</h3>
-        <p>From the records on its patch of the screen, each observer reconstructs a three-dimensional ball around itself. On the Level 202 sphere, seven observers recover all 1,594,628,602 entries of their journals from comparisons on the surface alone. Who read whose record fixes light cones, and each observer's own count is its time. Under three stated calibrations the readings form a static de Sitter patch, and a test at two radii decides that reading against a flat one.</p>
+      <li class="entry"><span class="when">2 history</span><div>
+        <h3>A patch of the surface is a history</h3>
+        <p>After <i>k</i> rounds a journal holds exactly the cells within <i>k</i> contacts, so the history of an observer is written on the patch of surface around it. On a fine screen that history reads as a quantum field in two directions of space and one of time. Seven observers of the level 202 sphere recover all 1,594,628,602 entries of their journals from comparisons on the surface alone.</p>
+        <span class="links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf" target="_blank" rel="noopener">executable model</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/screen_microphysics_and_observer_synchronization.pdf" target="_blank" rel="noopener">screen</a></span>
       </div></li>
-      <li class="entry"><span class="when">particles</span><div>
-        <h3>Charges, colour and the weak pair</h3>
-        <p>Twelve port currents close into the Standard Model gauge algebra, and on one home they generate the group (SU(3)×SU(2)×U(1))/Z₆, in which no colour-neutral particle carries a fractional charge. On the Level 202 records, paired unlike charges keep a coherent contrast at arbitrarily late visits.</p>
+      <li class="entry"><span class="when">3 world</span><div>
+        <h3>The patches share one spacetime with gravity</h3>
+        <p>Two channels of the field on a patch generate a third direction, so each observer reconstructs a ball of space around itself, and all observers share one order of events. What is inside a ball has to fit on its boundary. When the boundary is full, more entropy inside means less boundary around the same volume, and that balance, read on small balls in ten frames, is Einstein&rsquo;s equation. The balance is a theorem, and calibrated readings on prepared continuations contract as it says. An independent area survey and an independent clock on the same events are the remaining link.</p>
+        <span class="links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf" target="_blank" rel="noopener">spacetime</a></span>
       </div></li>
-      <li class="entry"><span class="when">gravity</span><div>
-        <h3>Gravity is an area budget</h3>
-        <p>The information of the ball must fit on its boundary. The budget's first law holds exactly on the records, and at the bound an entropy gain costs boundary area at fixed volume. In simulated continuations the reconstructed ball's area falls from 3.7791 to 3.5343 to 3.2230 at equal volume as the source weight rises. A finite theorem turns that contraction into Einstein's equation. The open link is a calibrated survey of proper area around the same source. <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf" target="_blank" rel="noopener">Read the gravity paper</a>.</p>
+      <li class="entry"><span class="when">4 layer 2</span><div>
+        <h3>Layer 2 lives in that world</h3>
+        <p>On stable laws, lasting patterns build up: stars, planets, molecules, plants, animals, humans. These observers are patches of very many cells that act as one, and natural selection works on them from the ground up. That such patterns form on this sphere is the hypothesis.</p>
       </div></li>
-      <li class="entry"><span class="when">cosmos</span><div>
-        <h3>A cosmological constant from the screen</h3>
-        <p>Reading the settled Level 202 screen as the observers' horizon gives a cosmological constant 1.7 percent below the value the Planck satellite infers.</p>
+      <li class="entry"><span class="when">5 loop</span><div>
+        <h3>T(U) = U</h3>
+        <p>A universe that explains itself without breaking the laws of logic exists. Every consistent solution is a valid universe, and OPH claims no unique architecture. The hypothesis about ours is exactly the sphere split 202 times, built by advanced layer 2 observers: future humans, seen from where we stand. Read as a cosmic horizon with each cell at its calibrated area, that sphere gives a cosmological constant 1.7% below the Planck satellite&rsquo;s value. Experiment decides, and that work is in progress.</p>
+        <span class="links"><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/README.md" target="_blank" rel="noopener">constants</a><a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/FROZEN_PREDICTION_LADDER.md" target="_blank" rel="noopener">frozen predictions</a></span>
       </div></li>
     </ol>
   </section>
@@ -113,7 +117,11 @@
       </div></li>
       <li class="entry"><span class="when">watch</span><div>
         <h3><a href="https://ldc.floatingpragma.ai/" target="_blank" rel="noopener">The Collider</a></h3>
-        <p>The reciprocal seam law on the Level 202 screen, with the holographic world its observers reconstruct from their records, in your browser.</p>
+        <p>The world that the observers of the level 202 sphere reconstruct from their records, in your browser.</p>
+      </div></li>
+      <li class="entry"><span class="when">evidence</span><div>
+        <h3><a href="/experiments/">The experiments</a></h3>
+        <p>Each part of the story with the runs, proofs and data that carry it, and the measurement that comes next.</p>
       </div></li>
       <li class="entry"><span class="when">ask</span><div>
         <h3><a href="https://notebooklm.google.com/notebook/d5249760-6ce8-44a0-927b-ccf90402711a" target="_blank" rel="noopener">Ask the OPH Notebook</a></h3>

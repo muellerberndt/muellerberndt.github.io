@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="402" height="472" viewBox="459 611 402 472"><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1f22"/></marker><marker id="b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f6f8f"/></marker><marker id="w" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b9701f"/></marker><radialGradient id="ball" cx="0.42" cy="0.36" r="0.7"><stop offset="0" stop-color="#ffffff"/><stop offset="0.7" stop-color="#eef2f6"/><stop offset="1" stop-color="#d5dfe9"/></radialGradient></defs><rect x="460" y="612" width="400" height="470" rx="10" fill="#ffffff" stroke="#c9d4df" stroke-width="1.4"/>
+<circle cx="488.0" cy="640.0" r="15.0" fill="#4f6f8f" stroke="#4f6f8f" stroke-width="1.4"/>
+<text x="488.0" y="646.5" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal">6</text>
+<text x="514.0" y="647.0" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#1d1f22" text-anchor="start" font-weight="bold" font-style="normal">A third direction</text>
+<text x="660.0" y="948.0" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1d1f22" text-anchor="middle" font-weight="normal" font-style="normal">Two readings on the surface are</text>
+<text x="660.0" y="974.0" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1d1f22" text-anchor="middle" font-weight="normal" font-style="normal">enough to move inward. The screen</text>
+<text x="660.0" y="1000.0" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1d1f22" text-anchor="middle" font-weight="normal" font-style="normal">carries the field of a whole ball.</text>
+<text x="660.0" y="1062.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#4f6f8f" text-anchor="middle" font-weight="normal" font-style="italic">proved; measuring the two readings remains</text>
+<circle cx="660.0" cy="798.0" r="108.0" fill="url(#ball)" stroke="#1d1f22" stroke-width="1.7"/>
+<ellipse cx="660.0" cy="798" rx="108" ry="30" fill="none" stroke="#8b929b" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M552.0,798 A108,30 0 0 0 768.0,798" fill="none" stroke="#8b929b" stroke-width="1"/>
+<line x1="745.2" y1="738.3" x2="697.7" y2="771.6" stroke="#b9701f" stroke-width="2" marker-end="url(#w)"/>
+<line x1="660.0" y1="694.0" x2="660.0" y2="752.0" stroke="#b9701f" stroke-width="2" marker-end="url(#w)"/>
+<line x1="574.8" y1="738.3" x2="622.3" y2="771.6" stroke="#b9701f" stroke-width="2" marker-end="url(#w)"/>
+<line x1="574.8" y1="857.7" x2="622.3" y2="824.4" stroke="#b9701f" stroke-width="2" marker-end="url(#w)"/>
+<line x1="660.0" y1="902.0" x2="660.0" y2="844.0" stroke="#b9701f" stroke-width="2" marker-end="url(#w)"/>
+<line x1="745.2" y1="857.7" x2="697.7" y2="824.4" stroke="#b9701f" stroke-width="2" marker-end="url(#w)"/>
+<circle cx="753.5" cy="744.0" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="742.7" cy="728.6" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="669.4" cy="690.4" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="650.6" cy="690.4" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="577.3" cy="728.6" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="566.5" cy="744.0" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="566.5" cy="852.0" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="577.3" cy="867.4" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="650.6" cy="905.6" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="669.4" cy="905.6" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="742.7" cy="867.4" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="753.5" cy="852.0" r="5.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1"/>
+<circle cx="660.0" cy="798.0" r="6.0" fill="#1d1f22" stroke="#1d1f22" stroke-width="1.4"/></svg>

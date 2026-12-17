@@ -1,4 +1,4 @@
-// OPH in 60 seconds: five scenes, each a pure function of progress t in [0, 1].
+// OPH in 60 seconds: seven scenes, each a pure function of progress t in [0, 1].
 // The page loops them next to the text; the video renderer calls OPHScenes.draw() frame by frame.
 (() => {
   const GLOW = "#4af1f2", INK = "#c9fbfb", RED = "#ff2a6d";
@@ -507,6 +507,146 @@
     cap("spacetime curves around it", w * 0.75, h * 0.92);
   }
 
+  // A patch is a history. Cells are triangles with three neighbours each; news crosses one contact per
+  // round, so after k rounds the journal of the marked cell holds the cells within k contacts. The right
+  // half stacks the same rounds upward: two directions of surface and one of time.
+  const TRI = (() => {
+    const R = 5, H = Math.sqrt(3) / 2, cells = [], byEdge = new Map();
+    const inside = (x, y) => Math.abs(y) < R * H && Math.abs(y) / H / 2 + Math.abs(x) < R;
+    for (let r = -R; r < R; r++)
+      for (let q = -2 * R - 1; q <= 2 * R; q++) {
+        const x = q + (r & 1) * 0.5, y = r * H;
+        const a = [x, y], b = [x + 1, y], c = [x + 0.5, y + H], d = [x + 1.5, y + H];
+        [[a, b, c], [b, d, c]].forEach((v) => {
+          const cx = (v[0][0] + v[1][0] + v[2][0]) / 3, cy = (v[0][1] + v[1][1] + v[2][1]) / 3;
+          if (!inside(cx, cy)) return;
+          const i = cells.push({ v, cx, cy, d: -1, nb: [] }) - 1;
+          v.forEach((p0, k) => {
+            const p1 = v[(k + 1) % 3], key = `${Math.round((p0[0] + p1[0]) * 50)},${Math.round((p0[1] + p1[1]) * 50)}`;
+            const o = byEdge.get(key);
+            if (o === undefined) byEdge.set(key, i); else { cells[o].nb.push(i); cells[i].nb.push(o); }
+          });
+        });
+      }
+    let home = 0;
+    cells.forEach((c, i) => { if (Math.hypot(c.cx, c.cy) < Math.hypot(cells[home].cx, cells[home].cy) - 1e-9) home = i; });
+    cells[home].d = 0;
+    let front = [home];
+    for (let k = 1; front.length; k++) {
+      const nxt = [];
+      front.forEach((i) => cells[i].nb.forEach((j) => { if (cells[j].d < 0) { cells[j].d = k; nxt.push(j); } }));
+      front = nxt;
+    }
+    return { R, cells, home, ox: cells[home].cx, oy: cells[home].cy };
+  })();
+  function patch(ctx, w, h, t) {
+    const S = Math.min(w, h), ROUNDS = 7, u = seg(t, 0.06, 0.12), kf = Math.max(0, Math.min(ROUNDS, ((t - 0.12) / 0.7) * ROUNDS)), k = Math.floor(kf + 1e-9), fr = kf - k;
+    const box = Math.min(w / 2, h), unit = (0.42 * box) / TRI.R, lx = w * 0.25, ly = h * 0.5;
+    const shade = (d) => lerp(0.85, 0.28, d / ROUNDS);
+    const poly = (c, f) => { ctx.beginPath(); c.v.forEach(([x, y], i) => { const [px, py] = f(x - TRI.ox, y - TRI.oy); ctx[i ? "lineTo" : "moveTo"](px, py); }); ctx.closePath(); };
+    const flat = (x, y) => [lx + x * unit, ly + y * unit];
+    label(ctx, "A PATCH OF THE SURFACE", w * 0.25, h * 0.09, S, 1);
+    label(ctx, "ITS HISTORY", w * 0.75, h * 0.09, S, 1);
+    ctx.save();
+    ctx.lineWidth = Math.max(1, 0.0018 * S);
+    TRI.cells.forEach((c) => {
+      const a = c.d <= k ? 1 : c.d === k + 1 && k < ROUNDS ? fr : 0;
+      poly(c, flat);
+      if (a > 0 && c.d > 0) { ctx.fillStyle = rgba(GLOW, 0.75 * shade(c.d) * a); ctx.fill(); }
+      ctx.strokeStyle = rgba(GLOW, 0.16 + 0.3 * a);
+      ctx.stroke();
+    });
+    poly(TRI.cells[TRI.home], flat);
+    ctx.fillStyle = "#ffffff";
+    ctx.fill();
+    // News crosses one contact in the running round, toward the home cell.
+    if (k < ROUNDS && fr > 0 && fr < 1) {
+      ctx.fillStyle = "rgba(255,220,230,.95)";
+      TRI.cells.forEach((c) => {
+        if (c.d !== k + 1) return;
+        const to = TRI.cells[c.nb.find((j) => TRI.cells[j].d === k)];
+        if (!to) return;
+        const [x0, y0] = flat(c.cx - TRI.ox, c.cy - TRI.oy), [x1, y1] = flat(to.cx - TRI.ox, to.cy - TRI.oy);
+        circle(ctx, lerp(x0, x1, fr), lerp(y0, y1, fr), 0.006 * S);
+        ctx.fill();
+      });
+    }
+    ctx.restore();
+    ctx.save();
+    ctx.strokeStyle = rgba(GLOW, 0.2);
+    ctx.beginPath();
+    ctx.moveTo(w / 2, h * 0.1);
+    ctx.lineTo(w / 2, h * 0.95);
+    ctx.stroke();
+    ctx.restore();
+    // The stack: one sheet per round, the known patch lit on it.
+    const rx = w * 0.75, base = h * 0.84, dz = (0.62 * h) / ROUNDS, su = unit * 0.92;
+    for (let j = 0; j <= Math.min(ROUNDS, k + 1); j++) {
+      const a = j <= k ? 1 : fr;
+      if (a <= 0) continue;
+      const y0 = base - j * dz, f = (x, y) => [rx + (x + y * 0.22) * su, y0 + y * su * 0.2];
+      ctx.save();
+      ctx.globalAlpha = a * u;
+      ctx.lineWidth = Math.max(1, 0.0014 * S);
+      TRI.cells.forEach((c) => {
+        if (c.d > j) return;
+        poly(c, f);
+        ctx.fillStyle = c.d === 0 ? "#ffffff" : rgba(GLOW, 0.62 * shade(c.d));
+        ctx.fill();
+        ctx.strokeStyle = rgba(GLOW, 0.25);
+        ctx.stroke();
+      });
+      ctx.restore();
+    }
+    ctx.save();
+    ctx.fillStyle = rgba(INK, 0.8);
+    ctx.font = `${Math.round(0.022 * S)}px ui-monospace, "SF Mono", Menlo, monospace`;
+    ctx.textAlign = "center";
+    ctx.fillText(`round ${k}: the journal holds`, lx, h * 0.93);
+    ctx.fillText(k === 0 ? "its own record" : k === 1 ? "every cell 1 contact away" : `every cell within ${k} contacts`, lx, h * 0.97);
+    ctx.fillText("one sheet per round:", rx, h * 0.93);
+    ctx.fillText("two directions of space, one of time", rx, h * 0.97);
+    ctx.restore();
+  }
+
+  // Layer 2: the cells stay where they are and keep their one rule; what lights up is a pattern of very
+  // many of them. The pattern changes from a star to a human.
+  const PAT = (() => {
+    const N = 41, M = 27, bar = (x, y, a, b, c, d, r) => { const l = (c - a) ** 2 + (d - b) ** 2, q = Math.max(0, Math.min(1, ((x - a) * (c - a) + (y - b) * (d - b)) / l)); return Math.hypot(x - a - q * (c - a), y - b - q * (d - b)) < r; };
+    const disc = (x, y, a, b, r) => Math.hypot(x - a, y - b) < r;
+    const oval = (x, y, a, b, r, q) => ((x - a) / r) ** 2 + ((y - b) / q) ** 2 < 1;
+    const shapes = [
+      ["star", (x, y) => { const r = Math.hypot(x, y), a = Math.atan2(y, x); return r < 5.2 || (r > 6.6 && r < 11 && Math.abs(Math.sin(4 * a)) < 1.5 / r); }],
+      ["planet", (x, y) => { const p = x * 0.94 + y * 0.34, q = -x * 0.34 + y * 0.94; const ring = (p / 14) ** 2 + (q / 3.6) ** 2; return (disc(x, y, 0, 0, 6.2) && !(ring < 1.18 && ring > 0.62 && q > 0)) || (ring < 1 && ring > 0.66 && (Math.hypot(x, y) > 7.2 || q > 0)); }],
+      ["molecule", (x, y) => disc(x, y, 0, -3, 4.3) || disc(x, y, -9, 5, 3) || disc(x, y, 9, 5, 3) || bar(x, y, 0, -3, -9, 5, 0.9) || bar(x, y, 0, -3, 9, 5, 0.9)],
+      ["plant", (x, y) => bar(x, y, 0, 11, 0, -5, 0.8) || oval(x * 0.8 + y * 0.6, -x * 0.6 + y * 0.8, 5.4, -0.2 + 0.2, 4.6, 2) && x > 0 || oval(-x * 0.8 + y * 0.6, x * 0.6 + y * 0.8, 6.6, 1.2, 4.6, 2) && x < 0 || [0, 1, 2, 3, 4].some((q) => disc(x, y, 3.4 * Math.sin(q * 1.2566), -7.4 - 3.4 * Math.cos(q * 1.2566), 1.9)) || disc(x, y, 0, -7.4, 1.2)],
+      ["animal", (x, y) => oval(x, y, -1, 0.5, 7.6, 3.4) || bar(x, y, -6.5, 1, -7, 10, 1) || bar(x, y, -3.6, 2, -3.2, 10, 1) || bar(x, y, 2.8, 2, 2.6, 10, 1) || bar(x, y, 5, 1, 5.8, 10, 1) || bar(x, y, 4.5, -1, 8, -6, 1.6) || oval(x, y, 9.8, -6.6, 3.1, 1.9) || bar(x, y, 7.4, -8, 7, -10.4, 0.8) || bar(x, y, -8, -1, -12, -5.4, 0.8)],
+      ["human", (x, y) => disc(x, y, 0, -9.4, 2.4) || bar(x, y, 0, -5.4, 0, 2, 2) || bar(x, y, -1, -5.6, -6, 0.6, 0.95) || bar(x, y, 1, -5.6, 6.6, -9.6, 0.95) || bar(x, y, -0.9, 2, -3, 11.6, 1.1) || bar(x, y, 0.9, 2, 3, 11.6, 1.1)],
+    ];
+    const cells = [];
+    for (let j = 0; j < M; j++) for (let i = 0; i < N; i++) { const x = i - (N - 1) / 2 + (j % 2 ? 0.5 : 0), y = j - (M - 1) / 2, rnd = Math.abs(Math.sin(i * 127.1 + j * 311.7) * 43758.5) % 1; cells.push({ x, y, rnd, on: shapes.map(([, f]) => f(x, y)) }); }
+    return { N, M, cells, names: shapes.map(([n]) => n) };
+  })();
+  function layer2(ctx, w, h, t) {
+    const S = Math.min(w, h), n = PAT.names.length, pos = Math.min(n - 1e-6, t * n), i = Math.floor(pos), f = pos - i;
+    const unit = Math.min((0.92 * w) / PAT.N, (0.8 * h) / PAT.M), cx = w / 2, cy = h * 0.45, prev = Math.max(0, i - 1);
+    const sway = 0.5 + 0.5 * Math.sin(t * 60);
+    ctx.save();
+    PAT.cells.forEach((c) => {
+      const go = seg(f, 0.22 * c.rnd, 0.22 * c.rnd + 0.12), was = i ? (c.on[prev] ? 1 : 0) : 0, is = c.on[i] ? 1 : 0;
+      const a = lerp(was, is, go), busy = was !== is && go > 0 && go < 1;
+      const x = cx + c.x * unit, y = cy + c.y * unit;
+      ctx.fillStyle = busy ? rgba(RED, 0.9) : a > 0.5 ? rgba(GLOW, 0.72 + 0.28 * (c.rnd > 0.5 ? sway : 1 - sway)) : rgba(GLOW, 0.14);
+      circle(ctx, x, y, unit * (busy ? 0.36 : lerp(0.13, 0.4, a)));
+      ctx.fill();
+    });
+    ctx.fillStyle = INK;
+    ctx.font = `500 ${Math.round(0.034 * S)}px ui-monospace, "SF Mono", Menlo, monospace`;
+    ctx.textAlign = "center";
+    ctx.fillText(PAT.names[i], cx, h * 0.945);
+    ctx.restore();
+  }
+
   // 4. No computer outside. Inside the world an observer measures it, works out its rule, builds the
   // machine that runs it and switches it on; the screen shows the same world, and the view falls in.
   const K = 0.3, IX = 0.6, IY = 0.6;
@@ -675,7 +815,9 @@
   const SCENES = [
     { id: "observers", draw: observers, seconds: 7 },
     { id: "agreement", draw: agreement, seconds: 13 },
+    { id: "patch", draw: patch, seconds: 11 },
     { id: "reality", draw: reality, seconds: 14 },
+    { id: "layer2", draw: layer2, seconds: 12 },
     { id: "no-outside", draw: noOutside, seconds: 10 },
     { id: "whole", draw: whole, seconds: 6 },
   ];

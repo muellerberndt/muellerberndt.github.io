@@ -23,7 +23,7 @@
   </g>
   <line x1="40" y1="290" x2="560" y2="290" stroke="#4af1f2" stroke-opacity=".35" stroke-width="1.5"/>
   <g font-size="15" text-anchor="middle">
-    <text x="160" y="318" fill="#c9fbfb">loop</text><text x="160" y="342" fill="#fff">1/137.035660</text>
+    <text x="160" y="318" fill="#c9fbfb">loop with quark term</text><text x="160" y="342" fill="#fff">1/137.035660</text>
     <text x="440" y="318" fill="#c9fbfb">laboratory</text><text x="440" y="342" fill="#fff">1/137.035999</text>
     <text x="300" y="331" fill="#4af1f2" fill-opacity=".85" font-size="14">2.5 ppm</text>
   </g>

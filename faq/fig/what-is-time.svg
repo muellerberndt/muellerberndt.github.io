@@ -20,23 +20,15 @@
   <text x="100.0" y="318.0" font-size="14" fill="#c9fbfb" text-anchor="middle">no first</text>
   <text x="46.0" y="195.0" font-size="14" fill="#c9fbfb" text-anchor="end">b</text>
   <text x="164.0" y="235.0" font-size="14" fill="#c9fbfb" text-anchor="start">d</text>
-  <text x="245.0" y="97.0" font-size="15" fill="#c9fbfb" text-anchor="middle">6 0</text>
-  <line x1="272.0" y1="92.0" x2="320.0" y2="170.0" stroke="#4af1f2" stroke-width="1.2" stroke-opacity="0.5"/>
-  <text x="245.0" y="123.0" font-size="15" fill="#c9fbfb" text-anchor="middle">5 1</text>
+  <text x="245.0" y="123.0" font-size="15" fill="#c9fbfb" text-anchor="middle">2 0</text>
   <line x1="272.0" y1="118.0" x2="320.0" y2="170.0" stroke="#4af1f2" stroke-width="1.2" stroke-opacity="0.5"/>
-  <text x="245.0" y="149.0" font-size="15" fill="#c9fbfb" text-anchor="middle">4 2</text>
-  <line x1="272.0" y1="144.0" x2="320.0" y2="170.0" stroke="#4af1f2" stroke-width="1.2" stroke-opacity="0.5"/>
-  <text x="245.0" y="175.0" font-size="15" fill="#c9fbfb" text-anchor="middle">3 3</text>
+  <text x="245.0" y="175.0" font-size="15" fill="#c9fbfb" text-anchor="middle">1 1</text>
   <line x1="272.0" y1="170.0" x2="320.0" y2="170.0" stroke="#4af1f2" stroke-width="1.2" stroke-opacity="0.5"/>
-  <text x="245.0" y="201.0" font-size="15" fill="#c9fbfb" text-anchor="middle">2 4</text>
-  <line x1="272.0" y1="196.0" x2="320.0" y2="170.0" stroke="#4af1f2" stroke-width="1.2" stroke-opacity="0.5"/>
-  <text x="245.0" y="227.0" font-size="15" fill="#c9fbfb" text-anchor="middle">1 5</text>
+  <text x="245.0" y="227.0" font-size="15" fill="#c9fbfb" text-anchor="middle">0 2</text>
   <line x1="272.0" y1="222.0" x2="320.0" y2="170.0" stroke="#4af1f2" stroke-width="1.2" stroke-opacity="0.5"/>
-  <text x="245.0" y="253.0" font-size="15" fill="#c9fbfb" text-anchor="middle">0 6</text>
-  <line x1="272.0" y1="248.0" x2="320.0" y2="170.0" stroke="#4af1f2" stroke-width="1.2" stroke-opacity="0.5"/>
   <path d="M320 170 L340 170" fill="none" stroke="#4af1f2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
-  <text x="368.0" y="175.0" font-size="16" fill="#fff" text-anchor="middle">3 3</text>
-  <text x="300.0" y="300.0" font-size="14" fill="#c9fbfb" text-anchor="middle">seven pasts,</text>
+  <text x="368.0" y="175.0" font-size="16" fill="#fff" text-anchor="middle">1 1</text>
+  <text x="300.0" y="300.0" font-size="14" fill="#c9fbfb" text-anchor="middle">three pasts,</text>
   <text x="300.0" y="318.0" font-size="14" fill="#c9fbfb" text-anchor="middle">one reading</text>
   <circle cx="500" cy="175" r="62" fill="none" stroke="#4af1f2" stroke-width="2.2"/>
   <line x1="500.0" y1="121.0" x2="500.0" y2="113.0" stroke="#4af1f2" stroke-width="2"/>

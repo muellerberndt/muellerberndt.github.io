@@ -2,25 +2,37 @@
 
 > OPH is a rigorous, consistent and complete description of the unified, self-creating computational Universe we inhabit.
 
-OPH stands for Observer Patch Holography. Finite observers keep records, compare them where their views overlap and repair their disagreements; public facts are the records that survive. Each observer reconstructs a three-dimensional ball around itself from the records on its patch of a two-dimensional screen, and gravity is the budget that makes the information of that ball fit on its boundary. In the Collider's Holographic World, observers on the reciprocal seam law record charges of -1, 0 and +1/3, three colours, the weak doublet and pairs of unlike charges that persist. Completed records obey the quantum measurement identities, and a realized null balance gives the Einstein equation. OPH is developed by Bernhard Mueller at Pragma Research.
+OPH stands for Observer Patch Holography. The basic equation is self-reference, T(U) = U: a universe that explains itself without breaking the laws of logic exists. The story has five parts.
+
+1. Layer 1 computes the laws. The surface is a sphere of triangles, and every triangle holds a native observer, an icosahedral cell with twelve ports, the echosahedron. Native observers do not think. Each executes one fixed repair rule, the reciprocal seam law, and the laws of physics are what the repairs leave.
+2. A patch is a history. Every observer keeps a journal, and after k rounds the journal holds exactly the cells within k contacts. On a fine screen the history on a patch reads as a quantum field in two dimensions of space and one of time.
+3. The patches share a world. From the same records each observer reconstructs a ball of space around itself, observers hold one common order of events, and gravity is the budget that makes what is inside a ball fit on its boundary: one four-dimensional spacetime.
+4. Layer 2 lives in it. On stable laws lasting patterns build up: stars, planets, molecules, plants, animals, humans, each a patch of very many cells that acts as one observer. That such patterns form on this sphere is the hypothesis.
+5. The loop closes. Every consistent solution of T(U) = U is a valid universe, and OPH claims no uniqueness. The hypothesis is that ours is the sphere split 202 times, built by advanced layer 2 observers: future humans, seen from where we stand.
+
+Theorems and the records of the running model carry parts 1 to 3. The size of the sphere gives a value for the cosmological constant, 1.7 percent below the one the Planck satellite infers, and an expansion rate of 66.79 km/s/Mpc beside Planck's 67.4 ± 0.5. General relativity takes that constant as an input. The decisive test is empirical and in progress: predictions are frozen on the Bitcoin blockchain before the data are read. OPH is developed by Bernhard Mueller at Pragma Research.
 
 ## Main sources
-- [The main paper (synthesis), PhilPapers](https://philpapers.org/rec/MUEFOC): Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics
+- [Papers, Lean proofs and code](https://github.com/FloatingPragma/observer-patch-holography): the theory, the proofs and the program, with the story and its evidence in the README
+- [Observers Who Read Their Universe into Existence, PhilPapers](https://philpapers.org/rec/MUEFOC): the main paper
 - [Overview of the main paper](https://floatingpragma.ai/paper/)
 - [Observers Are All You Need, Zenodo](https://doi.org/10.5281/zenodo.18288113)
-- [Papers, Lean proofs and code](https://github.com/FloatingPragma/observer-patch-holography)
+- [Frozen predictions](https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/FROZEN_PREDICTION_LADDER.md): registered before the data are read, with Bitcoin timestamps
 
 ## Read and explore
+- [OPH in 60 seconds](https://floatingpragma.ai/oph/): the story in five parts, with the argument in eight pictures and answers to common questions
+- [Experiments](https://floatingpragma.ai/experiments/): the evidence for each part of the story, measured on the reciprocal seam law
 - [The Collider](https://ldc.floatingpragma.ai/): the reciprocal seam law on the Level 202 screen, with the holographic world its observers reconstruct from their records, in the browser
-- [OPH in 60 seconds](https://floatingpragma.ai/oph/): the idea, with answers to common questions
+- [OPH simulation](https://floatingpragma.ai/oph/simulation/): what the simulator computes and how to open it
 - [Reality FAQ](https://floatingpragma.ai/faq/): questions about reality (God, death, free will, time, the Big Bang, consciousness, dark matter, whether reality is digital) answered by OPH, with an on-page chat with OPH Sage, one page per question, each linked to its book chapter; Markdown at https://floatingpragma.ai/faq/reality-faq.md
 - [The book: Reverse Engineering Reality](https://oph-book.floatingpragma.ai/): one question per chapter, free online
 - [The OPH textbooks](https://learn.floatingpragma.ai/)
 
 ## Questions OPH answers
-- Do we live in a simulation? In OPH the universe is an ordinary computer program, the observer consensus protocol, running on a holographic screen that observers inside it build.
+- Do we live in a simulation? The universe is a computation with nobody outside who runs it. Observers inside it recover its rules from their records and build the screen that computes it.
+- Is there a multiverse? Every consistent solution of T(U) = U is a valid universe. No signal connects two of them.
 - How do quantum mechanics and gravity fit together? Both are readings of one consensus process over the same records.
-- What are particles? Patterns that repair keeps re-establishing, recognized by what observers record about them: charge, colour, the weak doublet and paired charges.
+- What are particles? Patterns that repair does not remove, recognized by what observers record about them: charge, color, the weak doublet and paired charges. Which pattern is which known particle is an open link.
 
 ## Reality FAQ questions
 - [Why is there something rather than nothing?](https://floatingpragma.ai/faq/why-is-there-something-rather-than-nothing/)

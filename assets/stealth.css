@@ -640,3 +640,16 @@ body.doc-page { display: block; }
 .explained .next { margin-top: 40px; padding: 22px 16px; border: 1px solid rgba(74, 241, 242, .25); text-align: center; }
 .explained .next p { margin: 0; color: var(--ink); }
 .explained .next .links { justify-content: center; flex-wrap: wrap; gap: 10px 22px; margin-top: 16px; font-size: .8rem; }
+.explained .argument { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.explained .argument img { display: block; width: 100%; height: auto; filter: invert(1) hue-rotate(180deg); }
+.doc .argument-note { margin: 16px 0 0; }
+@media (max-width: 560px) {
+  .explained .argument { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(78vw, 300px); overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 10px; }
+  .explained .argument img { scroll-snap-align: start; }
+}
+
+/* Simulation page: previews that open the Collider */
+.shot { display: block; margin: 22px 0 0; border: 1px solid rgba(74, 241, 242, .28); }
+.shot:hover, .shot:focus-visible { border-color: var(--glow); box-shadow: 0 0 18px rgba(74, 241, 242, .35); }
+.shot img { display: block; width: 100%; height: auto; }
+.doc .shot-note { margin: 10px 0 0; }

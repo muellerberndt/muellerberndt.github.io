@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="402" height="472" viewBox="879 611 402 472"><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1f22"/></marker><marker id="b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f6f8f"/></marker><marker id="w" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b9701f"/></marker><radialGradient id="ball" cx="0.42" cy="0.36" r="0.7"><stop offset="0" stop-color="#ffffff"/><stop offset="0.7" stop-color="#eef2f6"/><stop offset="1" stop-color="#d5dfe9"/></radialGradient></defs><rect x="880" y="612" width="400" height="470" rx="10" fill="#ffffff" stroke="#c9d4df" stroke-width="1.4"/>
+<circle cx="908.0" cy="640.0" r="15.0" fill="#4f6f8f" stroke="#4f6f8f" stroke-width="1.4"/>
+<text x="908.0" y="646.5" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold" font-style="normal">7</text>
+<text x="934.0" y="647.0" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#1d1f22" text-anchor="start" font-weight="bold" font-style="normal">One shared order</text>
+<text x="1080.0" y="948.0" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1d1f22" text-anchor="middle" font-weight="normal" font-style="normal">Who read whose record is an order</text>
+<text x="1080.0" y="974.0" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1d1f22" text-anchor="middle" font-weight="normal" font-style="normal">all observers share. With their clocks</text>
+<text x="1080.0" y="1000.0" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1d1f22" text-anchor="middle" font-weight="normal" font-style="normal">and ranges it becomes one spacetime.</text>
+<text x="1080.0" y="1062.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#4f6f8f" text-anchor="middle" font-weight="normal" font-style="italic">order proved; clocks calibrated by observers</text>
+<line x1="960.0" y1="894.0" x2="960.0" y2="686.0" stroke="#8b929b" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="1080.0" y1="894.0" x2="1080.0" y2="686.0" stroke="#8b929b" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="1200.0" y1="894.0" x2="1200.0" y2="686.0" stroke="#8b929b" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="967.5" y1="891.1" x2="1070.7" y2="851.6" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1072.5" y1="891.1" x2="969.3" y2="851.6" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1087.5" y1="891.1" x2="1190.7" y2="851.6" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1192.5" y1="891.1" x2="1089.3" y2="851.6" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="960.0" y1="886.0" x2="960.0" y2="858.0" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1080.0" y1="886.0" x2="1080.0" y2="858.0" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1200.0" y1="886.0" x2="1200.0" y2="858.0" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="967.5" y1="845.1" x2="1070.7" y2="805.6" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1072.5" y1="845.1" x2="969.3" y2="805.6" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1087.5" y1="845.1" x2="1190.7" y2="805.6" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1192.5" y1="845.1" x2="1089.3" y2="805.6" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="960.0" y1="840.0" x2="960.0" y2="812.0" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1080.0" y1="840.0" x2="1080.0" y2="812.0" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1200.0" y1="840.0" x2="1200.0" y2="812.0" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="967.5" y1="799.1" x2="1070.7" y2="759.6" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1072.5" y1="799.1" x2="969.3" y2="759.6" stroke="#c9d4df" stroke-width="1.1"/>
+<line x1="1087.5" y1="799.1" x2="1190.7" y2="759.6" stroke="#c9d4df" stroke-width="1.1"/>
+<line x1="1192.5" y1="799.1" x2="1089.3" y2="759.6" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="1080.0" y1="794.0" x2="1080.0" y2="766.0" stroke="#4f6f8f" stroke-width="1.7" marker-end="url(#b)"/>
+<line x1="967.5" y1="753.1" x2="1070.7" y2="713.6" stroke="#c9d4df" stroke-width="1.1"/>
+<line x1="1072.5" y1="753.1" x2="969.3" y2="713.6" stroke="#c9d4df" stroke-width="1.1"/>
+<line x1="1087.5" y1="753.1" x2="1190.7" y2="713.6" stroke="#c9d4df" stroke-width="1.1"/>
+<line x1="1192.5" y1="753.1" x2="1089.3" y2="713.6" stroke="#c9d4df" stroke-width="1.1"/>
+<circle cx="960.0" cy="894.0" r="6.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="960.0" cy="848.0" r="6.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="960.0" cy="802.0" r="6.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="960.0" cy="756.0" r="6.0" fill="#ffffff" stroke="#8b929b" stroke-width="1.3"/>
+<circle cx="960.0" cy="710.0" r="6.0" fill="#ffffff" stroke="#8b929b" stroke-width="1.3"/>
+<circle cx="1080.0" cy="894.0" r="6.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="1080.0" cy="848.0" r="6.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="1080.0" cy="802.0" r="6.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="1080.0" cy="756.0" r="8.0" fill="#b9701f" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="1080.0" cy="710.0" r="6.0" fill="#ffffff" stroke="#8b929b" stroke-width="1.3"/>
+<circle cx="1200.0" cy="894.0" r="6.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="1200.0" cy="848.0" r="6.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="1200.0" cy="802.0" r="6.0" fill="#4f6f8f" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="1200.0" cy="756.0" r="6.0" fill="#ffffff" stroke="#8b929b" stroke-width="1.3"/>
+<circle cx="1200.0" cy="710.0" r="6.0" fill="#ffffff" stroke="#8b929b" stroke-width="1.3"/>
+<text x="974.0" y="694.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1d1f22" text-anchor="start" font-weight="normal" font-style="italic">P</text>
+<text x="1094.0" y="694.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1d1f22" text-anchor="start" font-weight="normal" font-style="italic">Q</text>
+<text x="1214.0" y="694.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1d1f22" text-anchor="start" font-weight="normal" font-style="italic">R</text>
+<rect x="1093.0" y="735" width="76" height="17" fill="#ffffff"/>
+<text x="1131.0" y="748.0" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" fill="#b9701f" text-anchor="middle" font-weight="normal" font-style="normal">this record</text></svg>
