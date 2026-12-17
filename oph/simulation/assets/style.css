@@ -40,3 +40,10 @@ main > video { width: 100%; height: 100%; object-fit: contain; display: block; c
   header nav { margin-left: 0; flex-wrap: wrap; max-width: 100%; gap: 6px; }
   header nav select { max-width: 100%; }
 }
+
+/* line above every page: these runs belong to an earlier law; the Collider runs the reciprocal seam law */
+p.earlier { margin: 0 16px 10px; padding: 7px 12px; text-align: center; color: var(--text);
+  border: 1px solid rgba(74, 241, 242, .35); border-radius: 4px; background: rgba(74, 241, 242, .05); }
+p.earlier a { color: var(--cyan); text-decoration: none; border-bottom: 1px dotted rgba(74, 241, 242, .62); }
+p.earlier a:hover { text-shadow: 0 0 8px var(--cyan); }
+.record-page p.earlier { width: min(100% - 36px, 960px); margin: 18px auto 0; font: 13px/1.5 ui-monospace, monospace; }

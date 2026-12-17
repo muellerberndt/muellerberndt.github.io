@@ -11,7 +11,7 @@ OPH stands for Observer Patch Holography. Finite observers keep records, compare
 - [Papers, Lean proofs and code](https://github.com/FloatingPragma/observer-patch-holography)
 
 ## Read and explore
-- [The particle simulation](https://particles.floatingpragma.ai/): watch 81,920 observers run one local repair rule and settle into Standard Model particle families, with every step linked to its derivation
+- [The Collider](https://ldc.floatingpragma.ai/): the reciprocal seam law on the Level 202 screen, with the holographic world its observers reconstruct from their records, in the browser
 - [OPH in 60 seconds](https://floatingpragma.ai/oph/): the idea, with answers to common questions
 - [Reality FAQ](https://floatingpragma.ai/faq/): questions about reality (God, death, free will, time, the Big Bang, consciousness, dark matter, whether reality is digital) answered by OPH, with an on-page chat with OPH Sage, one page per question, each linked to its book chapter; Markdown at https://floatingpragma.ai/faq/reality-faq.md
 - [The book: Reverse Engineering Reality](https://oph-book.floatingpragma.ai/): one question per chapter, free online
