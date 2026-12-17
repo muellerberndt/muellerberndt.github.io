@@ -2,7 +2,7 @@
 
 > OPH is a rigorous, consistent and complete description of the unified, self-creating computational Universe we inhabit.
 
-OPH stands for Observer Patch Holography. Finite observers keep records, compare them where their views overlap and repair their disagreements; public facts are the records that survive. The defects that no repair can remove are the particle families of the Standard Model. Completed records obey the quantum measurement identities, and a realized null balance gives the Einstein equation. OPH is developed by Bernhard Mueller at Pragma Research.
+OPH stands for Observer Patch Holography. Finite observers keep records, compare them where their views overlap and repair their disagreements; public facts are the records that survive. In the Collider's Holographic World, observers on the reciprocal seam law record charges of -1, 0 and +1/3, three colours, the weak doublet and pairs of unlike charges that persist. Completed records obey the quantum measurement identities, and a realized null balance gives the Einstein equation. OPH is developed by Bernhard Mueller at Pragma Research.
 
 ## Main sources
 - [The main paper (synthesis), PhilPapers](https://philpapers.org/rec/MUEFOC): Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics
@@ -20,7 +20,7 @@ OPH stands for Observer Patch Holography. Finite observers keep records, compare
 ## Questions OPH answers
 - Do we live in a simulation? In OPH the universe is an ordinary computer program, the observer consensus protocol, running on a holographic screen that observers inside it build.
 - How do quantum mechanics and gravity fit together? Both are readings of one consensus process over the same records.
-- What are particles? Defects that no local repair can remove, carrying the Standard Model classes.
+- What are particles? Patterns that repair keeps re-establishing, recognized by what observers record about them: charge, colour, the weak doublet and paired charges.
 
 ## Reality FAQ questions
 - [Why is there something rather than nothing?](https://floatingpragma.ai/faq/why-is-there-something-rather-than-nothing/)
