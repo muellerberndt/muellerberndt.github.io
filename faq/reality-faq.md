@@ -2,7 +2,7 @@
 
 OPH proposes that the Universe is what its observers agree on, and builds that idea as a program you can run.
 
-218 questions about reality, answered by OPH (Observer Patch Holography). Web page: https://floatingpragma.ai/faq/. Every answer has its own link (the page URL plus #id) and points to the chapter of the free book Reverse Engineering Reality (https://oph-book.floatingpragma.ai/) that explains it in full.
+219 questions about reality, answered by OPH (Observer Patch Holography). Web page: https://floatingpragma.ai/faq/. Every answer has its own link (the page URL plus #id) and points to the chapter of the free book Reverse Engineering Reality (https://oph-book.floatingpragma.ai/) that explains it in full.
 
 ## The big questions
 
@@ -1083,6 +1083,16 @@ $$ 2 \times \frac{143}{512} = \frac{143}{256} \;\neq\; \frac{35}{64} = \frac{140
 A counterfeit rule matches a finite table of results exactly. Outside the table it scores a blunt question at $143/512$ and two copies of it at $35/64$, where adding up demands $143/256$.
 
 Link: https://floatingpragma.ai/faq/#what-is-the-born-rule. Read more: [Chapter 19: Why Can't You Ask Everything At Once?](https://oph-book.floatingpragma.ai/chapter/chapter-19).
+
+### Why do observers experience wave-function collapse?
+
+The question pictures the wave function as a thing in a container that has to jump when somebody looks. OPH drops the container. A quantum state is an observer's bookkeeping of the records it can expect, and a measurement writes one more record. A record is all or nothing, so the book updates in one step, by Lüders' rule, as a navigator crosses out the harbours that a sighted coast rules out. Comparing records makes the entry a shared fact. Nothing physical jumps. The record makes a difference all the same, and observers can test it. On the reciprocal seam law a pair of unlike charges left unread swings between its two orders, and one copy of the order, never read, stops the swing at every later visit. The particle paper proves that an unread pair never looks like a copied one, a Lean proof checks it, and simulated continuations of all 352 recorded pairs follow it. Born's rule and Lüders' rule are machine-checked for finite algebras of events.
+
+See also: What happens when a quantum system is measured? (https://floatingpragma.ai/faq/#what-happens-in-a-quantum-measurement), What is the wavefunction? (https://floatingpragma.ai/faq/#what-is-the-wavefunction), What is quantum superposition? (https://floatingpragma.ai/faq/#what-is-superposition), Why does watching which slit a particle goes through destroy the interference pattern? (https://floatingpragma.ai/faq/#why-does-watching-the-slit-destroy-the-pattern), What is the Born rule? (https://floatingpragma.ai/faq/#what-is-the-born-rule), Can Wigner and his friend give different accounts of the same measurement? (https://floatingpragma.ai/faq/#wigners-friend)
+
+Sources: [An unread pair never looks like a copied one, Particles from Observer Consistency, section 7](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_the_particle_zoo_from_observer_consistency.pdf); [The same theorem checked in Lean](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PairWindow.lean); [The state as an observer's bookkeeping, Observers Are All You Need](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/observers_are_all_you_need.pdf); [Lüders' rule in Lean](https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/EventAlgebra/Lueders.lean); [The one update that leaves every sure state alone, in Lean](https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/EventAlgebra/InstrumentSelectionByCertainStates.lean); [The swing, the copy and a reading, drawn in the browser](https://particles.floatingpragma.ai/#patch); [Paired charge in the Collider](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge)
+
+Link: https://floatingpragma.ai/faq/#why-do-observers-experience-wave-function-collapse. Read more: [Chapter 19: Why Can't You Ask Everything At Once?](https://oph-book.floatingpragma.ai/chapter/chapter-19), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28).
 
 ### Why don't we see quantum effects in everyday life?
 

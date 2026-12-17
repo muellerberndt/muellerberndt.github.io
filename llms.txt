@@ -145,6 +145,7 @@ Theorems and the records of the running model carry parts 1 to 3. The size of th
 - [Why does watching which slit a particle goes through destroy the interference pattern?](https://floatingpragma.ai/faq/why-does-watching-the-slit-destroy-the-pattern/)
 - [Does observing something change it? (the observer effect)](https://floatingpragma.ai/faq/does-observing-change-what-is-observed/)
 - [What is the Born rule?](https://floatingpragma.ai/faq/what-is-the-born-rule/)
+- [Why do observers experience wave-function collapse?](https://floatingpragma.ai/faq/why-do-observers-experience-wave-function-collapse/)
 - [Why don't we see quantum effects in everyday life?](https://floatingpragma.ai/faq/why-dont-we-see-quantum-effects/)
 - [Can Wigner and his friend give different accounts of the same measurement?](https://floatingpragma.ai/faq/wigners-friend/)
 - [Is the quantum Zeno effect the same as Zeno’s paradox?](https://floatingpragma.ai/faq/quantum-zeno-effect/)
