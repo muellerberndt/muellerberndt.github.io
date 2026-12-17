@@ -1304,15 +1304,15 @@ Figure: A fixed screen gives a cosmological constant, whose pressure-to-density 
 
 $$ w = \frac{p}{\rho c^{2}} = -1 $$
 
-The equation of state $w$ is pressure $p$ over energy density $\rho c^2$. A cosmological constant has $w = -1$ at every epoch, which is what a capacity that never changes gives.
+The equation of state $w$ is pressure $p$ over energy density $\rho c^2$. A cosmological constant has $w = -1$ at every epoch, which is what a screen of fixed size gives.
 
 $$ \frac{\ddot a}{a} = -\frac{4\pi G}{3}\left(\rho + \frac{3p}{c^{2}}\right) $$
 
 The acceleration equation for the scale factor $a$, with $\rho$ as mass density. Ordinary matter decelerates the expansion. With $p = -\rho c^2$ the bracket turns negative and the expansion speeds up.
 
-$$ \Lambda\,\ell_P^{2} = \frac{3\pi}{N} $$
+$$ \Lambda = \frac{12\pi}{A} $$
 
-The relation in Planck units: $N$ is the number of records the screen, every observer's horizon, can hold, a quarter of its area. A very large capacity means a very small constant $\Lambda$.
+The constant in Planck units, with $A$ the area of the screen, every observer's horizon. A very large area means a very small constant $\Lambda$.
 
 See also: Why is the cosmological constant so small? (https://floatingpragma.ai/faq/#why-is-the-cosmological-constant-so-small), Why are dark energy and matter important at roughly the same cosmic epoch? (https://floatingpragma.ai/faq/#dark-energy-coincidence), Why does the enormous calculated vacuum energy not curve the universe enormously? (https://floatingpragma.ai/faq/#vacuum-energy-problem)
 
