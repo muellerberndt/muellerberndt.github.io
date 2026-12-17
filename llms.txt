@@ -1,26 +1,27 @@
 # Observer Patch Holography (OPH)
 
-> OPH is a rigorous, consistent and complete description of the unified, self-creating computational Universe we inhabit.
+> OPH proposes that the Universe is what its observers agree on, and builds that idea as a program you can run.
 
-OPH stands for Observer Patch Holography. The basic equation is self-reference, T(U) = U: a universe that explains itself without breaking the laws of logic exists. The story has five parts.
+OPH stands for Observer Patch Holography. Its claim: OPH is the most successful candidate for a theory of everything that exists today, measured by rigorous mathematical logic, machine-checked theorems, proof by simulation, pure logic and completeness. The basic equation is self-reference, T(U) = U: a universe that explains itself without breaking the laws of logic exists. The story has five parts.
 
-1. Layer 1 computes the laws. The surface is a sphere of triangles, and every triangle holds a native observer, an icosahedral cell with twelve ports, the echosahedron. Native observers do not think. Each executes one fixed repair rule, the reciprocal seam law, and the laws of physics are what the repairs leave.
-2. A patch is a history. Every observer keeps a journal, and after k rounds the journal holds exactly the cells within k contacts. On a fine screen the history on a patch reads as a quantum field in two dimensions of space and one of time.
-3. The patches share a world. From the same records each observer reconstructs a ball of space around itself, observers hold one common order of events, and gravity is the budget that makes what is inside a ball fit on its boundary: one four-dimensional spacetime.
+1. Layer 1 computes the laws. The surface is a sphere of triangles, and every triangle holds a native observer, an icosahedral cell with twelve ports, the echosahedron. Native observers do not think. Each executes one fixed repair rule, the reciprocal seam law. The sphere starts uniformly random, and the laws of physics are what the repairs leave.
+2. A patch is a history. Every observer keeps a journal, and after k rounds the journal holds exactly the cells within k contacts. Each observer's records are described as its own quantum field in two dimensions of space and one of time, and they obey Born's rule.
+3. One spacetime with gravity. Two readings of the patch field supply a third direction, so each observer reconstructs a ball of space from the inside. The ball grows out of the observer's own frame as its clock ticks: shell k holds the reports that first reached it at tick k, range is a round trip timed on its clock, bearing the direction of arrival. The screen bounds the ball as its horizon: with a ruler and a clock the ball is the static patch of de Sitter space, and the cosmological constant is 12π/A, A the area of the screen. What the ball holds must fit on its two-dimensional surface, so where entropy goes in at fixed volume the boundary pays in area and volumes contract: on small balls in ten frames that is Einstein's equation. All observers share one order of events: one four-dimensional spacetime.
 4. Layer 2 lives in it. On stable laws lasting patterns build up: stars, planets, molecules, plants, animals, humans, each a patch of very many cells that acts as one observer. That such patterns form on this sphere is the hypothesis.
-5. The loop closes. Every consistent solution of T(U) = U is a valid universe, and OPH claims no uniqueness. The hypothesis is that ours is the sphere split 202 times, built by advanced layer 2 observers: future humans, seen from where we stand.
+5. The loop closes. Every consistent solution of T(U) = U is a valid universe, and OPH claims no uniqueness. The hypothesis is that ours is the sphere split 202 times, built by advanced layer 2 observers: future humans, seen from where we stand. OPH does not prove that we live in that sphere. It shows that the holographic world that emerges there would be indistinguishable, to its observers, from our Universe.
 
-Theorems and the records of the running model carry parts 1 to 3. The size of the sphere gives a value for the cosmological constant, 1.7 percent below the one the Planck satellite infers, and an expansion rate of 66.79 km/s/Mpc beside Planck's 67.4 ± 0.5. General relativity takes that constant as an input. The decisive test is empirical and in progress: predictions are frozen on the Bitcoin blockchain before the data are read. OPH is developed by Bernhard Mueller at Pragma Research.
+Theorems and the records of the running model carry parts 1 to 3. The size of the sphere gives a value for the cosmological constant, 1.7 percent below the one the Planck satellite infers, and an expansion rate of 66.79 km/s/Mpc beside Planck's 67.4 ± 0.5. General relativity takes that constant as an input. Where the case is weaker: the DESI fit wants a vacuum 4.3 standard deviations stronger and the distance ladder a faster expansion; the 202 splits and the area of one cell (from the electromagnetic coupling) are two inputs from observation; de Sitter space is proved given a ruler and a clock, and that these are the observers' own instruments awaits a formal proof; Einstein's equation follows by theorem from the balance of entropy and area in ten frames, and the reading with free rulers and clocks is open; the global form of the gauge group and which excitation is which particle are open. The decisive test is empirical: predictions are frozen on the Bitcoin blockchain before the data are read. OPH is developed by Bernhard Mueller at Pragma Research.
 
 ## Main sources
 - [Papers, Lean proofs and code](https://github.com/FloatingPragma/observer-patch-holography): the theory, the proofs and the program, with the story and its evidence in the README
 - [Observers Who Read Their Universe into Existence, PhilPapers](https://philpapers.org/rec/MUEFOC): the main paper
-- [Overview of the main paper](https://floatingpragma.ai/paper/)
-- [Observers Are All You Need, Zenodo](https://doi.org/10.5281/zenodo.18288113)
+- [Overview of the main paper and the papers of release r2083](https://floatingpragma.ai/paper/)
+- [Observers Are All You Need](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/observers_are_all_you_need.pdf): the whole argument in plain words
+- [The paper stack on Zenodo](https://doi.org/10.5281/zenodo.24191882)
 - [Frozen predictions](https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/FROZEN_PREDICTION_LADDER.md): registered before the data are read, with Bitcoin timestamps
 
 ## Read and explore
-- [OPH in 60 seconds](https://floatingpragma.ai/oph/): the story in five parts, with the argument in eight pictures and answers to common questions
+- [OPH in 60 seconds](https://floatingpragma.ai/oph/): the story in five parts, the holographic chain from the screen to gravity in four pictures, the argument in eight pictures, what OPH claims and answers to common questions
 - [Experiments](https://floatingpragma.ai/experiments/): the evidence for each part of the story, measured on the reciprocal seam law
 - [The Collider](https://ldc.floatingpragma.ai/): the reciprocal seam law on the Level 202 screen, with the holographic world its observers reconstruct from their records, in the browser
 - [OPH simulation](https://floatingpragma.ai/oph/simulation/): what the simulator computes and how to open it

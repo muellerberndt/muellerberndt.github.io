@@ -642,6 +642,11 @@ body.doc-page { display: block; }
 .explained .next .links { justify-content: center; flex-wrap: wrap; gap: 10px 22px; margin-top: 16px; font-size: .8rem; }
 .explained .argument { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .explained .argument img { display: block; width: 100%; height: auto; filter: invert(1) hue-rotate(180deg); }
+.explained .chain { margin-top: 26px; }
+.explained .chain img { filter: none; }
+.explained .schematic { position: relative; left: 50%; width: min(1120px, calc(100vw - 32px)); margin: 26px 0 22px; transform: translateX(-50%); }
+.explained .schematic img { display: block; width: 100%; height: auto; filter: invert(1) hue-rotate(180deg); }
+.explained .schematic figcaption { max-width: 640px; margin: 10px auto 0; }
 .doc .argument-note { margin: 16px 0 0; }
 @media (max-width: 560px) {
   .explained .argument { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(78vw, 300px); overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 10px; }

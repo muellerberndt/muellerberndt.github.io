@@ -411,100 +411,107 @@
     ctx.fillText(text, x, y);
     ctx.restore();
   }
+  // 3. The holographic chain in observer P's own view. Each tick of P's clock adds a shell: the reports that
+  // first reached P at that tick, arriving from their bearings. The shells crowd toward the screen, which is
+  // P's horizon: read with a ruler and a clock, the static de Sitter patch with Λ = 12π/A. Then entropy goes
+  // into a small ball at fixed volume, the boundary pays in area and the ball contracts. There is no global
+  // grid and no global clock: every tick is P's, and Q keeps its own.
+  const SHELLS = 9;
+  const shellR = (k) => 1 - Math.exp(-k / 2.6);
+  const BEARINGS = [...Array(11)].map((_, i) => (i / 11) * Math.PI * 2 + ((Math.abs(Math.sin(i * 12.9898) * 43758.5453) % 1) - 0.5) * 0.5);
+  const DOTS = [...Array(26)].map((_, i) => { const a = Math.abs(Math.sin(i * 78.233) * 12345.678) % 1, b = Math.abs(Math.sin(i * 39.425) * 9876.54) % 1; return [Math.sqrt(a) * 0.9, b * Math.PI * 2, i]; });
   function reality(ctx, w, h, t) {
-    const split = seg(t, 0.02, 0.14), show = seg(t, 0.1, 0.24), tilt = seg(t, 0.12, 0.32), curve = seg(t, 0.3, 0.45);
-    const S = Math.min(w, h);
-    const left = { x: 0, y: lerp(0, h * 0.08, split), w: lerp(w, w / 2, split), h: lerp(h, h * 0.9, split) };
-    const u = Math.max(0, (t - 0.06) / 0.94);
-    const out = drawField(ctx, left, SIM2, u);
-    label(ctx, "WHAT THE SIMULATION DOES", w * 0.25, h * 0.11, S, show);
-    label(ctx, "WHAT OBSERVERS SEE", w * 0.75, h * 0.11, S, show);
-    if (show <= 0) return;
-    // Divider.
+    const S = Math.min(w, h), cx = w * 0.5, cy = h * 0.46, RH = 0.355 * S;
+    const kf = seg(t, 0.03, 0.46) * SHELLS, k = Math.min(SHELLS, Math.floor(kf + 1e-9)), fr = kf - k;
+    const hor = seg(t, 0.44, 0.56), q = seg(t, 0.5, 0.6) * (1 - seg(t, 0.66, 0.72)), src = seg(t, 0.68, 0.76), pull = seg(t, 0.74, 0.92);
+    const sa = -0.55, sx = cx + RH * 0.52 * Math.cos(sa), sy = cy + RH * 0.52 * Math.sin(sa), sig = 0.16 * S;
+    // Points near the source move toward it once the ball has taken in entropy.
+    const bend = (x, y) => { const d = Math.hypot(x - sx, y - sy), m = pull * 0.38 * Math.exp(-(d * d) / (2 * sig * sig)); return [x + (sx - x) * m, y + (sy - y) * m]; };
+    label(ctx, "WHAT OBSERVER P RECONSTRUCTS", w * 0.5, h * 0.075, S, 1);
+    // The horizon: the screen, reached by the shells.
     ctx.save();
-    ctx.strokeStyle = rgba(GLOW, 0.2 * show);
-    ctx.beginPath();
-    ctx.moveTo(w / 2, h * 0.1);
-    ctx.lineTo(w / 2, h * 0.95);
+    glow(ctx, S, GLOW, 0.03 * hor);
+    ctx.strokeStyle = rgba(GLOW, 0.15 + 0.75 * hor);
+    ctx.lineWidth = Math.max(1, (0.002 + 0.004 * hor) * S);
+    circle(ctx, cx, cy, RH);
     ctx.stroke();
     ctx.restore();
-    // Readout: the same lattice tilted into a fabric, curved around the current twists.
-    const { nodes, edges, R } = LAT;
-    const box = { x: w / 2, y: h * 0.08, w: w / 2, h: h * 0.9 };
-    const s = Math.min(box.w, box.h), cx = box.x + box.w / 2, unit = (0.42 * s) / (R + 0.4);
-    const ft = Math.min(SIM2.steps - 1.001, u * SIM2.steps), k = Math.floor(ft), fr = ft - k;
-    const here = [lerp(SIM2.smooth[k][0], SIM2.smooth[k + 1][0], fr), lerp(SIM2.smooth[k][1], SIM2.smooth[k + 1][1], fr)];
-    const depthAt = (x, y) => Math.exp(-((x - here[0]) ** 2 + (y - here[1]) ** 2) / 2.4);
-    const proj = (x, y, z) => {
-      const f = lerp(1, 1.3, tilt) / (1 + 0.5 * tilt * ((-y / R + 1) / 2));
-      return [cx + x * unit * f, box.y + box.h * lerp(0.5, 0.45, tilt) + (y * unit * lerp(1, 0.4, tilt) + z * unit * 1.5 * tilt) * f];
-    };
-    // Left: earlier cores fade where the twist was rebuilt before.
+    // Shells, one per tick of P's clock.
     ctx.save();
-    const seen = [];
-    for (let q = 0; q < k; q++) if (!seen.length || SIM2.core[q] !== seen[seen.length - 1][0]) seen.push([SIM2.core[q], q]);
-    seen.slice(0, -1).forEach(([c, q], i, arr) => {
-      const age = (arr.length - i) / 6;
-      ctx.strokeStyle = rgba("#ffffff", Math.max(0, 0.6 - age * 0.6));
-      ctx.lineWidth = Math.max(1, 0.0025 * S);
-      circle(ctx, out.cx + c[0] * out.unit, out.cy + c[1] * out.unit, 0.012 * S);
+    ctx.lineWidth = Math.max(1, 0.0022 * S);
+    for (let j = 1; j <= Math.min(SHELLS, k + 1); j++) {
+      const a = j <= k ? 1 : fr, r = RH * shellR(j);
+      ctx.strokeStyle = rgba(GLOW, a * (0.75 - 0.045 * j));
+      ctx.beginPath();
+      for (let n = 0; n <= 120; n++) { const th = (n / 120) * Math.PI * 2, [x, y] = bend(cx + r * Math.cos(th), cy + r * Math.sin(th)); ctx[n ? "lineTo" : "moveTo"](x, y); }
       ctx.stroke();
-    });
-    ctx.restore();
-    // The readout is a continuum: a fine fabric whose well keeps one shape and depth, because the
-    // particle's mass does not change. Only its position moves.
-    ctx.save();
-    ctx.globalAlpha = show;
-    ctx.lineWidth = Math.max(1, 0.0018 * s);
-    ctx.strokeStyle = rgba(GLOW, 0.5);
-    glow(ctx, s, GLOW, 0.012);
-    const GX = R, GY = R * 0.87, M = 30, SUB = 60;
-    ctx.beginPath();
-    for (let a = 0; a <= M; a++) {
-      const gx = -GX + (2 * GX * a) / M;
-      for (let b2 = 0; b2 <= SUB; b2++) { const gy = -GY + (2 * GY * b2) / SUB; const [x, y] = proj(gx, gy, depthAt(gx, gy) * curve); ctx[b2 ? "lineTo" : "moveTo"](x, y); }
-      const gy0 = -GY + (2 * GY * a) / M;
-      for (let b2 = 0; b2 <= SUB; b2++) { const gx2 = -GX + (2 * GX * b2) / SUB; const [x, y] = proj(gx2, gy0, depthAt(gx2, gy0) * curve); ctx[b2 ? "lineTo" : "moveTo"](x, y); }
     }
-    ctx.stroke();
     ctx.restore();
-    // Right: one particle gliding through the continuum with its trail, spacetime curved around it.
-    ctx.save();
-    ctx.globalAlpha = show;
-    ctx.strokeStyle = "rgba(255,255,255,.7)";
-    ctx.lineWidth = Math.max(1.5, 0.005 * s);
-    glow(ctx, s, GLOW, 0.02);
-    ctx.beginPath();
-    for (let q = Math.max(0, k - 90); q <= k; q++) {
-      const [x0, y0] = SIM2.smooth[q], [x, y] = proj(x0, y0, depthAt(x0, y0) * curve);
-      ctx[q === Math.max(0, k - 90) ? "moveTo" : "lineTo"](x, y);
-    }
-    const [hx, hy] = proj(here[0], here[1], curve);
-    ctx.lineTo(hx, hy);
-    ctx.stroke();
-    ctx.restore();
-    const r = 0.06 * s, pulse = 0.85 + 0.15 * Math.sin(t * 30);
-    const g = ctx.createRadialGradient(hx, hy, 0, hx, hy, r);
-    g.addColorStop(0, rgba("#ffffff", show * pulse));
-    g.addColorStop(0.25, rgba(GLOW, 0.9 * show * pulse));
-    g.addColorStop(1, rgba(GLOW, 0));
-    ctx.fillStyle = g;
-    circle(ctx, hx, hy, r);
-    ctx.fill();
-    tag(ctx, "A", hx + 0.03 * s, hy - 0.03 * s, s, show);
-    const cap = (text, x, y) => {
+    // Reports of the newest shell travel in to P along their bearings.
+    if (k < SHELLS && fr > 0 && fr < 1) {
+      const r = RH * shellR(k + 1) * (1 - fr);
       ctx.save();
-      ctx.globalAlpha = show;
-      ctx.fillStyle = rgba(INK, 0.8);
-      ctx.font = `${Math.round(0.022 * S)}px ui-monospace, "SF Mono", Menlo, monospace`;
-      ctx.textAlign = "center";
-      ctx.fillText(text, x, y);
+      ctx.fillStyle = "rgba(255,220,230,.95)";
+      BEARINGS.forEach((b) => { circle(ctx, cx + r * Math.cos(b + k * 0.7), cy + r * Math.sin(b + k * 0.7), 0.007 * S); ctx.fill(); });
+      ctx.restore();
+    }
+    // Q keeps its own clock and its own shells; they agree with P's where their records compare.
+    if (q > 0) {
+      const qx = cx - RH * 0.38, qy = cy + RH * 0.3;
+      ctx.save();
+      ctx.strokeStyle = rgba("#ffb547", 0.55 * q);
+      ctx.lineWidth = Math.max(1, 0.002 * S);
+      ctx.setLineDash([0.012 * S, 0.01 * S]);
+      [0.07, 0.13, 0.18].forEach((f) => { circle(ctx, qx, qy, f * S); ctx.stroke(); });
+      ctx.setLineDash([]);
+      ctx.fillStyle = rgba("#ffb547", q);
+      circle(ctx, qx, qy, 0.012 * S);
+      ctx.fill();
+      ctx.restore();
+      tag(ctx, "Q", qx + 0.02 * S, qy - 0.02 * S, S, q);
+    }
+    // The source: entropy goes into a small ball at fixed volume, and its boundary pays in area.
+    if (src > 0) {
+      const rb = 0.11 * S, rs = rb * (1 - 0.2 * pull);
+      ctx.save();
+      ctx.globalAlpha = src;
+      ctx.strokeStyle = rgba(INK, 0.45);
+      ctx.lineWidth = Math.max(1, 0.0018 * S);
+      ctx.setLineDash([0.01 * S, 0.008 * S]);
+      circle(ctx, sx, sy, rb);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.strokeStyle = "#ffb547";
+      ctx.lineWidth = Math.max(1.5, 0.004 * S);
+      glow(ctx, S, "#ffb547", 0.012);
+      circle(ctx, sx, sy, rs);
+      ctx.stroke();
+      ctx.shadowBlur = 0;
+      ctx.fillStyle = rgba(GLOW, 0.95);
+      const n = Math.round(6 + 20 * pull);
+      DOTS.slice(0, n).forEach(([f, a]) => { circle(ctx, sx + f * rs * Math.cos(a), sy + f * rs * Math.sin(a), 0.0055 * S); ctx.fill(); });
+      ctx.restore();
+    }
+    // P at the centre.
+    ctx.save();
+    glow(ctx, S, "#ffb547", 0.02);
+    ctx.fillStyle = "#ffb547";
+    circle(ctx, cx, cy, 0.014 * S);
+    ctx.fill();
+    ctx.restore();
+    tag(ctx, "P", cx + 0.02 * S, cy - 0.02 * S, S, 1);
+    const cap = (a, b) => {
+      ctx.save();
+      ctx.fillStyle = rgba(INK, 0.85);
+      ctx.font = `${Math.round(0.03 * S)}px ui-monospace, "SF Mono", Menlo, monospace`;
+      ctx.textAlign = "left";
+      ctx.fillText(a, w * 0.035, h * 0.9);
+      ctx.fillText(b, w * 0.035, h * 0.955);
       ctx.restore();
     };
-    cap("defect A: the twist is rebuilt", w * 0.25, h * 0.88);
-    cap("one place over, again and again", w * 0.25, h * 0.92);
-    cap("particle A: moves smoothly,", w * 0.75, h * 0.88);
-    cap("spacetime curves around it", w * 0.75, h * 0.92);
+    if (t < 0.47) cap(`P's clock, tick ${k}: shell ${k} holds`, "the reports that first reached P");
+    else if (t < 0.7) cap("the screen is P's horizon: with ruler and", "clock, the de Sitter static patch, \u039b = 12\u03c0/A");
+    else cap("entropy in at fixed volume: the boundary", "pays in area, volumes contract. Gravity.");
   }
 
   // A patch is a history. Cells are triangles with three neighbours each; news crosses one contact per
@@ -604,7 +611,7 @@
     ctx.textAlign = "center";
     ctx.fillText(`round ${k}: the journal holds`, lx, h * 0.93);
     ctx.fillText(k === 0 ? "its own record" : k === 1 ? "every cell 1 contact away" : `every cell within ${k} contacts`, lx, h * 0.97);
-    ctx.fillText("one sheet per round:", rx, h * 0.93);
+    ctx.fillText("one sheet per tick of its own clock:", rx, h * 0.93);
     ctx.fillText("two directions of space, one of time", rx, h * 0.97);
     ctx.restore();
   }
@@ -667,23 +674,18 @@
     ctx.stroke();
     return [x + Math.cos(arm) * 0.08 * u, sh + Math.sin(arm) * 0.08 * u];
   }
-  function miniFabric(ctx, x, y, size, a = 0.55) {
+  // The world seen from inside: an observer's ball of shells up to its horizon, no grid behind it.
+  function miniBall(ctx, x, y, size, a = 0.55) {
+    const gcx = x + 0.47 * size, gcy = y + 0.27 * size, R = 0.2 * size;
+    ctx.save();
     ctx.strokeStyle = rgba(GLOW, a);
-    const gcx = x + 0.47 * size, gcy = y + 0.25 * size, M = 9;
-    const gp = (u, v) => {
-      const f = 1 / (1 + 0.5 * ((v + 1) / 2)), z = -0.6 * Math.exp(-(u * u + v * v) / 0.16);
-      return [gcx + u * 0.3 * size * f, gcy + (-v * 0.12 * size - z * 0.2 * size) * f];
-    };
-    ctx.beginPath();
-    for (let i = 0; i < M; i++)
-      for (const dir of [0, 1])
-        for (let j = 0; j < M; j++) {
-          const a1 = (i / (M - 1)) * 2 - 1, b1 = (j / (M - 1)) * 2 - 1;
-          const [px, py] = dir ? gp(b1, a1) : gp(a1, b1);
-          ctx[j ? "lineTo" : "moveTo"](px, py);
-        }
-    ctx.stroke();
-    return [gcx, gcy + 0.1 * size];
+    [0.3, 0.55, 0.75, 0.88, 0.96, 1].forEach((f, i) => { ctx.globalAlpha = i === 5 ? 1 : 0.55 + 0.08 * i; circle(ctx, gcx, gcy, f * R); ctx.stroke(); });
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = "#ffb547";
+    circle(ctx, gcx, gcy, Math.max(1, 0.018 * size));
+    ctx.fill();
+    ctx.restore();
+    return [gcx, gcy];
   }
   // phase u in [0, 1] drives the story; inner worlds are drawn finished (u = 1).
   function world(ctx, x, y, size, depth, s, u) {
@@ -692,7 +694,7 @@
     ctx.lineWidth = Math.max(0.6, Math.min(0.004 * s, size * 0.006));
     ctx.strokeStyle = rgba(GLOW, 0.8);
     ctx.strokeRect(x, y, size, size);
-    const [fx, fy] = miniFabric(ctx, x, y, size);
+    const [fx, fy] = miniBall(ctx, x, y, size);
     // Blackboard with the closure rule.
     const bx = x + 0.05 * size, by = y + 0.5 * size, bw = 0.3 * size, bh = 0.17 * size;
     ctx.strokeStyle = rgba(GLOW, 0.45);
@@ -743,7 +745,7 @@
     ctx.strokeStyle = rgba(INK, 0.9);
     const hand = stick(ctx, px, y + 0.9 * size, size, arm, walking ? u * 140 : 0);
     if (u < 0.18 && depth === 0) {
-      // Telescope and measurement dots running from the fabric into it.
+      // Telescope and measurement dots running from the ball into it.
       ctx.strokeStyle = "#ffffff";
       ctx.lineWidth = Math.max(1, 0.008 * size);
       ctx.beginPath();
