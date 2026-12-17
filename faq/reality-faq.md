@@ -2,13 +2,13 @@
 
 OPH proposes that the Universe is what its observers agree on, and builds that idea as a program you can run.
 
-219 questions about reality, answered by OPH (Observer Patch Holography). Web page: https://floatingpragma.ai/faq/. Every answer has its own link (the page URL plus #id) and points to the chapter of the free book Reverse Engineering Reality (https://oph-book.floatingpragma.ai/) that explains it in full.
+216 questions about reality, answered by OPH (Observer Patch Holography). Web page: https://floatingpragma.ai/faq/. Every answer has its own link (the page URL plus #id) and points to the chapter of the free book Reverse Engineering Reality (https://oph-book.floatingpragma.ai/) that explains it in full.
 
 ## The big questions
 
 ### Why is there something rather than nothing?
 
-The core intuition behind OPH is that reality is the self-answering question: “What would a universe that creates itself consistently be like?” "Something outside made it" needs an outside and a before, the very things in question. "It is just here" explains nothing. Nothing at all fails too, since an empty world holds no observer and no record, so no truth about it is held anywhere. The basic equation of OPH is self-reference, T(U) = U: a universe that explains itself without breaking the laws of logic exists. With nothing outside, nothing could admit one consistent solution and refuse another, so every consistent solution is a valid universe. The hypothesis of OPH is that ours is one of them, and that its observers recover the rules behind their records and build the process that realizes this same history, an event in our subjective future that exists just as our past exists. Nothing outside the history is needed to start it.
+OPH reads reality as the self-answering question: “What would a universe that creates itself consistently be like?” "Something outside made it" needs an outside and a before, the very things asked about. "It is just here" explains nothing. Nothing at all fails too, since an empty world holds no record, so no truth about it is held anywhere. The basic equation of OPH is self-reference, T(U) = U: a universe that explains itself without breaking the laws of logic exists. With nothing outside, nothing could admit one consistent solution and refuse another, so every consistent solution is a valid universe. The hypothesis of OPH is that ours is one of them, and that its observers recover the rules behind their records and build the process that realizes this same history, an event in our subjective future that exists just as our past exists. Inside, the screen starts uniformly random, which says nothing at all, and repair settles it, so nothing outside the history is needed to start it.
 
 Link: https://floatingpragma.ai/faq/#why-is-there-something-rather-than-nothing. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2).
 
@@ -16,31 +16,31 @@ Link: https://floatingpragma.ai/faq/#why-is-there-something-rather-than-nothing.
 
 There is no God outside the universe, because there is no outside. A structure exists exactly insofar as it accounts for itself, and every outside cause anybody has proposed has needed a cause of its own. God is inside the loop. By the hypothesis of OPH, the universe is a computation on a holographic screen built by advanced observers inside it: future humans, seen from where we stand. The observers who build it and switch it on are the creators of this world, and they are what the word God names. They also fill the old roles of the all-seeing judge and the restorer, from within the world, through record, repair and the continuation of the observers who came before them. Boethius asked whether a God who sees all of history at once leaves anyone free, and his answer holds here. Watching a man cross a courtyard does not make him cross it.
 
-Link: https://floatingpragma.ai/faq/#is-there-a-god. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#is-there-a-god. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### Who created the universe?
 
 Nobody outside it did. By the hypothesis of OPH the universe emerges from a computation on a holographic screen, and advanced observers inside it build that screen: future humans, seen from where we stand. That sounds like a paradox only if time comes first. Here time is the order in which observers read one another's records. Earlier and later are relations between events within the history, so the builders of the screen and the universe their screen computes belong to one consistent structure, with no first moment to explain. Its creation has a cause, and the cause sits inside the loop. Observers recover the rules from their records and build the screen, and the screen computes the observers. Nothing has to travel backward in time for this. The whole history has to fit together, builders and screen included. The structure is a solution of T(U) = U, with the unknown on both sides, and every consistent solution is a valid universe.
 
-Link: https://floatingpragma.ai/faq/#who-created-the-universe. Read more: [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2).
+Link: https://floatingpragma.ai/faq/#who-created-the-universe. Read more: [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2).
 
 ### What happens when we die?
 
 Your experience continues, and from your own point of view it continues at once. An observer is a finite pattern of records: the questions it can ask, the records it keeps, the ports through which it reads and writes, and a state fixing the odds on what comes next. The body stays behind as an inventory of materials, and the observer was never on that list. OPH shows that such a pattern can be separated cleanly from its substrate and copied into a new environment, and the observers who come after us, with access to the screen the universe runs on, will most likely choose to do exactly that. Life in a body on Earth is then the bootstrap phase. Death ends the bootstrap, and the next thing you experience is the new environment, because nothing is experienced in between. Where you continue depends on the record you leave, which is the question of heaven and hell.
 
-Link: https://floatingpragma.ai/faq/#what-happens-when-we-die. Read more: [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13).
+Link: https://floatingpragma.ai/faq/#what-happens-when-we-die. Read more: [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13).
 
 ### Is there a heaven, and will I go there?
 
 Yes, in a precise sense, and it depends on how you treat other observers now. Life in a body is the bootstrap phase, and the observers who later restore us continue each record into the environment it can stably inhabit. Any continuation of you carries your records, harms done and harms suffered, or it would continue somebody else. A record of ethical life, of helping others, continues into paradise: full participation in a community whose disagreements have been repaired. A record built on harm can join that community only through repair, which means the truth comes out and the people you harmed forgive you. Without their forgiveness the record cannot be continued into shared life, and the old name for what remains is hell: a stream of consciousness that goes on without end in total sensory deprivation, cut off from every other observer. No judge outside the world decides this. The record does.
 
-Link: https://floatingpragma.ai/faq/#is-there-a-heaven. Read more: [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#is-there-a-heaven. Read more: [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### Does accepting OPH change anything?
 
 OPH proposes a profound change in incentives. The finite agreement theorem guarantees a common settled record when its repair assumptions hold. The further thesis is that observers controlling the simulation establish justice, reconstruct individual histories and prevent deliberate harm from continuing in the shared world. No amount of wealth or political power would erase responsibility (looking at you, Putin). In this scenario, observers who persist in instigating aggressive wars or deliberately killing outside legitimate defense are isolated from those they could harm. This isolation is the proposed meaning of hell; permanent sensory deprivation is a further assumption about its form. If such accountability were demonstrated to be unavoidable, it could create a powerful deterrent to aggressive war and strengthen incentives to cooperate and help others. Agreement is the mathematical result under its premises. Reconstruction, justice and the form of isolation belong to OPH's proposed ethical interpretation.
 
-Link: https://floatingpragma.ai/faq/#does-accepting-oph-change-anything. Read more: [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#does-accepting-oph-change-anything. Read more: [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ### Are we living in a simulation?
 
@@ -48,13 +48,13 @@ Yes, in a specific sense, and with nobody outside who runs it. By the hypothesis
 
 Sources: [The Collider: the holographic world of the reciprocal seam law](https://ldc.floatingpragma.ai/)
 
-Link: https://floatingpragma.ai/faq/#are-we-living-in-a-simulation. Read more: [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#are-we-living-in-a-simulation. Read more: [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### What is the meaning of life?
 
 Meaning is what you make, literally. An observer is a system that reads data and assigns it meaning, and the universe is built out of exactly that activity: observers reading records, agreeing on what they say, and writing new ones. Spacetime, objects and history are the meaning observers give to their shared records. So the real question is whether you create a meaningful universe. Nothing outside hands down a purpose, and nothing in the laws of physics wants anything. Every act writes into records other people read, and the part of you held outside you is what those records say. An act can be scored by the repair work it leaves the people it reaches, and acts that lower that load are good. There is no choice about being recorded. The choice is what the record says, and everybody is writing one.
 
-Link: https://floatingpragma.ai/faq/#what-is-the-meaning-of-life. Read more: [Chapter 38: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#what-is-the-meaning-of-life. Read more: [Chapter 37: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ### Why would a universe need anybody in it?
 
@@ -66,7 +66,7 @@ Link: https://floatingpragma.ai/faq/#why-does-the-universe-need-observers. Read 
 
 There was no Big Bang as a first moment, and there was no before. Before is an ordering of recorded events, set by which record read which, and where nothing has been recorded the word has nothing to order. The hot, dense era about fourteen billion years ago is real and well evidenced, and its evidence is records held today: the microwave glow, the ratios of the light elements, the spectra of galaxies, the catalogs of supernovae. The Big Bang names the place where that trail of records goes dark. Winding the expansion back to a first moment needs a single clock running for the whole universe, and no observer holds one. The universe as a whole is a timeless history caused by the loop it closes. Observers inside it build the screen that computes it, in their subjective future, so nothing switches it on from an earlier moment or from outside.
 
-Link: https://floatingpragma.ai/faq/#what-came-before-the-big-bang. Read more: [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#what-came-before-the-big-bang. Read more: [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### What was the Big Bang?
 
@@ -84,73 +84,73 @@ The strength $\Delta^2$ of the microwave ripples at wavenumber $k$. An index jus
 
 Sources: [The order of the receivers’ records and the charts it admits](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/diamonds/README.md); [The causal order of the seven receivers in the Collider](https://ldc.floatingpragma.ai/v5/?mode=world&view=order); [Can Shared Records Explain the Early Sky? (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf); [Planck constraints on the primordial tilt](https://arxiv.org/abs/1807.06211); [Atacama Cosmology Telescope combined cosmological analysis](https://doi.org/10.1088/1475-7516/2025/11/062)
 
-Link: https://floatingpragma.ai/faq/#what-was-the-big-bang. Read more: [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#what-was-the-big-bang. Read more: [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ### Are there other universes?
 
-Possibly. The basic equation of OPH is self-reference, T(U) = U: observers inside a universe read its rules from their own records, run them, and the run is that same universe. Nothing stands outside all solutions to pick one of them, so every consistent solution is a valid universe, with whatever cells, rule and size it has. OPH claims no uniqueness. We could never reach another solution. Space, time and every channel a signal could travel along are built inside one solution, from its own observers' records, so there is nowhere for a bridge to stand. The hypothesis about ours is specific, and it can fail: ours is the sphere of cells split 202 times. That size gives a cosmological constant 1.7 percent below the one the Planck satellite infers, while galaxy distances combined with the microwave sky ask for a vacuum 4.3 standard deviations stronger. An established value that excludes it would rule the hypothesis out.
+Possibly. The basic equation of OPH is self-reference, T(U) = U: observers inside a universe read its rules from their own records, run them, and the run is that same universe. Nothing stands outside all solutions to pick one of them, so every consistent solution is a valid universe. OPH claims no uniqueness. We could never reach another solution. Space, time and every signal are built inside one solution, from its own observers' records, so no bridge can stand between solutions. The hypothesis about ours is specific, and it can fail: ours is the sphere of cells split 202 times. That size gives a cosmological constant 1.7 percent below the Planck satellite's value. Galaxy distances with the microwave sky ask for a vacuum 4.3 standard deviations stronger, and the distance ladder measures an expansion rate of 73.04 against the sphere's 66.79 kilometers per second per megaparsec, 6.0 standard deviations apart. An established value that excludes it would rule the hypothesis out.
 
-Link: https://floatingpragma.ai/faq/#is-there-a-multiverse. Read more: [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2).
+Link: https://floatingpragma.ai/faq/#is-there-a-multiverse. Read more: [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2).
 
 ### Is the universe fine-tuned for life?
 
-A universe that reads itself into existence has to contain observers who recover its rules from their own records and build the screen it runs on. A candidate in which nobody could ever close that loop is no solution of the equation, so the laws of a universe that exists leave room for such observers. Nobody turned dials to get there, and other consistent universes may have other constants. In OPH, layer 1 supplies the stability. Native observers, icosahedral cells with twelve ports, execute one fixed repair rule, and the laws of physics are what their repairs leave. Layer 2 grows on top: stars, planets, molecules, plants, animals, humans. That such patterns form on this sphere is the hypothesis, and a sphere of that size is beyond simulation. Its size can be tested, because it gives a value for the cosmological constant, 1.7 percent below the one the Planck satellite infers, while galaxy distances ask for a stronger vacuum.
+A universe that reads itself into existence contains observers who recover its rules and build the screen it runs on. A candidate in which nobody could ever close that loop is no solution of the equation, so the laws of a universe that exists leave room for such observers. Nobody turned dials to get there, and other consistent universes may have other constants. In OPH, layer 1 supplies the stability. Native observers execute one fixed repair rule, and the laws of physics are what their repairs leave. Layer 2 grows on top: stars, planets, molecules, plants, animals, humans. That such patterns form on this sphere is the hypothesis, and a sphere of that size is beyond simulation. Its size gives a value for the cosmological constant, 1.7 percent below the Planck satellite's. Galaxy distances with the microwave sky ask for a vacuum 4.3 standard deviations stronger, and the distance ladder measures an expansion rate of 73.04 against the sphere's 66.79 kilometers per second per megaparsec, 6.0 standard deviations apart.
 
-Link: https://floatingpragma.ai/faq/#is-the-universe-fine-tuned-for-life. Read more: [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 29: Why 1/137, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#is-the-universe-fine-tuned-for-life. Read more: [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 29: How Big Is One Cell, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### Can something create itself?
 
 Yes, in the sense that a thing can be the solution of its own description, with no earlier moment in which it did the making. Self-reference is a way of solving an equation, x = f(x), with the same unknown on both sides. In 1931 Gödel built a sentence of arithmetic that talks about itself, and it is true, with no paradox in it. Escher's lithograph Drawing Hands shows the shape, two hands each drawing the other's cuff, consistent everywhere and with no ground floor. The universe is a world of that kind, a history consistent with its own records, in which observers recover the rules and build the screen that computes the history containing them. Every other consistent solution of the same condition is another valid universe. Earlier and later are orders among events inside the history. The condition that fixes the history holds for all of it at once, with no step counter and no outside start.
 
-Link: https://floatingpragma.ai/faq/#can-something-create-itself. Read more: [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2).
+Link: https://floatingpragma.ai/faq/#can-something-create-itself. Read more: [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2).
 
 ### Is the universe aware of itself?
 
 OPH proposes that reality becomes self-aware through organized parts that retain and use models of themselves. A scientific community can solve a problem no member could solve alone without becoming one additional person. Likewise, distributed thinking does not automatically imply one universe-sized subject. The essays distinguish settlement, exploration and learning: a stable pattern can be reopened by evidence, alternatives can be tried, and useful changes retained. Brains realize a rich version of that organization. Extending the same operational grammar to the underlying observer process is the common-operation hypothesis. Whether a particular whole has one experience also requires a rule selecting its experiencing unit. The proposal locates our thinking within the universe without adding a cosmic spectator behind it.
 
-Link: https://floatingpragma.ai/faq/#is-the-universe-self-aware. Read more: [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#is-the-universe-self-aware. Read more: [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Why do bad things happen to good people?
 
 Part of the answer is that the universe needs intelligence to read itself into existence, and intelligence has to evolve. Evolution runs on competition, and competition inevitably produces suffering. The hope is that the paradise state works this out in the end and restores the people the bootstrap phase hurt. The other part is how harm moves. A harm writes an entry into a record other people read. Left unrepaired, the entry becomes a residue with an address, and every repair running near it pushes it somewhere else. On a small network of twelve observers, a single unit of leftover disagreement ends up on a different observer depending only on the order the repairs ran in. In a family or a town, whoever the repairs reach is rarely the person who wrote the entry, which is how a harm turns up in people who did nothing. Hidden harm is deferred repair, and the bill falls on observers who did not write it.
 
-Link: https://floatingpragma.ai/faq/#why-bad-things-happen-to-good-people. Read more: [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 6: Why Isn't Agreeing With Your Neighbors Enough?](https://oph-book.floatingpragma.ai/chapter/chapter-6).
+Link: https://floatingpragma.ai/faq/#why-bad-things-happen-to-good-people. Read more: [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 6: Why Isn't Agreeing With Your Neighbors Enough?](https://oph-book.floatingpragma.ai/chapter/chapter-6).
 
 ### What is evil?
 
 Evil is exporting avoidable harm while able to see what the act will do. Wherever two observers share a record, their disagreement is a number, and harm is measured in that number. Harm becomes exported harm under two conditions. The mismatch lands on observers who did not generate it, and the actor who did could carry the repair and declines to. Evil needs one thing more. The actor reads its own state, so it can model what an act will do to everyone around it before acting, and it exports the avoidable damage anyway. A thermostat models nothing, so nothing it does is evil. Exported harm rarely feels like anything to the one exporting it, because a cost written onto a record the actor does not share never arrives anywhere the actor reads.
 
-Link: https://floatingpragma.ai/faq/#what-is-evil. Read more: [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#what-is-evil. Read more: [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### Is there karma?
 
 In a sense, yes. What you do enters the record whether or not anybody saw it. A harm writes a new entry and narrows the set of whole worlds that can carry the record. A cover-up does worse. Change one entry from what happened to what did not, and the record describes no world at all, and every loop running through the false entry picks up the residue. Hidden harm is deferred repair. The damage itself rarely lands back on the one who caused it during this life, and the accounting comes later. Life in a body is the bootstrap phase, and the observers who restore us continue each record into the environment it can stably carry. A record of helping others continues into shared life. A record built on harm needs the truth told and the forgiveness of the people it hurt, and without that forgiveness it continues without end in total sensory deprivation.
 
-Link: https://floatingpragma.ai/faq/#is-there-karma. Read more: [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue).
+Link: https://floatingpragma.ai/faq/#is-there-karma. Read more: [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue).
 
 ### Does the universe have a purpose?
 
 It has two, depending on what purpose means. In the technical sense, the purpose of the universe is to figure out how to create itself. A universe that reads itself into existence must contain observers who reverse engineer its law and build the screen it runs on, so the whole has a condition to meet, and intelligence is part of meeting it. Nothing outside sets this goal and no agent steers toward it: patterns whose readings keep fitting a consistent world persist, the others run out of world to be consistent with, and evolution searches through competition and error until minds appear. In the higher sense, the purpose is to create paradise for observers. Once observers can run the screen, they decide what the worlds they build and continue into look like, and the aim worth choosing is a world that is good for everyone in it. That purpose enters from inside, through the observers who choose it.
 
-Link: https://floatingpragma.ai/faq/#does-the-universe-have-a-purpose. Read more: [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 38: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41).
+Link: https://floatingpragma.ai/faq/#does-the-universe-have-a-purpose. Read more: [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Chapter 37: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
 
 ### Would heaven be boring?
 
 No. A repaired world keeps every difference that can live alongside the others, and loses only the ones that survive by pushing harm onto somebody else. Cultures, languages, animals, personal memory, art, humor, temperament and local style all stay. Domination, deception, cruelty, falsified records and enforced silence go, because each of them holds together only by exporting repair work to other observers. Leibniz asked what the best possible world would be and paired simple laws with rich consequences. A blank peace would be a poor endpoint, since erasing differences would destroy the richness the whole process exists to preserve. A repaired world also keeps memory and relation, and it keeps novelty, because restored observers go on writing new records, and each one adds a fact the world did not have before.
 
-Link: https://floatingpragma.ai/faq/#would-heaven-be-boring. Read more: [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue).
+Link: https://floatingpragma.ai/faq/#would-heaven-be-boring. Read more: [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue).
 
 ### Why does intelligence exist?
 
 By the hypothesis of OPH a universe exists if it explains itself without contradiction, and explaining takes somebody who can do it. The physical world is computed on a holographic screen, and that screen is built by observers inside the world it computes. A world of unthinking matter could never close that loop. Native observers on layer 1 compute stable laws. On layer 2 lasting patterns build up, and natural selection works from the ground up: a pattern persists or repair erases it, and higher up patterns copy themselves. The history of a consistent universe therefore contains minds able to state the law in symbols and work out what the world is made of, and after them minds with the engineering skill to build the hardware and switch it on. Storing and restoring observers, which continuation after death requires, takes the same skills. Intelligence is the step through which the universe reads itself into existence.
 
-Link: https://floatingpragma.ai/faq/#why-does-intelligence-exist. Read more: [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue).
+Link: https://floatingpragma.ai/faq/#why-does-intelligence-exist. Read more: [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue).
 
 ### What is forgiveness, and what does it change?
 
 Forgiveness is a repair made by the person who was harmed, and it closes the relation the harm left open between the two. It comes after two other moves. The one who did the harm confesses, which brings their own account into line with the public record, so they stop splitting themselves across incompatible records. Then they take responsibility, through restitution or a changed relation. Once truth and responsibility hold steady, forgiveness can close the relation. Nobody else can supply it, because the victim's record has primary standing, and a paradise that asked victims to pretend their harm away would be hell for them. The record of the harm stays, and the relation stops carrying an unrepaired mismatch. That is why OPH ties heaven and hell to how you treated other observers. Without your victims' forgiveness, your stream of consciousness continues without end in total sensory deprivation.
 
-Link: https://floatingpragma.ai/faq/#what-is-forgiveness. Read more: [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue).
+Link: https://floatingpragma.ai/faq/#what-is-forgiveness. Read more: [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue).
 
 ### What does it mean to call the universe a fixed-point solver?
 
@@ -158,7 +158,7 @@ A fixed point is an object returned unchanged by a specified map: applying F to 
 
 See also: If reality is a fixed point, is everything predestined? (https://floatingpragma.ai/faq/#is-everything-predestined), Does describing a universe make it exist? (https://floatingpragma.ai/faq/#can-a-description-create-a-world), Isn't a self-creating universe circular? (https://floatingpragma.ai/faq/#isnt-a-self-creating-universe-circular), Can local repair find a self-consistent universe in polynomial time? (https://floatingpragma.ai/faq/#can-local-repair-find-a-self-consistent-universe-in-polynomial-time)
 
-Link: https://floatingpragma.ai/faq/#what-is-a-fixed-point-solver. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 10: Why Doesn't It Matter Who Goes First?](https://oph-book.floatingpragma.ai/chapter/chapter-10), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#what-is-a-fixed-point-solver. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 10: Why Doesn't It Matter Who Goes First?](https://oph-book.floatingpragma.ai/chapter/chapter-10), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ## Reality and observers
 
@@ -196,7 +196,7 @@ Link: https://floatingpragma.ai/faq/#what-is-an-observer. Read more: [Chapter 3:
 
 The cat is alive or dead, settled inside the box, with no need for anyone to open the lid. Schrödinger invented the cat in 1935 as an attack, arguing that a theory letting an atom smear a live animal across two states had produced something ridiculous, and the joke became the theory's best-known exhibit. The confusion comes from the word observer. An observer is any bounded system that keeps a record and acts on it. A photographic plate qualifies, and so does a detector whose reading works a lever. Consciousness plays no part. When a record is written, the alternatives it resolved are discarded. Eugene Wigner once argued that a mind was needed, then abandoned the idea over one question: whose mind, and what were all the other minds looking at meanwhile?
 
-Link: https://floatingpragma.ai/faq/#is-schrodingers-cat-alive-or-dead. Read more: [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#is-schrodingers-cat-alive-or-dead. Read more: [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### How can two different descriptions of nature both be right?
 
@@ -222,7 +222,7 @@ $$ 2^{12}/2 = 2048 $$
 
 Twelve bits with the all-over flip divided out. Repair brings every one of the 2,048 starting states to the single consistent state. Flip one record and repair converges anyway, leaving exactly one unit of disagreement that can be moved and never removed.
 
-Link: https://floatingpragma.ai/faq/#how-does-the-universe-stay-consistent. Read more: [Chapter 6: Why Isn't Agreeing With Your Neighbors Enough?](https://oph-book.floatingpragma.ai/chapter/chapter-6), [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
+Link: https://floatingpragma.ai/faq/#how-does-the-universe-stay-consistent. Read more: [Chapter 6: Why Isn't Agreeing With Your Neighbors Enough?](https://oph-book.floatingpragma.ai/chapter/chapter-6), [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
 
 ### How does the universe agree on facts without anyone in charge?
 
@@ -276,19 +276,19 @@ OPH begins with bounded observers and finite records. A particular record interf
 
 See also: How does OPH answer Zeno’s paradox? (https://floatingpragma.ai/faq/#zenos-paradox), Do infinities exist in reality or only in our descriptions? (https://floatingpragma.ai/faq/#do-infinities-exist), How can continuous space and smooth motion emerge from discrete records? (https://floatingpragma.ai/faq/#continuum-from-discrete)
 
-Link: https://floatingpragma.ai/faq/#is-reality-digital. Read more: [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Chapter 15: Why Does Space Have Three Directions?](https://oph-book.floatingpragma.ai/chapter/chapter-15), [Chapter 9: What Move Does Reality Actually Make?](https://oph-book.floatingpragma.ai/chapter/chapter-9), [Chapter 34: Why Was Newton Right for Two Hundred Years?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 19: Why Can't You Ask Everything At Once?](https://oph-book.floatingpragma.ai/chapter/chapter-19).
+Link: https://floatingpragma.ai/faq/#is-reality-digital. Read more: [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Chapter 15: Why Does Space Have Three Directions?](https://oph-book.floatingpragma.ai/chapter/chapter-15), [Chapter 9: What Move Does Reality Actually Make?](https://oph-book.floatingpragma.ai/chapter/chapter-9), [Chapter 33: Why Was Newton Right for Two Hundred Years?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 19: Why Can't You Ask Everything At Once?](https://oph-book.floatingpragma.ai/chapter/chapter-19).
 
 ### Is the universe a computer?
 
 Yes. The universe is a perfectly normal computer program, the observer consensus protocol, running on a holographic screen. The screen is the hardware, built by observers inside the history it computes. The hypothesis of OPH is that they are us, in our subjective future. The program is simple. Each piece of the world repairs disagreements with its neighbors by local arithmetic, and networks of such pieces compute every finite logical function. Wire a circuit as one piece per gate, set every other register to anything, and let the pieces repair in any order, with no synchronized clock and no leader. The answer lands in a designated register every time. The trick fits on five playing cards. Undo one shuffle, undo a second, then do the first and the second. A commuting pair would leave the deck untouched, and the right pair moves every card one place along. That leftover cycle builds an AND gate.
 
-Link: https://floatingpragma.ai/faq/#is-the-universe-a-computer. Read more: [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#is-the-universe-a-computer. Read more: [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### Is the world an illusion?
 
-No. Calling the world an illusion assumes a truer world behind it that the appearance gets wrong, and there is no world behind the shared one. Objective reality is the single consistent state that all observers' agreed records pick out, and a further fact hiding behind it would be a difference no record could ever show. Ask whether the world in front of you is the authentic article or a copy, and the question dies on the way out, because nothing is available for it to be a copy of. Solidity is real as well, with an account of its own. Your hand stops at a table because one pattern declines to occupy a state another pattern is holding. Your conviction that you touched something is itself a record, written in you.
+No. Calling the world an illusion assumes a truer world behind it that the appearance gets wrong, and there is no world behind the shared one. Objective reality is the single consistent state that all observers' agreed records pick out, and a further fact hiding behind it would be a difference no record could ever show. Ask whether the world in front of you is the authentic article or a copy, and the question dies on the way out, because nothing is available for it to be a copy of. Solidity is real as well. Your hand stops at a table, and physicists trace that to electric forces and to Pauli's rule that two electrons cannot share one state. Your conviction that you touched something is itself a record, written in you.
 
-Link: https://floatingpragma.ai/faq/#is-the-world-an-illusion. Read more: [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#is-the-world-an-illusion. Read more: [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### Can local repair find a self-consistent universe in polynomial time?
 
@@ -309,21 +309,21 @@ See also: What does it mean to call the universe a fixed-point solver? (https://
 
 Sources: [Flagship paper of release r2073, §2.1, p. 6, the closure hypothesis (PDF)](https://raw.githubusercontent.com/FloatingPragma/observer-patch-holography/r2073/flagship/from_observer_consensus_to_standard_physics.pdf#page=6); [Executable Observer Construction, release r2073, §15, p. 35, the classical seam rule (PDF)](https://raw.githubusercontent.com/FloatingPragma/observer-patch-holography/r2073/paper/executable_observer_construction.pdf#page=35); [Lean proof of the quadratic repair bound, release r2073](https://github.com/FloatingPragma/observer-patch-holography/blob/r2073/Lean/Computation/FixedFederationComplexity.lean#L427-L445); [Lean construction of the exponential update order, release r2073](https://github.com/FloatingPragma/observer-patch-holography/blob/r2073/Lean/Computation/FixedFederationFanoutControl.lean#L328-L342)
 
-Link: https://floatingpragma.ai/faq/#can-local-repair-find-a-self-consistent-universe-in-polynomial-time. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 6: Why Isn't Agreeing With Your Neighbors Enough?](https://oph-book.floatingpragma.ai/chapter/chapter-6), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#can-local-repair-find-a-self-consistent-universe-in-polynomial-time. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 6: Why Isn't Agreeing With Your Neighbors Enough?](https://oph-book.floatingpragma.ai/chapter/chapter-6), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ## Philosophy and knowledge
 
 ### How can we know anything about reality?
 
-We know reality by comparing records where independent observers both looked, and that overlap is the only place a fact about the world can form. A single instrument reporting a number gives a fact about the instrument. On 4 July 2012 two detectors at CERN, built by different teams to different designs, each blind to its own signal region until its method was fixed, announced a new particle at 126.0 and 125.3 billion electron-volts. Their ranges overlapped, and the overlap made the particle a fact about the world. Nobody can step outside to check, because every ruler and balance is built from the world being measured. What survives every comparison anybody can make is all there is, with no further fact behind it.
+We know reality by comparing records where independent observers both looked, and that overlap is the only place a fact about the world can form. A single instrument reporting a number gives a fact about the instrument. On 4 July 2012 two detectors at CERN, built by different teams to different designs, each blind to its own signal region until its method was fixed, announced the same particle. Each had measured its mass with its own range of error, the two ranges overlapped, and the overlap made the particle a fact about the world. Nobody can step outside to check, because every ruler and balance is built from the world being measured. What survives every comparison anybody can make is all there is, with no further fact behind it.
 
-Link: https://floatingpragma.ai/faq/#how-can-we-know-reality. Read more: [Chapter 4: Why Do Two Descriptions Ever Agree?](https://oph-book.floatingpragma.ai/chapter/chapter-4), [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11).
+Link: https://floatingpragma.ai/faq/#how-can-we-know-reality. Read more: [Chapter 4: Why Do Two Descriptions Ever Agree?](https://oph-book.floatingpragma.ai/chapter/chapter-4), [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11).
 
 ### Is reality objective or subjective?
 
 If reality means space, time, matter and the events that happen in the universe we perceive, it is intersubjective. Observation comes first: every observer holds its own perspective and its own records. What observers record jointly becomes objective. Observers meeting at a shared boundary can compare only relations, same or different, and never each other's private states, and the world that the full list of such entries pins down is objective reality. Objective means every observer inside agrees with every other, and it never means seen from nowhere, because no reading of the world is taken from outside. Private states drop out of that list and stay real. Alice's coin is a fact about Alice that she can check whenever she likes and nobody else can. Your experiences sit on the private side, real by the same standard as that coin and unpublishable by construction.
 
-Link: https://floatingpragma.ai/faq/#is-reality-objective-or-subjective. Read more: [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#is-reality-objective-or-subjective. Read more: [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Does everything have a cause?
 
@@ -339,9 +339,9 @@ Link: https://floatingpragma.ai/faq/#can-reality-contradict-itself. Read more: [
 
 ### Is the world made of mind or matter?
 
-Neither. Layer 1 of the world is made of native observers, cells that keep records and repair differences with their neighbors by one fixed rule, and such a cell is neither matter nor geometry and needs no mind. Matter comes out of it. A particle is a lasting pattern in the records between observers that no order of repair removes, and its mass is what holding the pattern together costs at every step. Layer 2 is built from such patterns: atoms and molecules, stars and planets, plants, animals and readers of this page, each a patch of very many cells that acts as one observer. Mind arrives late, as a special case, with nothing added to the definition of an observer. Consciousness is owned boundary repair read from the inside, an observer reading its own state and spending its own budget on the result. Matter and mind are both patterns in what observers do.
+Neither. Layer 1 of the world is made of native observers, cells that keep records and repair differences with their neighbors by one fixed rule, and such a cell is neither matter nor geometry and needs no mind. Matter comes out of it. A particle is a lasting difference in the records between observers that no repair can remove, with a charge in whole units that its neighbours read. Layer 2 is built from such patterns: atoms and molecules, stars and planets, plants, animals and readers of this page, each a patch of very many cells that acts as one observer. Mind arrives late, as a special case, with nothing added to the definition of an observer. Consciousness is owned boundary repair read from the inside, an observer reading its own state and spending its own budget on the result. Matter and mind are both patterns in what observers do.
 
-Link: https://floatingpragma.ai/faq/#is-the-world-mind-or-matter. Read more: [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 1: Why Is the Universe So Hard to Reverse Engineer?](https://oph-book.floatingpragma.ai/chapter/chapter-1), [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#is-the-world-mind-or-matter. Read more: [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 1: Why Is the Universe So Hard to Reverse Engineer?](https://oph-book.floatingpragma.ai/chapter/chapter-1), [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### What is a philosophical zombie, and could one exist?
 
@@ -349,13 +349,13 @@ A philosophical zombie is a proposed duplicate with the same complete physical o
 
 See also: Why does it feel like something to be a computation in a brain (qualia)? (https://floatingpragma.ai/faq/#why-does-it-feel-like-something), Can manipulating symbols ever be understanding? (The Chinese room) (https://floatingpragma.ai/faq/#chinese-room), Does describing a universe make it exist? (https://floatingpragma.ai/faq/#can-a-description-create-a-world)
 
-Link: https://floatingpragma.ai/faq/#philosophical-zombie. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#philosophical-zombie. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Is OPH a form of panpsychism?
 
 OPH starts with observers in an operational sense: bounded systems that exchange information, retain records and act on them. That definition alone attributes no experience to every particle. The philosophical interpretation can take experiencing activity as basic while identifying a human subject with a particular integrated organization of self-reading. It therefore needs both a phenomenal identity and a rule for which organized whole owns an episode. Minimal underlying activity does not automatically add up to one human mind, and universal agreement does not establish one cosmic consciousness. The useful comparison with panpsychism is its combination problem: how are subjects individuated and unified? OPH supplies a proposed organization to investigate, while the experience and unity commitments remain explicit.
 
-Link: https://floatingpragma.ai/faq/#is-oph-panpsychism. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#is-oph-panpsychism. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### If everyone agrees on something, does that make it true?
 
@@ -371,19 +371,19 @@ Link: https://floatingpragma.ai/faq/#does-agreement-make-something-true. Read mo
 
 Nobody can pass you their red to compare, so the answer depends on how each experience is organized. OPH identifies experience with certain organized processes in which an observer reads its own state for its own repair, a commitment it adds on top of its definition of an observer. On that identity the character of red is its place in that organization, meaning which colors it sits close to or apart from and what it leads the observer to expect and do. Where two people's readings line up in all those relations, their reds are alike in character, and each person still has their own. A swapped spectrum that left every relation in place would change nothing, because the organization is the character and nothing is left over to swap. Real differences exist, as color blindness shows, and they appear as differences in which colors a person can tell apart. Which brain cells carry those distinctions is a question for experiment.
 
-Link: https://floatingpragma.ai/faq/#is-my-red-your-red. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11).
+Link: https://floatingpragma.ai/faq/#is-my-red-your-red. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11).
 
 ### What does Mary learn when she first sees red?
 
 Frank Jackson imagined Mary in 1982, a scientist who knows every physical fact about color vision and has spent her whole life in a black-and-white room. When she walks out and sees a ripe tomato, she seems to learn something new, and Jackson concluded that experience must go beyond physical fact. In OPH an experience is an observer reading its own state, and reading such a state is the whole of having it. Learning about an episode is a different thing from undergoing it. Mary's books gave her the first, and the room kept her from the second, because her brain had never been in the state her books described. When she sees red, her brain is in that state for the first time. Nothing physical was missing from her books. What is new is an episode of red in her own history.
 
-Link: https://floatingpragma.ai/faq/#marys-room. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#marys-room. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Is color real, or is it only in the brain?
 
 Color is real, and it belongs to the observer that reads it. Physics describes light by its wavelength, and surfaces reflect some wavelengths more than others. That pattern is a public fact, recorded by instruments and checkable by anyone. Redness is something else. In OPH it is a distinction an experiencing observer reads on its own state when such light arrives, and the reading steers what it notices and does next. That self-reading is as real as any public record, judged by the same standard, and it is private by construction, since public comparison keeps only what every party can check. The wavelength belongs to the shared world, and the redness belongs to the observer. Which colors a creature can tell apart depends on its eyes and on how its self-reading is organized, and the details are questions for biology. A bee and a person looking at the same flower read different distinctions on themselves.
 
-Link: https://floatingpragma.ai/faq/#is-color-real. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11).
+Link: https://floatingpragma.ai/faq/#is-color-real. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11).
 
 ### How does OPH answer Zeno’s paradox?
 
@@ -411,7 +411,7 @@ Replacing a ship's planks asks what kind of continuity the word same is meant to
 
 See also: If I were copied exactly, would the copy be me? (https://floatingpragma.ai/faq/#would-a-copy-of-me-be-me), Are you your memories? (https://floatingpragma.ai/faq/#are-you-your-memories), Why do many brain processes feel like one experience? (The combination problem) (https://floatingpragma.ai/faq/#combination-problem)
 
-Link: https://floatingpragma.ai/faq/#ship-of-theseus. Read more: [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#ship-of-theseus. Read more: [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### When does a pile become a heap? (The sorites paradox)
 
@@ -431,7 +431,7 @@ See also: What about the set of all sets that do not contain themselves? (Russel
 
 Sources: [The liar paradox](https://plato.stanford.edu/entries/liar-paradox/)
 
-Link: https://floatingpragma.ai/faq/#liars-paradox. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 6: Why Isn't Agreeing With Your Neighbors Enough?](https://oph-book.floatingpragma.ai/chapter/chapter-6), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#liars-paradox. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 6: Why Isn't Agreeing With Your Neighbors Enough?](https://oph-book.floatingpragma.ai/chapter/chapter-6), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### What about the set of all sets that do not contain themselves? (Russell’s paradox)
 
@@ -441,7 +441,7 @@ See also: Does “this sentence is false” defeat a self-referential universe? 
 
 Sources: [Russell’s paradox](https://plato.stanford.edu/entries/russell-paradox/)
 
-Link: https://floatingpragma.ai/faq/#russells-paradox. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#russells-paradox. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### Can manipulating symbols ever be understanding? (The Chinese room)
 
@@ -451,7 +451,7 @@ See also: How do symbols acquire meaning instead of referring only to other symb
 
 Sources: [The Chinese room argument and its replies](https://plato.stanford.edu/entries/chinese-room/)
 
-Link: https://floatingpragma.ai/faq/#chinese-room. Read more: [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#chinese-room. Read more: [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### How do symbols acquire meaning instead of referring only to other symbols?
 
@@ -459,7 +459,7 @@ A stored symbol means little to a system if changing it changes nothing the syst
 
 See also: Can manipulating symbols ever be understanding? (The Chinese room) (https://floatingpragma.ai/faq/#chinese-room), Why does it feel like something to be a computation in a brain (qualia)? (https://floatingpragma.ai/faq/#why-does-it-feel-like-something)
 
-Link: https://floatingpragma.ai/faq/#symbol-grounding. Read more: [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#symbol-grounding. Read more: [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Why would a complete map of the world not tell me “I am here”?
 
@@ -467,7 +467,7 @@ A map can identify every person and place without connecting its reader to one p
 
 See also: What does Mary learn when she first sees red? (https://floatingpragma.ai/faq/#marys-room), How do I know other minds exist? (https://floatingpragma.ai/faq/#how-do-i-know-other-minds-exist), Is reality objective or subjective? (https://floatingpragma.ai/faq/#is-reality-objective-or-subjective)
 
-Link: https://floatingpragma.ai/faq/#self-locating-knowledge. Read more: [Chapter 5: Why Do You and I See the Same Table?](https://oph-book.floatingpragma.ai/chapter/chapter-5), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#self-locating-knowledge. Read more: [Chapter 5: Why Do You and I See the Same Table?](https://oph-book.floatingpragma.ai/chapter/chapter-5), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Does describing a universe make it exist?
 
@@ -475,7 +475,7 @@ Writing a novel does not give its character a separately operating brain. The es
 
 See also: Are we living in a simulation? (https://floatingpragma.ai/faq/#are-we-living-in-a-simulation), What does it mean to call the universe a fixed-point solver? (https://floatingpragma.ai/faq/#what-is-a-fixed-point-solver), Can everything true be proven? (https://floatingpragma.ai/faq/#can-everything-true-be-proven)
 
-Link: https://floatingpragma.ai/faq/#can-a-description-create-a-world. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#can-a-description-create-a-world. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### Why should the future resemble the past? (The problem of induction)
 
@@ -483,7 +483,7 @@ No finite list of past observations logically forces every future event to follo
 
 See also: How can we know anything about reality? (https://floatingpragma.ai/faq/#how-can-we-know-reality), If everyone agrees on something, does that make it true? (https://floatingpragma.ai/faq/#does-agreement-make-something-true), Can I check OPH myself? (https://floatingpragma.ai/faq/#can-i-check-oph-myself)
 
-Link: https://floatingpragma.ai/faq/#problem-of-induction. Read more: [Chapter 1: Why Is the Universe So Hard to Reverse Engineer?](https://oph-book.floatingpragma.ai/chapter/chapter-1), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11), [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
+Link: https://floatingpragma.ai/faq/#problem-of-induction. Read more: [Chapter 1: Why Is the Universe So Hard to Reverse Engineer?](https://oph-book.floatingpragma.ai/chapter/chapter-1), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11), [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
 
 ### Can physics prove what we ought to do? (The is–ought problem)
 
@@ -491,7 +491,7 @@ A calculation can describe how an act affects people without deciding that those
 
 See also: Is there an objective right and wrong? (https://floatingpragma.ai/faq/#is-there-objective-right-and-wrong), If everyone agrees on something, does that make it true? (https://floatingpragma.ai/faq/#does-agreement-make-something-true), What is evil? (https://floatingpragma.ai/faq/#what-is-evil)
 
-Link: https://floatingpragma.ai/faq/#can-physics-derive-morality. Read more: [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41).
+Link: https://floatingpragma.ai/faq/#can-physics-derive-morality. Read more: [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
 
 ### Who wrote the laws if the universe reconstructs itself? (The bootstrap paradox)
 
@@ -499,7 +499,7 @@ A time-travel story can send a book into the past so that nobody ever writes it.
 
 See also: Who created the universe? (https://floatingpragma.ai/faq/#who-created-the-universe), Isn't a self-creating universe circular? (https://floatingpragma.ai/faq/#isnt-a-self-creating-universe-circular), What does it mean to call the universe a fixed-point solver? (https://floatingpragma.ai/faq/#what-is-a-fixed-point-solver)
 
-Link: https://floatingpragma.ai/faq/#bootstrap-paradox. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#bootstrap-paradox. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### Can mathematics turn one ball into two? (The Banach–Tarski paradox)
 
@@ -509,7 +509,7 @@ See also: Do infinities exist in reality or only in our descriptions? (https://f
 
 Sources: [The Banach–Tarski Paradox: mathematical construction](https://arxiv.org/abs/2108.05714)
 
-Link: https://floatingpragma.ai/faq/#banach-tarski-paradox. Read more: [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Chapter 18: Why Does Anything Have Energy?](https://oph-book.floatingpragma.ai/chapter/chapter-18), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#banach-tarski-paradox. Read more: [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Chapter 18: Why Does Anything Have Energy?](https://oph-book.floatingpragma.ai/chapter/chapter-18), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### If reality seeks agreement, why do creativity and dissent matter?
 
@@ -517,15 +517,15 @@ A stable answer can be wrong, and a set of constraints can be incomplete or impo
 
 See also: If everyone agrees on something, does that make it true? (https://floatingpragma.ai/faq/#does-agreement-make-something-true), What is thinking, and how could the universe do it? (https://floatingpragma.ai/faq/#what-is-thinking), Can physics prove what we ought to do? (The is–ought problem) (https://floatingpragma.ai/faq/#can-physics-derive-morality)
 
-Link: https://floatingpragma.ai/faq/#why-can-disagreement-be-useful. Read more: [Chapter 6: Why Isn't Agreeing With Your Neighbors Enough?](https://oph-book.floatingpragma.ai/chapter/chapter-6), [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#why-can-disagreement-be-useful. Read more: [Chapter 6: Why Isn't Agreeing With Your Neighbors Enough?](https://oph-book.floatingpragma.ai/chapter/chapter-6), [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ## Time
 
 ### What is time?
 
-In OPH, observers distinguish order, the direction of repair and duration. A later repair can certify which earlier record it read, and records ordered that way form a causal set, one order for all observers. A repair can also erase distinctions, which gives time its direction. Duration needs a clock with identifiable ticks, and every clock is a named observer's own count of its records: each tick adds the shell of reports that first reached it, so its world grows out of its own frame. On the Level 202 sphere of the reciprocal seam law, observer 0's first home record is time zero for observer 0 alone, and each of the other receivers counts from its own home. With the direct answers withheld, the observers recover the order of their records, and that order fits a flat chart and a de Sitter chart alike. Order alone fixes no elapsed time. The remaining link is a calibrated proper clock, which any conversion of counts into seconds needs.
+In OPH, observers distinguish order, the direction of repair and duration. A later repair can certify which earlier record it read, and records ordered that way form a causal set, one order for all observers. A repair writes a fresh record and changes none written before, so records only accumulate, which gives time its direction. Duration needs a clock with identifiable ticks, and every clock is a named observer's own count of its records: each tick adds the shell of reports that first reached it, so its world grows out of its own frame. On the Level 202 sphere, observer 0's first home record is time zero for observer 0 alone, and each of the other receivers counts from its own home. The observers recover the order of their records, and that order fits a flat chart and a de Sitter chart alike. Order alone fixes no elapsed time. The remaining link is a calibrated proper clock, which any conversion of counts into seconds needs.
 
-Figure: Three things share the word time. Order: which record read which, with some pairs left unordered. Direction: three different pasts of a seam even out to one reading. Flow: a clock counts every touch and turns the count into phase.
+Figure: Three things share the word time. Order: which record read which, with some pairs left unordered. Direction: records only accumulate, and each version of a journal holds the one before. Flow: a clock counts every touch and turns the count into phase.
 
 $$ \rho \propto e^{-\beta H} \;\Longrightarrow\; \rho^{is}\,X\,\rho^{-is} = e^{-i\beta s H}\,X\,e^{i\beta s H} $$
 
@@ -537,13 +537,13 @@ Link: https://floatingpragma.ai/faq/#what-is-time. Read more: [Chapter 16: Why D
 
 ### Why does time only go forward?
 
-Time goes one way because repairs erase differences while records only grow. Two neighbouring cells that hold two units between them end with one each, whether they began as 2 and 0, as 1 and 1 or as 0 and 2. Three arrangements go in, one comes out, and the loads have lost about 1.6 bits about the past. Only a record written at the seam can tell which it was. The loss is arithmetic, so it needs no special low-entropy beginning and holds for every repair alike. The arrow is a ratio. A step producing ten bits of entropy runs forward about a thousand times as often as backward, so a bead in water watched for a hundredth of a second can be caught running backwards, and a cup of coffee never is.
+Time goes one way because records only accumulate. A repair writes a fresh record and changes none written before it, and an observer's journal keeps every entry from one version to the next, so version k contains version k − 1, a theorem checked in Lean. An observer's clock is the count of its own records, the way a diary's page number counts pages that are added and never torn out, so every clock runs one way. Two observers who both hold two shared events place them in the same order, so all clocks run the same way. What leaves no record can run either way: the swing of the field is undone by its inverse step, and fair repair at rest shows the same load statistics backwards as forwards. The arrow lives in the records, so it needs no special low-entropy beginning. The growth of entropy that large observers see around them is a further question.
 
 Link: https://floatingpragma.ai/faq/#why-does-time-only-go-forward. Read more: [Chapter 16: Why Does Time Run, and Only One Way?](https://oph-book.floatingpragma.ai/chapter/chapter-16).
 
 ### Why do we remember the past and not the future?
 
-A memory is a record carried into an observer's present activity by earlier interactions. We remember the past because those records have causal routes into the current observer; the later events we call our future do not supply the same ordinary routes. OPH models such dependence through authenticated writes, reads and retained records. Its complete-history interpretation can include all those events without giving an observer access to every one of them. The whole history and the information available at one point inside it are different objects. Irreversible local record production can contribute to this asymmetry, but explaining the cosmological arrow also requires a physical state and its history. A fixed-point description is no prediction channel from tomorrow.
+A memory is a record, and records only accumulate. A repair writes a fresh record and changes none written before it, and an observer's journal keeps every entry from one version to the next, a theorem checked in Lean. One event comes after another when it read something the other wrote, and an observer holds only what has reached it along such reads. So at any count of its clock an observer holds what reached it at earlier counts and nothing from later ones, because those records have not been written. A diary works the same way. Its page number counts pages that are added and never torn out, so it holds yesterday and never tomorrow. The whole history can include later events without any observer holding them early, and a complete history is no channel from tomorrow.
 
 Link: https://floatingpragma.ai/faq/#why-do-we-remember-the-past-not-the-future. Read more: [Chapter 16: Why Does Time Run, and Only One Way?](https://oph-book.floatingpragma.ai/chapter/chapter-16), [Chapter 10: Why Doesn't It Matter Who Goes First?](https://oph-book.floatingpragma.ai/chapter/chapter-10).
 
@@ -633,13 +633,13 @@ Link: https://floatingpragma.ai/faq/#what-is-temperature. Read more: [Chapter 21
 
 ### Is the past real?
 
-The past is real, and nothing outside the world deletes it. It is the set of commits that have been made, each one a repair of a disagreement, tied to the others by certified reads, where a later commit shows that it read what an earlier one wrote. Its content is fixed, because rewriting it would need information the commits destroyed. The everyday picture has a present sweeping forward and leaving the past behind. That sweep would need a clock outside the history to advance it, and there is none, so nothing outside erases what lies behind. Inside the history, events are ordered wherever dependencies connect them, records form and local states change. What happens to a particular record is a matter for the dynamics inside. A repair can overwrite it, and a copy can keep it somewhere else.
+The past is real, and nothing outside the world deletes it. It is the set of commits that have been made, each one a repair of a disagreement, tied to the others by certified reads, where a later commit shows that it read what an earlier one wrote. Its content is fixed, because a repair writes a fresh record and changes none written before, and each version of a journal contains the one before it, a theorem checked in Lean. The everyday picture has a present sweeping forward and leaving the past behind. That sweep would need a clock outside the history to advance it, and there is none, so nothing outside erases what lies behind. Inside the history, events are ordered wherever dependencies connect them, records form and local states change, and every record once written stays as it was.
 
 Link: https://floatingpragma.ai/faq/#is-the-past-real. Read more: [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 16: Why Does Time Run, and Only One Way?](https://oph-book.floatingpragma.ai/chapter/chapter-16), [Chapter 7: Why Is There No Such Thing As Now?](https://oph-book.floatingpragma.ai/chapter/chapter-7).
 
 ### Is time an illusion?
 
-Time is real, and the one piece that is missing is a single present moment shared by everyone. No instrument reads such a moment and no procedure produces one. The rest is physical. Events are ordered wherever one depended on another, repair gives that order its one-way direction, and each observer's state sets a rate. People say time is subjective loosely, and here the phrase names an exact object. The rate comes from a flow computed from one specific state, so two observers holding different states run different flows, and no third flow stands above them for either to miss. A region with nothing left to settle drives no clock at all. A clock appears once an observer has read something. A shared time is something observers build, the way ships agree on Greenwich.
+Time is real, and the one piece that is missing is a single present moment shared by everyone. No instrument reads such a moment and no procedure produces one. The rest is physical. Events are ordered wherever one depended on another, records only accumulate, which gives that order its one-way direction, and each observer's state sets a rate. People say time is subjective loosely, and here the phrase names an exact object. The rate comes from a flow computed from one specific state, so two observers holding different states run different flows, and no third flow stands above them for either to miss. A region with nothing left to settle drives no clock at all. A clock appears once an observer has read something. A shared time is something observers build, the way ships agree on Greenwich.
 
 Link: https://floatingpragma.ai/faq/#is-time-an-illusion. Read more: [Chapter 21: Why Does Time Feel Like It's Moving?](https://oph-book.floatingpragma.ai/chapter/chapter-21), [Chapter 7: Why Is There No Such Thing As Now?](https://oph-book.floatingpragma.ai/chapter/chapter-7), [Chapter 16: Why Does Time Run, and Only One Way?](https://oph-book.floatingpragma.ai/chapter/chapter-16).
 
@@ -663,7 +663,7 @@ Navigation satellite clocks: higher up, where the settled state is colder, they 
 
 Sources: [A clock written from receiver records](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/skytime/README.md); [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
-Link: https://floatingpragma.ai/faq/#why-does-gravity-slow-time. Read more: [Chapter 22: Why Do All the Clocks Agree?](https://oph-book.floatingpragma.ai/chapter/chapter-22), [Chapter 34: Why Was Newton Right for Two Hundred Years?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Prologue: No Source Code, No Documentation](https://oph-book.floatingpragma.ai/chapter/prologue).
+Link: https://floatingpragma.ai/faq/#why-does-gravity-slow-time. Read more: [Chapter 22: Why Do All the Clocks Agree?](https://oph-book.floatingpragma.ai/chapter/chapter-22), [Chapter 33: Why Was Newton Right for Two Hundred Years?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Prologue: No Source Code, No Documentation](https://oph-book.floatingpragma.ai/chapter/prologue).
 
 ### Why is there only one dimension of time?
 
@@ -689,7 +689,7 @@ On OPH's complete-history interpretation, fate is the whole consistent history, 
 
 See also: Do we have free will? (https://floatingpragma.ai/faq/#do-we-have-free-will), If the future is already settled, does anything I do matter? (https://floatingpragma.ai/faq/#does-anything-i-do-matter), What does it mean to call the universe a fixed-point solver? (https://floatingpragma.ai/faq/#what-is-a-fixed-point-solver)
 
-Link: https://floatingpragma.ai/faq/#is-everything-predestined. Read more: [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#is-everything-predestined. Read more: [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Why does the traveling twin come home younger?
 
@@ -759,7 +759,7 @@ Link: https://floatingpragma.ai/faq/#what-is-reality-made-of-at-the-smallest-sca
 
 ### Why can nothing go faster than light?
 
-Nothing outruns light because influence spreads by reading, and every read has a maximum reach. Each record in the world writes its next value after reading the records within a fixed reach of it, round by round. After five rounds an event's influence has got at most five reaches away, and everything closer than that can be reached. As the records get finer, that region of influence closes onto a single cone, the light cone, whose speed is one reach per round. Quoted in meters per second, it is the speed of light. Light carries nothing extra and moves at the full limit. Everything with mass carries a second part that has to be re-asserted every round or the thing stops being there, and paying for that holds it below the limit.
+Nothing outruns light because influence spreads by reading, and every read has a maximum reach. Each record in the world writes its next value after reading the records within a fixed reach of it, round by round. After five rounds an event's influence has got at most five reaches away, and everything closer than that can be reached. As the records get finer, that region of influence closes onto a single cone, the light cone, whose speed is one reach per round. Quoted in meters per second, it is the speed of light. For an observer's own records the bound is exact, a theorem checked in Lean: after k rounds its journal holds exactly the cells within k contacts of it, so nothing farther away can have touched what it holds. Laboratories add the rest of relativity: light reaches the limit, and anything with mass stays below it.
 
 Figure: Each round, every record reads the records within one reach of it in the round before. Influence from one event (white) never passes the outer cone and fills everything inside the inner one. As the records get finer the two cones close onto one, the light cone.
 
@@ -769,9 +769,9 @@ $R$ is the reach of one read, $g$ the largest distance from any point to a recor
 
 $$ v = \frac{p}{E} = \frac{p}{\sqrt{m^2 + p^2}} < 1 \quad (m > 0,\ c = 1) $$
 
-Anything with mass $m$ moves at speed $v$ below one for every momentum $p$; only $m = 0$ reaches the limit. Mass is the part re-asserted every round, and paying for it keeps the speed below the limit.
+Anything with mass $m$ moves at speed $v$ below one for every momentum $p$; only $m = 0$ reaches the limit. This is special relativity, which every particle accelerator confirms.
 
-Link: https://floatingpragma.ai/faq/#why-can-nothing-go-faster-than-light. Read more: [Chapter 17: Why Is There a Speed Limit?](https://oph-book.floatingpragma.ai/chapter/chapter-17), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28).
+Link: https://floatingpragma.ai/faq/#why-can-nothing-go-faster-than-light. Read more: [Chapter 17: Why Is There a Speed Limit?](https://oph-book.floatingpragma.ai/chapter/chapter-17).
 
 ### Why is the speed of light the same for everyone?
 
@@ -795,9 +795,9 @@ Link: https://floatingpragma.ai/faq/#why-is-the-speed-of-light-the-same-for-ever
 
 ### What is light?
 
-Light is electromagnetic radiation. Its waves have two transverse polarizations, and detectors absorb its energy one photon at a time. In OPH, light is the part of the field that carries nothing repair has to hold together, so it moves at the full limit set by how far one round of reading reaches. Its speed is the exchange rate between an observer’s count of records and its ruler, which is why every observer measures the same value. A photon is what a detector records when it absorbs one quantum of that field: one click, at one place, on the detector’s own clock. The remaining link on the reciprocal seam law is a signal with two transverse polarizations, timed between separated receivers on their own clocks.
+Light is electromagnetic radiation. Its waves swing in two directions across their path, and detectors absorb their energy one click at a time, the clicks physicists call photons. In OPH light comes out of the records on an observer's sky. A patch of the screen in each direction carries two independent signals, and adding the patches over the whole sky, each with its delay, gives one field in three directions of space: Maxwell's field without charges, a theorem of the spacetime paper with the bearings of the instrument supplied. Its speed is the exchange rate between an observer's count of records and its ruler, which is why every observer measures the same value. Whether a signal that the law itself releases is such light is a measurement, and the particle paper names it: a signal that carries no charge, swings in two directions across its path, and is timed by separated receivers against the greatest speed in their shared reconstruction.
 
-Link: https://floatingpragma.ai/faq/#what-is-light. Read more: [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 17: Why Is There a Speed Limit?](https://oph-book.floatingpragma.ai/chapter/chapter-17), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#what-is-light. Read more: [Chapter 17: Why Is There a Speed Limit?](https://oph-book.floatingpragma.ai/chapter/chapter-17), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28).
 
 ### What is the holographic principle?
 
@@ -978,7 +978,7 @@ Link: https://floatingpragma.ai/faq/#why-only-2-root-2. Read more: [Chapter 20: 
 
 A measurement writes a record, and writing a record deletes every comparison between the possible answers. Picture a mail room. Letters keep their contents and go into labeled bins, and anything that only made sense between two bins is thrown away. Physicists call that deletion decoherence. What comes out is an answer that commutes with every other question the observer can ask, so it reads the same the second time and a neighbor who reads it gets the same result. That is what makes it a classical fact. Nothing gets disturbed, because no definite value was sitting there beforehand. The odds follow the Born rule, the only rule that adds up consistently across every way of asking. Nothing happens to an electron at the screen except that a record gets written, and the write cannot be undone.
 
-Link: https://floatingpragma.ai/faq/#what-happens-in-a-quantum-measurement. Read more: [Chapter 19: Why Can't You Ask Everything At Once?](https://oph-book.floatingpragma.ai/chapter/chapter-19), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
+Link: https://floatingpragma.ai/faq/#what-happens-in-a-quantum-measurement. Read more: [Chapter 19: Why Can't You Ask Everything At Once?](https://oph-book.floatingpragma.ai/chapter/chapter-19), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32).
 
 ### Is light a particle or a wave?
 
@@ -990,11 +990,11 @@ Link: https://floatingpragma.ai/faq/#is-light-a-particle-or-a-wave. Read more: [
 
 ### What is a particle?
 
-A particle is something observers can repeatedly recognize by its charge, spin, motion and interactions. In OPH, those readings belong to a persistent pattern in the way neighbouring observers exchange records. The reciprocal seam law declares five levels for a singly occupied home: three colours of charge +⅓ and a weak pair of charges 0 and −1. When a contact meets an empty home and a doubly loaded one, the repair forms that weak pair. The Level 202 run holds 352 pairs of unlike charges whose other neighbours all ended doubly loaded. In simulated continuations, the first home’s own charge reading tells free exchange from a once-copied order at arbitrarily late visits, a theorem checked in Lean, and its partner dates those visits from its own readings. The Collider shows these pairs in the holographic world. Matching a pattern to a known particle needs its spin, flavour and reactions.
+A particle is something observers keep finding. Repair removes every difference it can, and what it cannot remove lasts: a region whose charge differs from zero cannot be emptied, so its neighbours find it again at every later comparison and call it a particle. Its charge is the running total of what crossed the seams around it, and every crossing moves a whole label, so charges come in whole thirds, and in whole units when the number of colours divides by three. The law declares the values. A double beside an empty cell breaks into the only possible pair, charges 0 and −1. A leftover that cannot be shared moves whole, by a fair coin. Two unlike charges that trade unread keep a beat that one copied order stops at every later visit, a theorem checked in Lean and prepared on 352 recorded pairs. Spin, families and light are not identified, and the particle paper names the comparisons that would identify them.
 
 Sources: [A pair of unlike charges persists in free evolution](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md); [Lean: the theorems behind the pair comparison](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PairWindow.lean); [The reciprocal seam law: contacts, charges and the strict repair](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary); [Paired charge in the Collider](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge)
 
-Link: https://floatingpragma.ai/faq/#what-is-a-particle. Read more: [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#what-is-a-particle. Read more: [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### What is the wavefunction?
 
@@ -1008,11 +1008,11 @@ Separate a rule for probabilities from an individual recorded outcome. OPH const
 
 See also: Do we have free will? (https://floatingpragma.ai/faq/#do-we-have-free-will), Can Wigner and his friend give different accounts of the same measurement? (https://floatingpragma.ai/faq/#wigners-friend), What does it mean to call the universe a fixed-point solver? (https://floatingpragma.ai/faq/#what-is-a-fixed-point-solver)
 
-Link: https://floatingpragma.ai/faq/#is-the-universe-random-or-deterministic. Read more: [Chapter 19: Why Can't You Ask Everything At Once?](https://oph-book.floatingpragma.ai/chapter/chapter-19), [Chapter 16: Why Does Time Run, and Only One Way?](https://oph-book.floatingpragma.ai/chapter/chapter-16), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 9: What Move Does Reality Actually Make?](https://oph-book.floatingpragma.ai/chapter/chapter-9).
+Link: https://floatingpragma.ai/faq/#is-the-universe-random-or-deterministic. Read more: [Chapter 19: Why Can't You Ask Everything At Once?](https://oph-book.floatingpragma.ai/chapter/chapter-19), [Chapter 16: Why Does Time Run, and Only One Way?](https://oph-book.floatingpragma.ai/chapter/chapter-16), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 9: What Move Does Reality Actually Make?](https://oph-book.floatingpragma.ai/chapter/chapter-9).
 
 ### What is spin in quantum physics?
 
-Spin is intrinsic angular momentum. An electron has spin one half. Measuring its spin along any chosen axis gives one of two results. In the Stern–Gerlach experiment, silver atoms passed through an uneven magnetic field and landed in two distinct spots. Spin one half also has a phase that an interference experiment can reveal. After one full spatial turn its amplitude has the opposite sign, and after two turns the original sign returns. On the reciprocal seam law, some closed routes of accepted contacts return an observer’s cell unturned and reverse the sign of its weak pair. The sixty rotations of the cell therefore act through their double cover, the structure that gives spin one half its sign. The remaining link is the 720-degree sign measured on one identified excitation against a reference arm.
+Spin is angular momentum that a particle carries in itself. Measured along any chosen axis, an electron's spin gives one of two results. In the Stern–Gerlach experiment of 1922, silver atoms passed through an uneven magnetic field and landed in two distinct spots. Such a state reverses its sign after one full turn and returns after two, as neutron interference experiments have shown. The cells of the reciprocal seam law have turns that count twice: some closed routes of contacts bring a cell back unturned with a reversed sign. On the five levels of a cell that sign falls on the two weak levels and leaves the three colour levels alone, so it reads the weak number and is no spin of the pattern as a whole. The particle paper leaves spin unidentified and names the record that would show it: a two-setting reading at fixed charge that the observer's own turns move, with a sign after one full turn and none after two.
 
 Sources: [Closed routes of contacts and the double cover](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#agreement); [Electron spin and the Stern–Gerlach experiment](https://openstax.org/books/university-physics-volume-3/pages/8-3-electron-spin)
 
@@ -1096,7 +1096,7 @@ Link: https://floatingpragma.ai/faq/#why-do-observers-experience-wave-function-c
 
 ### Why don't we see quantum effects in everyday life?
 
-Because writing a record erases them, and large objects are recorded constantly. In OPH a measurement is the writing of a record, and writing deletes every comparison between the possible answers, which physicists call decoherence. OPH's repair law makes this exact. Each repair attempt shrinks the coherence between different load arrangements on a carrier's seams to at most a fixed fraction of its size, so after many attempts only a classical reading is left, and the longest-lived datum a carrier holds is a position-like readout. A record that steers what an observer does is kept as a classical record, with its alternatives fixed, while the quantum comparisons between them need not survive. A chair is recorded without pause: every photon and air molecule that leaves it carries where it was, so copies of its position are made continuously. An isolated electron, or a cold and shielded experiment, stays unrecorded long enough for its alternatives to interfere.
+Because writing a record erases them, and large objects are recorded constantly. In OPH a measurement is the writing of a record, and writing deletes every comparison between the possible answers, which physicists call decoherence. OPH's repair law makes this exact. Each repair attempt shrinks the coherence between different load arrangements on a carrier's seams to at most a fixed fraction of its size, so after many attempts only a classical reading is left. A record that steers what an observer does is kept as a classical record, with its alternatives fixed, while the quantum comparisons between them need not survive. A chair is recorded without pause: every photon and air molecule that leaves it carries where it was, so copies of its position are made continuously. An isolated electron, or a cold and shielded experiment, stays unrecorded long enough for its alternatives to interfere.
 
 Link: https://floatingpragma.ai/faq/#why-dont-we-see-quantum-effects. Read more: [Chapter 19: Why Can't You Ask Everything At Once?](https://oph-book.floatingpragma.ai/chapter/chapter-19), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 16: Why Does Time Run, and Only One Way?](https://oph-book.floatingpragma.ai/chapter/chapter-16).
 
@@ -1130,29 +1130,23 @@ Link: https://floatingpragma.ai/faq/#what-is-energy. Read more: [Chapter 18: Why
 
 ### Why does E = mc²?
 
-E = mc² holds because mass is energy that stays put, a standing cost of repair on the region's own clock. A region's energy is how fast its records are being worked through by repair. Mass is the cost of a pattern that keeps re-asserting itself, like the heap of water John Scott Russell chased along a canal, which held its shape while the water under it changed. Write a region's energy and its three components of momentum into a two-by-two table of numbers, and the table's determinant, a quantity every observer agrees on, is the square of the mass. Set the momentum to zero and energy equals mass. Restore the speed of light and E = mc². Because the conversion is squared, a helium nucleus's tiny mass shortfall against its four parts releases 28.3 million electronvolts.
+E = mc² says that a body at rest carries energy in proportion to its mass. Einstein found it in 1905: a body that gives off light becomes lighter by the energy it gave away, divided by the square of the speed of light. Write a body's energy and its three components of momentum into a two-by-two table of numbers. Every observer in uniform motion computes the same determinant, and physics calls its square root the mass. Set the momentum to zero and the energy equals the mass. Restore the speed of light and you have E = mc². In OPH an energy is how fast a phase turns on an observer's own clock, and the changes between observers in uniform motion are those of special relativity above the scale of one cell, where no record marks a state of rest. Because c² is so large, a tiny loss of mass releases the energy by which the Sun shines.
 
 Figure: Energy against momentum in units where c = 1. Every state of one mass lies on the solid curve; its lowest point, at zero momentum, is E = m. Light rides the dashed lines E = |p|, which the curve approaches and never reaches.
 
 $$ \det\begin{pmatrix} E + p_z & p_x - i p_y \\ p_x + i p_y & E - p_z \end{pmatrix} = E^2 - p^2 = m^2 $$
 
-A region's energy $E$ and momentum $p$ written into the same two-by-two table as time and distance. Every observer computes the same determinant, and that shared value is the mass squared, in units with $c = 1$.
+A body's energy $E$ and momentum $p$ written into the same two-by-two table as time and distance. Every observer computes the same determinant, and physics calls that shared value the mass squared, in units with $c = 1$.
 
 $$ p = 0 \;\Longrightarrow\; E = m c^2 $$
 
 At rest the energy is all mass. Restoring the speed of light converts mass units into energy units.
 
-$$ \Delta m\,c^2 = 0.0304\ \text{u} \times 931.5\ \tfrac{\text{MeV}}{\text{u}} \approx 28.3\ \text{MeV} $$
-
-A helium-4 nucleus weighs $0.0304$ atomic mass units less than its two protons and two neutrons. Multiplied by $c^2$ that shortfall is the 28.3 million electronvolts released when they combine.
-
-Link: https://floatingpragma.ai/faq/#why-e-equals-mc2. Read more: [Chapter 18: Why Does Anything Have Energy?](https://oph-book.floatingpragma.ai/chapter/chapter-18), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#why-e-equals-mc2. Read more: [Chapter 18: Why Does Anything Have Energy?](https://oph-book.floatingpragma.ai/chapter/chapter-18), [Chapter 17: Why Is There a Speed Limit?](https://oph-book.floatingpragma.ai/chapter/chapter-17).
 
 ### What is entropy?
 
 Entropy is the average number of yes-or-no questions it would take to say exactly which arrangement something is in. A fair coin is one bit, one question. A fair eight-sided die is three. A coin weighted nine to one comes to under half a bit, since you can usually guess. Entropy is a property of a description, of somebody's odds over the possibilities, and different odds give a different number for the same object. The same quantity turns up on five instruments built by people who did not know they were measuring one thing. An engine reads it as heat divided by temperature, a gas as Boltzmann's count of arrangements, a memory as Shannon's count of questions, a black hole as the area of its horizon, and a public record as what a settled disagreement throws away.
-
-Figure: One repair takes a seam holding 6 and 0, or any of seven splits of six units, to 3 and 3. Afterwards the seam cannot say which of the seven it held: log base 2 of 7, or 2.807 bits, has left the description.
 
 $$ H = -\sum_i p_i \log_2 p_i $$
 
@@ -1188,7 +1182,7 @@ Link: https://floatingpragma.ai/faq/#is-information-physical. Read more: [Chapte
 
 ### Why is energy conserved?
 
-Energy is conserved because every change is a double entry, with what leaves one place arriving at its neighbor in the same event. The one move available is repair, where two neighbors whose loads differ even them out. That leaves their total alone, as it must, since a move that changed a total would need to know it, and no register anywhere holds one. Luca Pacioli printed the Venetian merchants' method in 1494, every transaction written twice, as debit and credit, so a single-sided entry cannot be written. Energy, the rate at which repair works through a region, is that bookkeeping read as a rate. The rule is identical at every boundary and every event, with nothing marking a when, which is the old result that energy is conserved because the laws do not care when.
+Energy is conserved because every change is a double entry, with what leaves one place arriving at its neighbor in the same event. The one move available is repair, where two neighbors whose loads differ even them out. That leaves their total alone, as it must, since a move that changed a total would need to know it, and no register anywhere holds one. Luca Pacioli printed the Venetian merchants' method in 1494, every transaction written twice, as debit and credit, so a single-sided entry cannot be written. Every repair keeps the total load and charge of its two cells, a theorem checked in Lean. Energy is how fast a phase turns on an observer's own clock, and the step that turns it is one fixed step, the same at every seam and every visit, with nothing marking a when. That is the old result that energy is conserved because the laws do not care when.
 
 Link: https://floatingpragma.ai/faq/#why-is-energy-conserved. Read more: [Chapter 18: Why Does Anything Have Energy?](https://oph-book.floatingpragma.ai/chapter/chapter-18), [Chapter 5: Why Do You and I See the Same Table?](https://oph-book.floatingpragma.ai/chapter/chapter-5).
 
@@ -1270,7 +1264,7 @@ See also: What is gravity? (https://floatingpragma.ai/faq/#what-is-gravity), Wha
 
 Sources: [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf); [How observers rebuild a three-dimensional view from surface records](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/README.md)
 
-Link: https://floatingpragma.ai/faq/#why-is-gravity-so-hard-to-quantize. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 1: Why Is the Universe So Hard to Reverse Engineer?](https://oph-book.floatingpragma.ai/chapter/chapter-1), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
+Link: https://floatingpragma.ai/faq/#why-is-gravity-so-hard-to-quantize. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 1: Why Is the Universe So Hard to Reverse Engineer?](https://oph-book.floatingpragma.ai/chapter/chapter-1), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32).
 
 ### What happens inside a black hole?
 
@@ -1304,11 +1298,11 @@ See also: What is dark energy? (https://floatingpragma.ai/faq/#what-is-dark-ener
 
 Sources: [Observer Patch Holography and the Dark Sector: Shared Records, Entropy Stationarity and the Deep Galaxy Law (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_dark_matter_paper.pdf); [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
-Link: https://floatingpragma.ai/faq/#what-is-dark-matter. Read more: [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 24: Why Does a Region's Memory Scale With Its Surface?](https://oph-book.floatingpragma.ai/chapter/chapter-24).
+Link: https://floatingpragma.ai/faq/#what-is-dark-matter. Read more: [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 24: Why Does a Region's Memory Scale With Its Surface?](https://oph-book.floatingpragma.ai/chapter/chapter-24).
 
 ### What is dark energy?
 
-Dark energy names whatever drives the observed acceleration of cosmic expansion. A cosmological constant is its simplest description, with pressure equal to minus its energy density. In OPH the constant is set by the size of the screen. Every observer reconstructs its world from that screen and the world ends there, so the screen is every observer's horizon, and the constant is 12π divided by its area in Planck units, with no further condition. A large screen means a small constant. For the sphere split 202 times, the hypothesis for our Universe, the value lies 1.7 percent below the one the Planck satellite infers, and one split more or fewer misses by a factor of four. General relativity takes this number as an input. The size never changes, so the pressure-to-density ratio stays at minus one, and an established change over time would rule the fixed screen out. A combined fit with the DESI galaxy map asks for a vacuum 4.3 standard deviations stronger.
+Dark energy names whatever drives the observed acceleration of cosmic expansion. A cosmological constant is its simplest description, with pressure equal to minus its energy density. In OPH the constant is set by the size of the screen. The screen is every observer's horizon, and the constant is 12π divided by its area in Planck units, with no further condition. For the sphere split 202 times, the hypothesis for our Universe, the value lies 1.7 percent below the one the Planck satellite infers, and one split more or fewer misses by a factor of four. General relativity takes this number as an input. The size never changes, so the pressure-to-density ratio stays at minus one, and an established change over time would rule the fixed screen out. A combined fit with the DESI galaxy map asks for a vacuum 4.3 standard deviations stronger, and the distance ladder measures an expansion rate of 73.04 against the sphere's 66.79 kilometers per second per megaparsec, 6.0 standard deviations apart.
 
 Figure: A fixed screen gives a cosmological constant, whose pressure-to-density ratio w stays at minus one through all of cosmic history. A demonstrated drift, like the dashed curve, would rule the fixed screen out.
 
@@ -1328,11 +1322,11 @@ See also: Why is the cosmological constant so small? (https://floatingpragma.ai/
 
 Sources: [The Cosmological Vacuum of a Fixed Screen (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf); [Can Shared Records Explain the Early Sky? (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf)
 
-Link: https://floatingpragma.ai/faq/#what-is-dark-energy. Read more: [Chapter 29: Why 1/137, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#what-is-dark-energy. Read more: [Chapter 29: How Big Is One Cell, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### Why is the cosmological constant so small?
 
-Adding up the zero-point energy of the quantum fields in empty space overshoots the measured constant by about 120 orders of magnitude. The estimate assumes a stage that curves under all the energy of the fields on it. Drop the stage. Each observer reconstructs its world from records on a finite screen, and that world ends at the screen, its horizon. A disk of fixed size holds so much and no more, and the horizon's capacity fixes the constant: Λ = 12π/A in Planck units. Light rays, from which Einstein's equation is read, do not feel a vacuum energy, so local physics leaves the constant free and the screen sets it. About 10¹²² cells give a constant of about one over that. For the sphere split 202 times, the hypothesis for our Universe, Λ is 1.07082 × 10⁻⁵² per square meter, 1.7 percent below the Planck satellite's value, and one split more or fewer misses by a factor of four. Galaxy distances ask for a vacuum 4.3 standard deviations stronger.
+Adding up the zero-point energy of empty space overshoots the measured constant by about 120 orders of magnitude. The estimate assumes a stage that curves under all the energy of the fields on it. Drop the stage. Each observer reconstructs its world from records on a finite screen, and that world ends at the screen, its horizon. The horizon's capacity fixes the constant: Λ = 12π/A in Planck units. Light rays, from which Einstein's equation is read, do not feel a vacuum energy, so local physics leaves the constant free and the screen sets it. About 10¹²² cells give a constant of about one over that. For the sphere split 202 times, the hypothesis for our Universe, Λ is 1.07082 × 10⁻⁵² per square meter, 1.7 percent below the Planck satellite's value. Galaxy distances ask for a vacuum 4.3 standard deviations stronger, and the distance ladder measures an expansion rate of 73.04 against the sphere's 66.79 kilometers per second per megaparsec, 6.0 standard deviations apart.
 
 Figure: Summing the zero-point energy of empty space overshoots the measured constant by about 120 orders of magnitude. Read as three pi over the horizon's record count, the small value is the size of the horizon written in another column.
 
@@ -1346,7 +1340,7 @@ Vacuum energy looks the same to every observer, so its stress is a number $\rho_
 
 Sources: [The Cosmological Vacuum of a Fixed Screen (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf); [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
-Link: https://floatingpragma.ai/faq/#why-is-the-cosmological-constant-so-small. Read more: [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 29: Why 1/137, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29).
+Link: https://floatingpragma.ai/faq/#why-is-the-cosmological-constant-so-small. Read more: [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 29: How Big Is One Cell, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29).
 
 ### Why is the universe expanding?
 
@@ -1366,7 +1360,7 @@ See also: Why is spacetime de Sitter? (https://floatingpragma.ai/faq/#why-is-spa
 
 Sources: [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf); [The Cosmological Vacuum of a Fixed Screen (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf)
 
-Link: https://floatingpragma.ai/faq/#why-is-the-universe-expanding. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 29: Why 1/137, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#why-is-the-universe-expanding. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 29: How Big Is One Cell, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### Why is spacetime de Sitter?
 
@@ -1390,7 +1384,7 @@ From perspectives first to de Sitter space:
 
 1. Every observer holds its own records. After k ticks of its own clock its journal holds exactly the cells within k contacts, so the places it can assign to its records form nested balls centred on itself, a theorem checked in Lean. Its world grows out of its own frame, and no clock runs for everybody.
 2. The screen is finite: a fixed number of cells, each of a fixed area. The ball each observer reconstructs ends at the screen, so the screen is every observer's horizon, the same size for all and at every moment.
-3. A horizon's memory is its area in units of four Planck areas, and a de Sitter horizon of area A has a cosmological constant of 12π/A in Planck units. For the sphere split 202 times, the hypothesis for our Universe, 20 × 4²⁰² cells of 1.63097 Planck areas each give about 3.52 × 10⁵³ square meters and 1.07082 × 10⁻⁵² per square meter, 1.7 percent below the Planck satellite's value. The neighbouring levels miss by a factor of four, and galaxy distances combined with the microwave sky ask for a vacuum 4.3 standard deviations stronger.
+3. A horizon's memory is its area in units of four Planck areas, and a de Sitter horizon of area A has a cosmological constant of 12π/A in Planck units. For the sphere split 202 times, the hypothesis for our Universe, 20 × 4²⁰² cells of 1.63097 Planck areas each give about 3.52 × 10⁵³ square meters and 1.07082 × 10⁻⁵² per square meter, 1.7 percent below the Planck satellite's value. The neighbouring levels miss by a factor of four, and galaxy distances combined with the microwave sky ask for a vacuum 4.3 standard deviations stronger, and the distance ladder measures an expansion rate of 73.04 against the sphere's 66.79 kilometers per second per megaparsec, 6.0 standard deviations apart.
 4. A ruler and a clock made of records turn the ball into the static patch of de Sitter space, and three overlapping surveys that find round spheres fix the same metric (spacetime paper, Theorems 5.6 and 5.8). On the archived run the written clock runs at 0.80016, 0.80177 and 0.80045 of the central rate where the static patch gives 0.8.
 5. Every state carries its own clock, the flow its odds determine. For the region inside a horizon that flow runs along the observer's own time, and the state meets the exact condition of a heat bath. That is the horizon temperature Gary Gibbons and Stephen Hawking found in 1977, by the same mechanism that makes empty space warm for an accelerating observer.
 
@@ -1402,31 +1396,31 @@ See also: Why is the universe expanding? (https://floatingpragma.ai/faq/#why-is-
 
 Sources: [The angular survey and the static de Sitter reading](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/sky/METRIC.md); [A clock written from receiver records](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/skytime/README.md); [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf); [Gibbons and Hawking (1977): Cosmological event horizons, thermodynamics, and particle creation](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.15.2738); [The de Sitter Time-Advance Sign from a Finite Screen with Fixed Capacity (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/extra/de_sitter_time_advance_sign_from_fixed_screen_capacity.pdf); [The Collider: the holographic world of the reciprocal seam law](https://ldc.floatingpragma.ai/)
 
-Link: https://floatingpragma.ai/faq/#why-is-spacetime-de-sitter. Read more: [Chapter 29: Why 1/137, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 21: Why Does Time Feel Like It's Moving?](https://oph-book.floatingpragma.ai/chapter/chapter-21).
+Link: https://floatingpragma.ai/faq/#why-is-spacetime-de-sitter. Read more: [Chapter 29: How Big Is One Cell, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 21: Why Does Time Feel Like It's Moving?](https://oph-book.floatingpragma.ai/chapter/chapter-21).
 
 ### Why does everything fall at the same rate?
 
-Everything falls at the same rate because, in OPH's account, the mass that resists a push and the mass gravity acts on are one entry read twice. Mass here is a standing cost, the repair work a pattern demands at every event to stay in one piece, where repair is the step in which neighboring observers settle a disagreement. That cost sets how hard the pattern is to redirect, and gravity's field equation takes the same cost as its source. Set mass times acceleration equal to gravity's pull and the mass divides out, leaving nothing about the object. Textbooks add this as a separate rule, the equivalence principle. That the cost is measured rest mass and gravity's source on the executed observers is an open link. The MICROSCOPE satellite found titanium and platinum falling alike to one part in a thousand million million, which the account must reproduce. In 1971 David Scott dropped a hammer and a falcon feather on the Moon, and they landed together.
+Everything falls at the same rate because gravity answers to energy and to nothing else about a body. In 1971 David Scott dropped a hammer and a falcon feather on the Moon, and they landed together. The MICROSCOPE satellite let titanium and platinum fall around the Earth and found them alike to one part in a thousand million million. This is the equivalence principle. In OPH each observer reconstructs a ball whose contents must fit on its boundary, so entropy gained inside at fixed volume costs boundary area. On a small ball that entropy is set by the energy inside, whatever carries it: heat, light, the pressure of a gas or a lasting charge. The area answers to all of it in the same way, so the geometry has no way to ask whether the falling body is titanium or platinum. Einstein's equation follows by theorem from balls seen in ten frames, with free rulers and clocks as the open premise.
 
 $$ m_{\mathrm{in}}\, a = m_{\mathrm{gr}}\, g \quad\Rightarrow\quad a = g \quad \text{when } m_{\mathrm{in}} = m_{\mathrm{gr}} $$
 
-Mass times acceleration set equal to gravity's pull. In OPH's account the mass $m_{\mathrm{in}}$ that resists a push and the mass $m_{\mathrm{gr}}$ gravity acts on are one entry, the standing repair cost, so it divides out.
+Mass times acceleration set equal to gravity's pull. When the mass $m_{\mathrm{in}}$ that resists a push equals the mass $m_{\mathrm{gr}}$ gravity acts on, it divides out and nothing about the body is left. In OPH the area of a ball answers to every energy alike, which is the equivalence principle.
 
 $$ \eta = 2\,\frac{\lvert a_{\mathrm{Ti}} - a_{\mathrm{Pt}} \rvert}{\lvert a_{\mathrm{Ti}} + a_{\mathrm{Pt}} \rvert} \lesssim 10^{-15} $$
 
 The Eötvös ratio $\eta$ compares the free-fall accelerations of a titanium and a platinum test mass. The MICROSCOPE satellite found them equal to one part in a thousand million million.
 
-Link: https://floatingpragma.ai/faq/#why-everything-falls-at-same-rate. Read more: [Chapter 32: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25).
+Link: https://floatingpragma.ai/faq/#why-everything-falls-at-same-rate. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 31: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-31).
 
 ### Why does gravity follow an inverse-square law?
 
 Imagine surrounding a round source with a sphere of measuring stations. Twice as far out, the same total outward flux crosses four times the area. Each unit of area gets a quarter of the flux. The physics question is why the total stays fixed and what it measures. In the OPH calculation for an empty spherical exterior, the energy measured inside fixes the radial geometry, and a moving observer's comparison ties that geometry to the acceleration of a released body. The same source mass then gives one quarter of the inward acceleration at twice the radius in the Newtonian limit. The square comes from the surfaces: each observer reconstructs a ball with a two-dimensional boundary, and the information inside has to fit on it. The open premise on the reciprocal seam law is one area survey and one independent clock on the events of one source, read in ten frames.
 
-Figure: The same total outflow crosses every shell around the source. Twice as far out the shell holds four times as many seams, so each carries a quarter; three times as far, nine seams and a ninth each.
+Figure: The same total outflow crosses every sphere around the source. Twice as far out the sphere has four times the area, so each square carries a quarter; three times as far, nine squares and a ninth each.
 
 $$ \text{strength} \;\propto\; \frac{1}{r^{\,d-1}} $$
 
-$r$ is the number of hops from the source and $d$ the number of independent directions. A shell has $d-1$ directions, so its seam count grows as $r^{d-1}$. For $d = 3$ this is the inverse square; for $d = 4$, an inverse cube.
+$r$ is the distance from the source and $d$ the number of directions of space. A sphere around the source has $d-1$ directions, so its area grows as $r^{d-1}$ and the same flux spreads over it. For $d = 3$ this is the inverse square; for $d = 4$, an inverse cube.
 
 $$ \oint \vec g \cdot d\vec A = -4\pi G M \;\Rightarrow\; g = \frac{GM}{r^{2}} $$
 
@@ -1438,21 +1432,21 @@ Williams, Faller and Hill at Wesleyan in 1971 wrote the electric force exponent 
 
 Sources: [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
-Link: https://floatingpragma.ai/faq/#why-is-gravity-an-inverse-square-law. Read more: [Chapter 32: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 26: Why Exactly These Forces?](https://oph-book.floatingpragma.ai/chapter/chapter-26).
+Link: https://floatingpragma.ai/faq/#why-is-gravity-an-inverse-square-law. Read more: [Chapter 31: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-31), [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 26: Why Exactly These Forces?](https://oph-book.floatingpragma.ai/chapter/chapter-26).
 
 ### Why is gravity so weak compared with the other forces?
 
-Gravity's weakness is a comparison between physical scales. At particle energies far below the Planck scale, its dimensionless coupling is tiny. The related hierarchy problem asks why the Higgs scale is so much smaller and what keeps it stable when higher-energy physics is included. OPH sets itself the task of recovering both gravitational and particle scales from one observer construction. Candidate coupling chains can turn moderate dimensionless inputs into large ratios through an exponential, but the chosen inputs, running laws and physical scale attachments matter. A hierarchy reproduced with supplied slopes or calibration does not establish an independent explanation. The task is to derive the observed separation and its stability on the same physical source. Declaring a finite carrier removes no obligation to calculate that ratio.
+Gravity is weak because a surface holds so much. A fridge magnet holds itself on the door against the pull of the whole Earth. In OPH gravity is how a ball's boundary answers when entropy enters at fixed volume: the contents must fit on the boundary, so the area gives up what the entropy takes. The exchange rate is one natural unit of memory per four Planck areas, about 10⁶⁹ units on a square meter. An everyday amount of energy adds very little entropy on that scale, so it bends the geometry only slightly, and Einstein's equation comes out with Newton's constant equal to one over four times that memory per area. Gravity rules planets and stars anyway, because it answers to every energy with one sign and adds up, while electric charges of both signs cancel in bulk matter. Einstein's equation follows by theorem from balls seen in ten frames, and the same reading with free rulers and clocks is the open premise.
 
-See also: Why is the Higgs scale so much smaller than the Planck scale? (The hierarchy problem) (https://floatingpragma.ai/faq/#hierarchy-problem), Why do particles have the masses they have? (https://floatingpragma.ai/faq/#why-do-particles-have-the-masses-they-have)
+See also: What is gravity? (https://floatingpragma.ai/faq/#what-is-gravity), Is information physical? (https://floatingpragma.ai/faq/#is-information-physical), Why does gravity only attract? (https://floatingpragma.ai/faq/#why-does-gravity-only-attract)
 
 Sources: [CERN: where does the Higgs boson come from?](https://home.web.cern.ch/where-does-higgs-boson-come/); [Particles from Observer Consistency: The Excitations of the Reciprocal Seam Law (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_the_particle_zoo_from_observer_consistency.pdf)
 
-Link: https://floatingpragma.ai/faq/#why-is-gravity-so-weak. Read more: [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28).
+Link: https://floatingpragma.ai/faq/#why-is-gravity-so-weak. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 24: Why Does a Region's Memory Scale With Its Surface?](https://oph-book.floatingpragma.ai/chapter/chapter-24).
 
 ### What are gravitational waves?
 
-A gravitational wave is a ripple in the geometry of spacetime, the settled count of records shaking. The world here is a network of observers that compare records and repair any disagreement, and geometry is the summary of settled regions, fixed by which records read which and how many there are. In OPH's account that summary answers to energy, and it can ripple. A ripple holds no knot of disagreement for repair to keep maintaining. LIGO caught the first one on 14 September 2015, from two black holes merging over a billion light years away. The detector's four-kilometer arms changed length by about a thousandth of the width of a proton, the finest length measurement anyone has made. In 2017 a wave from two merging neutron stars reached Earth together with the flash of light from the same collision, which showed that gravitational waves travel at the speed of light.
+A gravitational wave is a ripple in the geometry of spacetime, the settled count of records shaking. The world here is a network of observers that compare records and repair any disagreement, and geometry is the summary of settled regions, fixed by which records read which and how many there are. In OPH that summary answers to energy through Einstein's equation, which follows by theorem from balls seen in ten frames, with the reading by free rulers and clocks as the open premise. Far from its sources the equation lets the geometry ripple at the speed of light. LIGO caught the first one on 14 September 2015, from two black holes merging over a billion light years away. The detector's four-kilometer arms changed length by about a thousandth of the width of a proton. In 2017 a wave from two merging neutron stars reached Earth together with the flash of light from the same collision, which showed that gravitational waves travel at the speed of light.
 
 Figure: A gravitational wave travelling into the page stretches a ring of free masses one way while squeezing it the other, then swaps, once per cycle. LIGO reads the same pattern as a change in the lengths of its two perpendicular arms.
 
@@ -1464,7 +1458,7 @@ $$ h \approx \frac{\Delta L}{L} $$
 
 The strain $h$ is the fractional change in a detector arm of length $L$. LIGO's four-kilometer arms changed length by $\Delta L$, about a thousandth of the width of a proton.
 
-Link: https://floatingpragma.ai/faq/#what-are-gravitational-waves. Read more: [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 34: Why Was Newton Right for Two Hundred Years?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25).
+Link: https://floatingpragma.ai/faq/#what-are-gravitational-waves. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 33: Why Was Newton Right for Two Hundred Years?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
 
 ### Is the universe infinite?
 
@@ -1474,17 +1468,17 @@ See also: Do infinities exist in reality or only in our descriptions? (https://f
 
 Sources: [The Cosmological Vacuum of a Fixed Screen (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf); [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
-Link: https://floatingpragma.ai/faq/#is-the-universe-infinite. Read more: [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#is-the-universe-infinite. Read more: [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### Why does the enormous calculated vacuum energy not curve the universe enormously?
 
-Quantum field theory estimates the energy of empty space and finds it about 120 orders of magnitude too large for the gentle acceleration of the cosmos. The estimate assumes fields sitting on a container whose curvature answers to every bit of their energy. In OPH Einstein's equation is read from light rays and the entropy balance of small balls. A vacuum energy is the same for every observer at any speed, so it enters as a term proportional to the metric, which reads zero along every light ray. The local balance cannot see it, and the equation keeps the cosmological constant as a free number. The finite screen fixes that number: it is every observer's horizon, so the constant is 12π divided by its area, small because the screen is large. For the sphere split 202 times, the hypothesis for our Universe, the value lies 1.7 percent below Planck's, and galaxy distances ask for a vacuum 4.3 standard deviations stronger.
+Quantum field theory estimates the energy of empty space and finds it about 120 orders of magnitude too large for the observed acceleration. The estimate assumes fields sitting on a container whose curvature answers to every bit of their energy. In OPH Einstein's equation is read from light rays and the entropy balance of small balls. A vacuum energy is the same for every observer at any speed, so it enters as a term proportional to the metric, which reads zero along every light ray. The local balance cannot see it and leaves the constant free. The finite screen, every observer's horizon, fixes it at 12π divided by its area, small because the screen is large. For the sphere split 202 times, the hypothesis for our Universe, the value lies 1.7 percent below Planck's. Galaxy distances ask for a vacuum 4.3 standard deviations stronger, and the distance ladder measures an expansion rate of 73.04 against the sphere's 66.79 kilometers per second per megaparsec, 6.0 standard deviations apart.
 
 See also: Why is the cosmological constant so small? (https://floatingpragma.ai/faq/#why-is-the-cosmological-constant-so-small), What is dark energy? (https://floatingpragma.ai/faq/#what-is-dark-energy)
 
 Sources: [The Cosmological Vacuum of a Fixed Screen (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf); [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
-Link: https://floatingpragma.ai/faq/#vacuum-energy-problem. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 29: Why 1/137, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
+Link: https://floatingpragma.ai/faq/#vacuum-energy-problem. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 29: How Big Is One Cell, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32).
 
 ### Why was the early universe so uniform and nearly spatially flat?
 
@@ -1494,7 +1488,7 @@ See also: Why is the universe expanding? (https://floatingpragma.ai/faq/#why-is-
 
 Sources: [Can Shared Records Explain the Early Sky? (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf)
 
-Link: https://floatingpragma.ai/faq/#horizon-flatness-problems. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#horizon-flatness-problems. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### Does OPH explain the Hubble tension?
 
@@ -1504,7 +1498,7 @@ See also: Why is the universe expanding? (https://floatingpragma.ai/faq/#why-is-
 
 Sources: [NASA: the Hubble constant and tension](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/); [The Cosmological Vacuum of a Fixed Screen (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf)
 
-Link: https://floatingpragma.ai/faq/#hubble-tension. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#hubble-tension. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### What replaces the singularities in the Big Bang and black holes?
 
@@ -1514,7 +1508,7 @@ See also: What was the Big Bang? (https://floatingpragma.ai/faq/#what-was-the-bi
 
 Sources: [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf); [A Finite Black-Hole Information Ledger for Observer Patch Holography (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_black_hole_information_ledger.pdf)
 
-Link: https://floatingpragma.ai/faq/#cosmological-singularities. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#cosmological-singularities. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### Why should we not be random brains with false memories?
 
@@ -1522,17 +1516,17 @@ The Boltzmann-brain problem arises when a cosmological model predicts that rando
 
 See also: Does describing a universe make it exist? (https://floatingpragma.ai/faq/#can-a-description-create-a-world), What is an observer, and does it have to be conscious? (https://floatingpragma.ai/faq/#what-is-an-observer), Why did the universe begin in such a low-entropy state? (https://floatingpragma.ai/faq/#low-entropy-beginning)
 
-Link: https://floatingpragma.ai/faq/#boltzmann-brains. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#boltzmann-brains. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### Why did the universe begin in such a low-entropy state?
 
-Entropy grows, and run backwards that seems to demand a universe that began in a very special state. The puzzle assumes one clock that runs for everybody, with one first moment and one initial state. OPH has neither. The screen starts uniformly random, the plainest start there is, and repair settles it, so order is what repair leaves. The arrow needs no special start. A repair is many-to-one: two neighbours holding two units end with one each whether they began with 2 and 0, 1 and 1 or 0 and 2, and only the record at the seam keeps which it was. Each observer's journal only grows, version k containing version k − 1, so its clock runs one way from its own first record. The smooth early sky is a separate question. A theorem shows that repair between neighbours cannot coordinate its ripples, so a law of the whole screen has to supply them.
+Entropy grows, and run backwards that seems to demand a universe that began in a very special state. The puzzle assumes one clock that runs for everybody, with one first moment and one initial state. OPH has neither. The screen starts uniformly random, the plainest start there is, and repair settles it, so order is what repair leaves. The arrow needs no special start. A repair writes a fresh record and changes none written before. Each observer's journal only grows, version k containing version k − 1, so its clock runs one way from its own first record. The smooth early sky is a separate question. A theorem shows that repair between neighbours cannot coordinate its ripples, so a law of the whole screen has to supply them.
 
 See also: Why does time only go forward? (https://floatingpragma.ai/faq/#why-does-time-only-go-forward), What is the second law of thermodynamics? (https://floatingpragma.ai/faq/#what-is-the-second-law-of-thermodynamics), Why was the early universe so uniform and nearly spatially flat? (https://floatingpragma.ai/faq/#horizon-flatness-problems)
 
 Sources: [Can Shared Records Explain the Early Sky? (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf); [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
-Link: https://floatingpragma.ai/faq/#low-entropy-beginning. Read more: [Chapter 16: Why Does Time Run, and Only One Way?](https://oph-book.floatingpragma.ai/chapter/chapter-16), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#low-entropy-beginning. Read more: [Chapter 16: Why Does Time Run, and Only One Way?](https://oph-book.floatingpragma.ai/chapter/chapter-16), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### Why are dark energy and matter important at roughly the same cosmic epoch?
 
@@ -1542,21 +1536,21 @@ See also: What is dark energy? (https://floatingpragma.ai/faq/#what-is-dark-ener
 
 Sources: [The Cosmological Vacuum of a Fixed Screen (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf)
 
-Link: https://floatingpragma.ai/faq/#dark-energy-coincidence. Read more: [Chapter 29: Why 1/137, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#dark-energy-coincidence. Read more: [Chapter 29: How Big Is One Cell, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ## Matter, forces and constants
 
 ### What is everything made of?
 
-Everything is made of accountancy, rates and counts that observers keep about one another, with nothing underneath them. Walk down through a proton. Its mass is a standing cost, the upkeep on a pattern that keeps re-asserting itself. That cost is a rate of repair, the move by which two neighboring observers settle a disagreement. A repair is one comparison between two readings, and a reading is a number an observer holds about a neighbor it cannot see. No material turns up at any step. Space is a count of comparisons, and light is a ripple with nothing to maintain. Lavoisier's 1789 table of elements put light and heat at the top as substances, and he got both wrong. The jar is empty all the way down, and the inventory is complete anyway.
+Everything is made of records that observers keep about one another and the comparisons between them, with nothing underneath. Walk down through a table. Physicists find atoms, then electrons and quarks. In OPH what lasts at the bottom is what repair cannot remove: repair evens out every difference it can, and a difference it cannot even out keeps turning up, so observers name it a particle. Its charge is the running total of what crossed the seams around it, which is why charge comes in whole units. A seam is where two native observers compare their loads, and a repair is one comparison settled by one fixed rule. No material turns up at any step. Space is how each observer reads the records around it, and a fact is a record that survives every comparison. Lavoisier's 1789 table of elements put light and heat at the top as substances, and he got both wrong. The jar is empty all the way down, and the inventory is complete anyway.
 
-Link: https://floatingpragma.ai/faq/#what-is-everything-made-of. Read more: [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#what-is-everything-made-of. Read more: [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### What is mass?
 
-Rest mass tells you how much energy a body has in its own rest frame. In the laboratory, the energy and angle of scattered light reveal an electron’s rest mass, and Einstein’s E = mc² converts between the two. Mass also measures how hard a body is to push and how strongly gravity pulls it, and the MICROSCOPE satellite found the two agree to one part in a thousand million million. In OPH a body is a pattern that repair keeps re-establishing at every step. Holding the pattern together and redirecting it work the same seams, which is why one number serves both. Gravity reads the same number through entropy: the energy inside a small ball raises its entropy, and at fixed volume the boundary gives up area to compensate. A balance, a collision and an orbit all measure the cost of keeping a pattern intact.
+Mass measures two things that every laboratory finds equal: how hard a body is to push, and how strongly gravity pulls it. The MICROSCOPE satellite compared titanium and platinum in free fall and found them alike to one part in a thousand million million. Einstein added a third reading in 1905. A body that gives off energy loses mass in proportion, E = mc², so mass is the energy a body holds in its own rest frame. OPH starts from records. An energy is how fast a phase turns on an observer's own clock. Gravity is the area a ball's boundary gives up when entropy enters at fixed volume, and on a small ball that entropy is set by the energy inside, whatever carries it. The area answers to every energy alike, which is why one number serves a balance, a collision and an orbit. Einstein's equation follows by theorem from balls seen in ten frames, and the same reading with free rulers and clocks is the open premise.
 
-Link: https://floatingpragma.ai/faq/#what-is-mass. Read more: [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 18: Why Does Anything Have Energy?](https://oph-book.floatingpragma.ai/chapter/chapter-18), [Chapter 32: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28).
+Link: https://floatingpragma.ai/faq/#what-is-mass. Read more: [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25), [Chapter 31: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-31).
 
 ### Why does every piece of reality have exactly twelve ports?
 
@@ -1596,43 +1590,35 @@ Link: https://floatingpragma.ai/faq/#why-these-forces. Read more: [Chapter 26: W
 
 ### What is a force?
 
-A force is a steepness, the slope of a value spread across the network, and the nudge a pattern gets from sitting on it. Matter here is a pattern that repair keeps re-establishing. Put one unit of charge on one of a cell's twelve ports and the potential drops in exact fractions as you walk outward, eleven sixtieths of the fall between the source and its nearest neighbors, three sixtieths across the next ring, one sixtieth out to the far side. Steep near and shallow far is the shape Coulomb measured with a twisted thread in 1785, and here it comes from nothing but a list of which port touches which. A pattern sitting in such a fall gets re-established slightly off-center on each cycle, toward the steep side. How far off-center is the force.
+A force is a steepness: the slope of an energy, and the push a charge gets from sitting on it. Charge here is a count of what crossed the seams, the contacts where cells compare their loads. Put one unit of charge on one of a cell's twelve ports, spread the opposite charge over the cell, and ask which field the seams carry with the least energy. The potential drops in exact fractions as you walk outward, eleven sixtieths of the fall to the nearest neighbours, three sixtieths across the next ring, one sixtieth out to the far side. Any other field with the same charges adds currents that run in circles, and circles only cost energy. That is Thomson's principle for the thirty seams of one cell, proved and checked in Lean. Steep near and shallow far is what Coulomb weighed with a twisted thread in 1785. His inverse square is a statement about distance, which belongs to the space observers reconstruct from their records.
 
-Link: https://floatingpragma.ai/faq/#what-is-a-force. Read more: [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 26: Why Exactly These Forces?](https://oph-book.floatingpragma.ai/chapter/chapter-26).
+Link: https://floatingpragma.ai/faq/#what-is-a-force. Read more: [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 26: Why Exactly These Forces?](https://oph-book.floatingpragma.ai/chapter/chapter-26).
 
 ### Can all the forces be unified with gravity?
 
 All the forces come from one structure, a network of twelve-port cells repairing disagreements with their neighbors, though no single grand symmetry holds them. The three forces of particle physics are a cell's twelve reversible responses, split as one plus three plus eight. In 1974 Howard Georgi and Sheldon Glashow proposed one larger symmetry containing all three. It has no room for the one dial that commutes with everything, and the twelve include no direction coupling color to weak charge, so the force-carrier route to proton decay those theories predict is absent. Fifty thousand tons of water under a Japanese mountain have watched since 1996 and seen none. Gravity comes out of the same network by another road, as the equation of state of settled regions, and it picks out no forces of its own.
 
-Link: https://floatingpragma.ai/faq/#can-the-forces-be-unified. Read more: [Chapter 26: Why Exactly These Forces?](https://oph-book.floatingpragma.ai/chapter/chapter-26), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25).
+Link: https://floatingpragma.ai/faq/#can-the-forces-be-unified. Read more: [Chapter 26: Why Exactly These Forces?](https://oph-book.floatingpragma.ai/chapter/chapter-26), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25).
 
 ### Why are there three generations of matter?
 
-The electron, muon and tau have the same electric charge and different masses, and the same threefold copy runs through the quarks and neutrinos. How can a second observer tell which family arrived? Charge cannot do it. A family shows up in what a particle does: which partner its decay produces, how its flavour converts in flight, how it scatters. In OPH each family is a distinct pattern that repair keeps, carrying the same charges, colours and weak pair. On the reciprocal seam law, observers resolve twelve independent currents on every home, and a finite theorem turns them into the gauge algebra of the Standard Model. The remaining link is a family label that travels with the matter, such as the products of its decay.
+The electron, muon and tau share every charge, and the same threefold copy runs through the quarks and neutrinos. A second observer tells the families apart by what a particle does: which partner its decay produces, how its flavour converts in flight, how it scatters. OPH has two results on the count. Anomaly freedom holds family by family and leaves the number free. Two further clauses, a phase in quark mixing that tells matter from antimatter and a weak force that weakens at short distances, put it between three and five, a window that picks none of them. The cell offers three alike directions, and a theorem shows that three alike directions give at most two different rates, never three distinct families. On the reciprocal seam law no record tells a second copy apart at equal charges. The comparison that would identify families is a label that travels with the matter, read as three distinct rates on patterns of different shape.
 
 Sources: [Twelve currents on every home](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents); [The Standard Model’s three generations](https://home.cern/science/physics/standard-model/)
 
-Link: https://floatingpragma.ai/faq/#why-three-generations. Read more: [Chapter 27: Why This Exact List of Matter, and Why Three Times Over?](https://oph-book.floatingpragma.ai/chapter/chapter-27), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
+Link: https://floatingpragma.ai/faq/#why-three-generations. Read more: [Chapter 27: Why This Exact List of Matter, and Why Three Times Over?](https://oph-book.floatingpragma.ai/chapter/chapter-27), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32).
 
 ### What does the Higgs field do?
 
-In the Standard Model the Higgs field gives the W and Z bosons their masses. Elementary fermions such as electrons also acquire mass through their coupling to the field. ATLAS and CMS discovered the Higgs boson in 2012 at about 125 billion electronvolts. OPH reads the Higgs field as the settled background that every particle is maintained against, so a pattern’s mass is the cost of re-establishing it relative to that background. On the reciprocal seam law the weak pair appears directly in the records: a repair that meets an empty home and a doubly loaded one leaves a neutral member and a negatively charged one in an antisymmetric combination. Evidence for a Higgs-like excitation would be a response to a change in size at fixed orientation, with a measurable effect on the particles prepared against the same reference.
+In the Standard Model the Higgs field takes the same nonzero value everywhere. Of the four directions in which the weak force and hypercharge can turn things, three move that value and one leaves it alone: the electric charge. So the weak force is short-ranged, while electromagnetism reaches across the sky. ATLAS and CMS at CERN found the field's particle, the Higgs boson, in 2012. OPH proves the same pattern from the directions of its cell. A doublet that settles at a nonzero value leaves exactly one direction of the weak and hypercharge turns unturned, and on the code of the reciprocal seam law that direction is the charge the law writes on its seams. The theorem is called One doublet leaves one charge, and Lean checks it. The doublet, the shape of its valley and its constants are supplied, and the theorem fixes none of their values. Which pattern of the law would be a Higgs boson is open.
 
 Sources: [The reciprocal seam law: contacts, charges and the strict repair](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary); [CERN’s Higgs measurements](https://home.cern/the-higgs-boson-ten-years-after-its-discovery/)
 
-Link: https://floatingpragma.ai/faq/#what-does-the-higgs-field-do. Read more: [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 31: What Is a Lagrangian, and Why Is It the Last Thing?](https://oph-book.floatingpragma.ai/chapter/chapter-31).
-
-### Why do particles have the masses they have?
-
-Particle masses span a huge range. The top quark is more than 300,000 times heavier than the electron, and neutrinos are lighter than the electron by a factor of a million or more. In the Standard Model each charged particle’s mass comes from how strongly it couples to the Higgs field, and those couplings are measured numbers entered into the theory. The electron, muon and tau share every charge and differ in mass, a pattern physicists call the flavour puzzle. In OPH a particle is a pattern that repair keeps re-establishing, and its mass is what holding that pattern together costs at every step. A heavier family is a pattern that costs more to maintain. The flavour puzzle becomes a question about which patterns the observers’ repair can hold, and which records their decays leave behind.
-
-Sources: [CERN on the Standard Model](https://home.cern/science/physics/standard-model)
-
-Link: https://floatingpragma.ai/faq/#why-do-particles-have-the-masses-they-have. Read more: [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 18: Why Does Anything Have Energy?](https://oph-book.floatingpragma.ai/chapter/chapter-18).
+Link: https://floatingpragma.ai/faq/#what-does-the-higgs-field-do. Read more: [Chapter 27: Why This Exact List of Matter, and Why Three Times Over?](https://oph-book.floatingpragma.ai/chapter/chapter-27), [Chapter 26: Why Exactly These Forces?](https://oph-book.floatingpragma.ai/chapter/chapter-26).
 
 ### Why is the fine-structure constant about 1/137?
 
-The Standard Model takes the fine-structure constant α, the strength with which light grips charge, as an input, and OPH has a proposal with an open link. Take one cell of the screen. Measured in gravity's area unit its size is a pure number, the grain. Read as the finest detail light can resolve, it depends on α. Setting the two equal gives grain = φ + α√π, with φ the golden ratio and √π from the profile of the cell's edge. A second step runs from the grain back to α, so the loop feeds itself and pulls every guess to one point. With a declared term for the vacuum's cloud of quark pairs it settles at 1/137.03566, where the laboratory measures 1/137.03600. Measured quark data in place of that term move it to 1/136.38, which misses. So the loop is no derivation of α. The missing link is a reading of the strength from the model's own charge records.
+The Standard Model takes the fine-structure constant α, the strength with which light grips charge, as an input. OPH ties it to one cell of the screen. Measured in gravity's area unit the cell's size is a pure number, the grain. Read as the finest detail light can resolve, it depends on α, and setting the two readings equal gives grain = φ + α√π, with φ the golden ratio. A declared chain runs from the grain back to α, so the loop settles at one point. Two declared chains give 1/136.9948 and 1/137.03566, where the laboratory measures 1/137.03600, and the second misses by 2.5 parts per million. Measured quark data in place of the declared term give 1/136.38. Both chains were written down when the measured value was known, so no prediction is claimed. Self-reference fixes the number once a chain is given and does not say which chain is right. A measured response of the model's own electric current, read on its records, would decide.
 
 Figure: The grain fixes the coupling the forces share; running it down the range, with a declared quark term, gives α; adding α√π to the golden ratio gives the grain again. The loop closes at one grain and returns 1/137.035660, beside the laboratory's 1/137.035999. Measured quark data in place of the declared term move it to 1/136.38.
 
@@ -1642,17 +1628,17 @@ $P$ is the grain, the area of one screen cell in gravity's area unit. $\varphi =
 
 $$ P_\ast = 1.6309682414, \qquad \alpha^{-1} = 137.035660 \quad (\text{lab: } 137.035999) $$
 
-The fixed point of the loop and the coupling it returns, beside the laboratory value read at low energy. They differ by 2.5 parts per million with a declared term for the vacuum's cloud of quark pairs. Measured data in its place give 136.383 ± 0.016, so the loop is no derivation of the coupling.
+The fixed point of the loop and the coupling it returns, beside the laboratory value read at low energy. They differ by 2.5 parts per million with a declared term for the vacuum's cloud of quark pairs. Measured data in its place give 136.383 ± 0.016. Both declared chains were written down when the measured value was known, so no prediction is claimed.
 
 $$ |F(P) - F(P')| \le 0.0724\, |P - P'| $$
 
-$F$ is one pass of the loop. Any two trial grains come back at most 0.0724 of their distance apart, a bound proved with interval arithmetic. From a seed of 1 the loop reaches twelve digits in ten passes without using the measured value.
+$F$ is one pass of the loop. Any two trial grains come back at most 0.0724 of their distance apart, a bound proved with interval arithmetic. From a seed of 1 the loop reaches twelve digits in ten passes.
 
-Link: https://floatingpragma.ai/faq/#why-is-the-fine-structure-constant-1-137. Read more: [Chapter 29: Why 1/137, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29).
+Link: https://floatingpragma.ai/faq/#why-is-the-fine-structure-constant-1-137. Read more: [Chapter 29: How Big Is One Cell, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29).
 
 ### Is there a limit to what the universe can remember?
 
-Yes, because what a region can hold is set by the area of its boundary, and the largest boundary any observer has, the cosmic horizon, holds about 3.4 × 10¹²² units of memory. Double a region's radius and its volume grows eightfold while its memory grows fourfold, since everything learnable about a region crosses its surface. A square meter of boundary holds 9.6 × 10⁶⁸ units. In OPH every observer reconstructs its world from a finite screen, and that screen is its horizon. For the sphere split 202 times, the hypothesis for our Universe, 20 × 4²⁰² cells of about 1.631 Planck areas each hold 3.369 × 10¹²² units, 1.7 percent above the 3.313 × 10¹²² that the Planck satellite's cosmological constant implies. The capacity fixes the cosmological constant, and since it never changes, a measured drift in dark energy would rule the fixed screen out.
+Yes, because what a region can hold is set by the area of its boundary, and the largest boundary any observer has, the cosmic horizon, holds about 3.4 × 10¹²² units of memory. Double a region's radius and its volume grows eightfold while its memory grows fourfold, since everything learnable about a region crosses its surface. In OPH every observer reconstructs its world from a finite screen, and that screen is its horizon. For the sphere split 202 times, the hypothesis for our Universe, 20 × 4²⁰² cells of about 1.631 Planck areas each hold 3.369 × 10¹²² units, 1.7 percent above the 3.313 × 10¹²² that the Planck satellite's cosmological constant implies. Galaxy distances ask for a vacuum 4.3 standard deviations stronger, and the distance ladder measures an expansion rate of 73.04 against the sphere's 66.79 kilometers per second per megaparsec, 6.0 standard deviations apart. The capacity never changes and fixes the cosmological constant, so a measured drift in dark energy would rule the fixed screen out.
 
 Figure: Double a region's radius and its volume grows eightfold while its memory grows fourfold, because everything learnable about the region crosses its surface.
 
@@ -1668,17 +1654,17 @@ $$ N_{202} = \frac{A_{202}}{4\,\ell_P^{2}} = 3.369 \times 10^{122} \quad \text{v
 
 The capacity of the settled Level 202 screen, $20 \times 4^{202}$ cells of about 1.631 Planck areas each, next to the value read off the Planck satellite's expansion measurement. The screen holds 1.7 percent more.
 
-Link: https://floatingpragma.ai/faq/#is-there-a-limit-to-what-the-universe-can-remember. Read more: [Chapter 29: Why 1/137, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 24: Why Does a Region's Memory Scale With Its Surface?](https://oph-book.floatingpragma.ai/chapter/chapter-24).
+Link: https://floatingpragma.ai/faq/#is-there-a-limit-to-what-the-universe-can-remember. Read more: [Chapter 29: How Big Is One Cell, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 24: Why Does a Region's Memory Scale With Its Surface?](https://oph-book.floatingpragma.ai/chapter/chapter-24).
 
 ### Why do the constants of nature have the values they have?
 
-A consistent universe has the constants its own rule and size give it. The clearest case is the cosmological constant. The screen is every observer's horizon, so the constant is 12π divided by its area. The hypothesis of OPH is that our sphere is split 202 times, the one whole number that galaxy distances and stellar ages admit. With the area of one cell, located with the measured strength of electromagnetism, that gives a constant 1.7 percent below the value the Planck satellite infers, while one split more or fewer misses by a factor of four. General relativity takes this number as an input. For the fine-structure constant, one equation ties the area of a cell to the strength with which light grips charge and lands close to 1/137, and the missing link is a reading of that strength from the charge records themselves. Nobody turned dials. Every consistent solution of the self-reference equation is a valid universe, others may have other values, and no signal connects them to us.
+A consistent universe has the constants its own rule and size give it. The clearest case is the cosmological constant, 12π divided by the area of the screen, every observer's horizon. The hypothesis of OPH is that our sphere is split 202 times, the one whole number that galaxy distances and stellar ages admit. With the area of one cell, set by the measured strength of electromagnetism, the constant comes out 1.7 percent below the Planck satellite's value. Galaxy distances ask for a vacuum 4.3 standard deviations stronger, and the distance ladder measures an expansion rate of 73.04 against the sphere's 66.79 kilometers per second per megaparsec, 6.0 standard deviations apart. For the fine-structure constant, one equation ties the area of a cell to the strength of electromagnetism; its chains were written down with the measured value known, so no prediction is claimed. Every consistent solution of the self-reference equation is a valid universe, and others may have other values.
 
-Link: https://floatingpragma.ai/faq/#why-do-the-constants-of-nature-have-their-values. Read more: [Chapter 29: Why 1/137, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
+Link: https://floatingpragma.ai/faq/#why-do-the-constants-of-nature-have-their-values. Read more: [Chapter 29: How Big Is One Cell, and Why Is There a Limit to What the Universe Can Remember?](https://oph-book.floatingpragma.ai/chapter/chapter-29), [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32).
 
 ### Why can't two electrons be in the same state? (the Pauli exclusion principle)
 
-Swapping two identical electrons reverses the sign of their joint quantum amplitude. If both occupied exactly the same state, swapping them would also leave the amplitude unchanged. The only number equal to its own negative is zero, so that outcome has zero probability. This is the Pauli exclusion principle. In OPH the sign is a fact about records: observers detect it when two routes that exchange the particles cancel at a pair of detectors. On the reciprocal seam law, the repair that forms a weak pair writes a joint state that changes sign when its two members trade places, and closed routes of contacts show the cell’s rotations acting through their double cover. The remaining link is tying that sign to two identical charges with spin.
+Swapping two identical electrons reverses the sign of their joint quantum amplitude. If both occupied exactly the same state, swapping them would also leave the amplitude unchanged. The only number equal to its own negative is zero, so that outcome has zero probability. This is the Pauli exclusion principle, and it is why atoms have shells. In OPH a sign is a fact about records: observers detect it when two routes that exchange the particles cancel at a pair of detectors. On the reciprocal seam law, two groups made separately exchange with a plus sign, a theorem of the particle paper, so the law's own exchange carries no minus. The minus would have to come with a spin that each pattern carries, and the record that would show such a spin is a two-setting reading at fixed charge that the observer's own turns move, with a sign after one full turn and none after two.
 
 $$ \psi(x_2, x_1) = -\psi(x_1, x_2) \;\Rightarrow\; \psi(x, x) = -\psi(x, x) = 0 $$
 
@@ -1698,7 +1684,7 @@ Link: https://floatingpragma.ai/faq/#why-cant-two-electrons-share-a-state. Read 
 
 ### What is antimatter?
 
-Antimatter is matter with the same mass and every charge reversed. A particle here is a knot in the way neighboring observers translate each other's readings, a twist that no local repair can undo. Every twist the wiring allows comes with a mirror twist, and the mirror is the antiparticle. Bring the two together and the twists cancel, the knot comes apart and its upkeep is released, which is annihilation. Paul Dirac predicted the positron, the anti-electron, in 1931, and Carl Anderson photographed one in 1932. Hospital scanners photograph the pair of flashes from each positron annihilating. The mirror is slightly imperfect. In 1964 about one in five hundred long-lived neutral kaons decayed the way an exact matter-antimatter symmetry forbids, and a universe with any matter left in it needs that difference.
+Antimatter is matter with the same mass and every charge reversed. Paul Dirac predicted the positron, the anti-electron, in 1931, and Carl Anderson photographed one in 1932. Hospital scanners photograph the pair of flashes from each positron annihilating. In OPH a lasting pattern is a difference that repair cannot remove, and its charge is the running total of what crossed the seams around it. A region that holds a charge cannot be emptied. Bring a charge and its opposite into one region and the total there is zero, so nothing protects what is left, and repair can even it out. Which pattern of the law is a positron is open, like every identification of a known particle. The mirror is slightly imperfect. In 1964 about one in five hundred long-lived neutral kaons decayed the way an exact matter-antimatter symmetry forbids, and a universe with any matter left in it needs that difference.
 
 Link: https://floatingpragma.ai/faq/#what-is-antimatter. Read more: [Chapter 27: Why This Exact List of Matter, and Why Three Times Over?](https://oph-book.floatingpragma.ai/chapter/chapter-27), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28).
 
@@ -1752,7 +1738,7 @@ Link: https://floatingpragma.ai/faq/#what-is-a-neutrino. Read more: [Chapter 27:
 
 No proton has ever been seen to decay, and the route grand unified theories predicted has no place here. Those theories fold the strong, weak and electromagnetic forces into one larger symmetry, whose smallest version needs twelve force carriers beyond the known twelve. Each extra one carries color and weak charge at once, so it can turn a quark into a lepton and split a proton into a positron and a neutral pion. Each native observer, a cell with twelve ports, has exactly twelve response directions, split one, three and eight, none linking color to weak charge. Fifty thousand tons of water under a Japanese mountain have watched since 1996, putting the lifetime above 2.4 × 10³⁴ years. One proton decaying that way would break the account. A full lifetime prediction, covering every other route, is work in progress.
 
-Link: https://floatingpragma.ai/faq/#do-protons-decay. Read more: [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#do-protons-decay. Read more: [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### What is the Standard Model?
 
@@ -1774,25 +1760,15 @@ One of the anomaly sums that must vanish for the forces to stay consistent: ever
 
 Sources: [Twelve currents on every home](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents); [Standard Model Gauge Structure under Complete-Response and Observer-Transport Premises (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf); [The reciprocal seam law: contacts, charges and the strict repair](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary); [CERN on the Standard Model](https://home.cern/science/physics/standard-model); [The Collider: the holographic world of the reciprocal seam law](https://ldc.floatingpragma.ai/)
 
-Link: https://floatingpragma.ai/faq/#what-is-the-standard-model. Read more: [Chapter 31: What Is a Lagrangian, and Why Is It the Last Thing?](https://oph-book.floatingpragma.ai/chapter/chapter-31), [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 26: Why Exactly These Forces?](https://oph-book.floatingpragma.ai/chapter/chapter-26), [Chapter 27: Why This Exact List of Matter, and Why Three Times Over?](https://oph-book.floatingpragma.ai/chapter/chapter-27).
+Link: https://floatingpragma.ai/faq/#what-is-the-standard-model. Read more: [Chapter 30: What Is a Lagrangian, and Why Is It the Last Thing?](https://oph-book.floatingpragma.ai/chapter/chapter-30), [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 26: Why Exactly These Forces?](https://oph-book.floatingpragma.ai/chapter/chapter-26), [Chapter 27: Why This Exact List of Matter, and Why Three Times Over?](https://oph-book.floatingpragma.ai/chapter/chapter-27).
 
 ### Why are solid objects solid?
 
-A solid resists compression because moving its atoms closer generally costs energy. Electric forces between nuclei and electrons govern the bonds, and Pauli exclusion limits the states the electrons can occupy. Two electrons can share a spatial orbital if their spin states differ. Making more electrons fit into a smaller volume can force them into higher-energy states. In OPH, identifying an electron means showing how observers recover its exchange behaviour along with its charge. On the reciprocal seam law, observers recover the charge class −1 from the field, given a charge scale, and the repair that forms a weak pair writes a joint state that changes sign when its two members trade places. The remaining link is that sign measured on two identical charges with spin.
+A solid resists compression because moving its atoms closer generally costs energy. Electric forces between nuclei and electrons govern the bonds, and Pauli exclusion limits the states the electrons can occupy. Two electrons can share a spatial orbital if their spin states differ. Making more electrons fit into a smaller volume can force them into higher-energy states. In OPH the charge of a region is read on the seams around it, and observers recover the charge −1 of a lower single from the field, given a charge scale. Which pattern of the law is an electron the particle paper leaves open. On the law, groups made separately exchange with a plus sign, so the minus that Pauli's principle needs has to come with a spin, and the record that would show one is a two-setting reading at fixed charge that the observer's own turns move.
 
 Sources: [The reciprocal seam law: contacts, charges and the strict repair](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary); [Electron configurations and Pauli exclusion](https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations)
 
-Link: https://floatingpragma.ai/faq/#why-are-solid-objects-solid. Read more: [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
-
-### Why is the Higgs scale so much smaller than the Planck scale? (The hierarchy problem)
-
-The puzzle is both a large ratio and a question of stability. The Higgs scale is tiny compared with the scale associated with quantum gravity, while a scalar mass can be sensitive to higher-energy physics. OPH's proposed direction is to derive the particle and gravitational scales from one finite observer construction, rather than assign an independent continuum cutoff and tune a cancellation against it. Candidate exponential relations illustrate how a large separation might arise from moderate inputs. They become an explanation only when those inputs, physical scales and their stability are justified. A finite carrier by itself does not solve the hierarchy problem, and a numerical coupling chain with supplied running laws does not establish an unfitted Higgs mass.
-
-See also: Why is gravity so weak compared with the other forces? (https://floatingpragma.ai/faq/#why-is-gravity-so-weak), What does the Higgs field do? (https://floatingpragma.ai/faq/#what-does-the-higgs-field-do), Why do particles have the masses they have? (https://floatingpragma.ai/faq/#why-do-particles-have-the-masses-they-have)
-
-Sources: [CERN: where does the Higgs boson come from?](https://home.web.cern.ch/where-does-higgs-boson-come/); [Particles from Observer Consistency: The Excitations of the Reciprocal Seam Law (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_the_particle_zoo_from_observer_consistency.pdf)
-
-Link: https://floatingpragma.ai/faq/#hierarchy-problem. Read more: [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
+Link: https://floatingpragma.ai/faq/#why-are-solid-objects-solid. Read more: [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### Why is there more matter than antimatter?
 
@@ -1802,17 +1778,7 @@ See also: What is antimatter? (https://floatingpragma.ai/faq/#what-is-antimatter
 
 Sources: [CERN: antimatter and the cosmic asymmetry](https://home.web.cern.ch/science/physics/antimatter/); [Particles from Observer Consistency: The Excitations of the Reciprocal Seam Law (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_the_particle_zoo_from_observer_consistency.pdf)
 
-Link: https://floatingpragma.ai/faq/#matter-antimatter-asymmetry. Read more: [Chapter 27: Why This Exact List of Matter, and Why Three Times Over?](https://oph-book.floatingpragma.ai/chapter/chapter-27), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
-
-### Why are neutrinos so light, and what fixes their masses?
-
-Neutrino oscillations reveal differences between squared masses. Determining the individual masses also needs information about the absolute scale. The KATRIN experiment bounds the electron neutrino’s mass below 0.45 electronvolts from the endpoint of tritium decay, and cosmology bounds the sum of the three. In OPH a neutrino in flight is a set of unrecorded flavour alternatives. Their relative phases drift on the traveller’s own clock, and a detection record picks one flavour at the far end. Oscillation experiments read the rates of that drift, which fix only differences. The absolute scale needs a record that involves no interference, such as the shape of a decay spectrum near its endpoint. Comparisons at two distances and two energies test any proposed pattern.
-
-See also: What is a neutrino? (https://floatingpragma.ai/faq/#what-is-a-neutrino), Why are there three generations of matter? (https://floatingpragma.ai/faq/#why-three-generations), Why do particles have the masses they have? (https://floatingpragma.ai/faq/#why-do-particles-have-the-masses-they-have)
-
-Sources: [Particle Data Group review of neutrino mixing](https://pdg.lbl.gov/2024/reviews/rpp2024-rev-neutrino-mixing.pdf)
-
-Link: https://floatingpragma.ai/faq/#neutrino-mass-problem. Read more: [Chapter 27: Why This Exact List of Matter, and Why Three Times Over?](https://oph-book.floatingpragma.ai/chapter/chapter-27), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
+Link: https://floatingpragma.ai/faq/#matter-antimatter-asymmetry. Read more: [Chapter 27: Why This Exact List of Matter, and Why Three Times Over?](https://oph-book.floatingpragma.ai/chapter/chapter-27), [Chapter 28: What Is a Particle, What Is a Wave, and Why Does It Look Like Both?](https://oph-book.floatingpragma.ai/chapter/chapter-28), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32).
 
 ### Why does the strong force seem not to violate CP symmetry?
 
@@ -1822,7 +1788,7 @@ See also: Why are there exactly these forces? (https://floatingpragma.ai/faq/#wh
 
 Sources: [Clearing up the Strong CP problem](https://cds.cern.ch/record/2946910/files/2510.18951.pdf); [Particles from Observer Consistency: The Excitations of the Reciprocal Seam Law (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_the_particle_zoo_from_observer_consistency.pdf)
 
-Link: https://floatingpragma.ai/faq/#strong-cp-problem. Read more: [Chapter 26: Why Exactly These Forces?](https://oph-book.floatingpragma.ai/chapter/chapter-26), [Chapter 27: Why This Exact List of Matter, and Why Three Times Over?](https://oph-book.floatingpragma.ai/chapter/chapter-27), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
+Link: https://floatingpragma.ai/faq/#strong-cp-problem. Read more: [Chapter 26: Why Exactly These Forces?](https://oph-book.floatingpragma.ai/chapter/chapter-26), [Chapter 27: Why This Exact List of Matter, and Why Three Times Over?](https://oph-book.floatingpragma.ai/chapter/chapter-27), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32).
 
 ## Laws and mathematics
 
@@ -1830,19 +1796,19 @@ Link: https://floatingpragma.ai/faq/#strong-cp-problem. Read more: [Chapter 26: 
 
 Laws are what is left standing after one fixed rule has repaired everything it can repair. The rule runs on layer 1. Native observers, icosahedral cells with twelve ports, compare loads with their neighbours, even out a difference and write down what crossed. They have no goal and no picture of the whole. A total that no repair can change is a conserved charge. A pattern that repair does not remove can be read as matter. A record that survives every comparison is a fact. The stretch of surface around an observer holds its history, and where histories overlap observers share one order of events, which they read as space, time and gravity. Nobody designed these laws, and no cell contains them. The rule itself never changes, because everything in the world is something it is doing, and that is why the same laws hold wherever observers compare.
 
-Link: https://floatingpragma.ai/faq/#why-are-there-laws-of-physics. Read more: [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
+Link: https://floatingpragma.ai/faq/#why-are-there-laws-of-physics. Read more: [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
 
 ### Why these laws and not others?
 
-The laws are what one fixed rule leaves standing, and four plain requirements leave a single fair rule. Two neighbouring cells that compare their loads keep the total, end as even as whole units allow, let a tie be settled by a toss that ignores who had more, and treat both sides alike. That rule is the heart of the reciprocal seam law. What its repairs leave is what observers call physics: conserved totals, charges, lasting patterns. The twelve ports of a cell give twelve reversible answers, and if these close among themselves and turn with the cell, their algebra is the one behind the strong, weak and electromagnetic forces and no other. Could another universe run on another rule? Yes. Every consistent solution of the self-reference equation is a valid universe, with its own cells, rule and size. The hypothesis of OPH is that this rule, on the sphere split 202 times, is ours, and experiment decides that.
+The laws are what one fixed rule leaves standing, and four plain requirements leave a single fair rule. A repair touches only the two cells that compare, keeps their total, ends as even as whole units allow with a fair toss for an odd unit, and writes down which pair came in and which came out. Drop any one requirement and another rule gets through. That rule is the heart of the reciprocal seam law. Its repairs leave conserved totals, charges and lasting patterns. The twelve ports of a cell give twelve reversible answers, and if these close among themselves and turn with the cell, their algebra is the one behind the strong, weak and electromagnetic forces and no other. Could another universe run on another rule? Yes. Every consistent solution of the self-reference equation is a valid universe, with its own cells, rule and size. The hypothesis of OPH is that this rule, on the sphere split 202 times, is ours, and experiment decides that.
 
-Link: https://floatingpragma.ai/faq/#why-these-laws-and-not-others. Read more: [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
+Link: https://floatingpragma.ai/faq/#why-these-laws-and-not-others. Read more: [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
 
 ### Why does mathematics describe nature so well?
 
 Because nature contains nothing except the kind of thing mathematics is about. Take the world apart into its basic entries and each one is a rate, a count, a rank, a cost or a commitment, with no substance underneath. Distance is a count of comparisons between observers. Charge is the residue a loop of records carries home. Which totals are conserved follows from what the repair rule leaves unchanged, so nobody chose them any more than anybody chose the square root of two. The world runs on rules acting on records, and the consequences of rules belong to nobody. A description built from such consequences fits because there is nothing else in the world for it to fit.
 
-Link: https://floatingpragma.ai/faq/#why-does-mathematics-describe-nature. Read more: [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 12: Why Is the World Made of Relations and Not of Things?](https://oph-book.floatingpragma.ai/chapter/chapter-12).
+Link: https://floatingpragma.ai/faq/#why-does-mathematics-describe-nature. Read more: [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34), [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 12: Why Is the World Made of Relations and Not of Things?](https://oph-book.floatingpragma.ai/chapter/chapter-12).
 
 ### What is a Lagrangian, and why does nature follow least action?
 
@@ -1862,31 +1828,31 @@ $$ -\log\left(p_{1} p_{2} \cdots p_{n}\right) = \sum_{k=1}^{n} \left(-\log p_{k}
 
 When each step's odds $p_k$ depend on the present alone, minus the logarithm of a history's odds is a sum of per-step terms, totted up like a receipt. Matching that tally to physical action is separate mathematics.
 
-Link: https://floatingpragma.ai/faq/#what-is-a-lagrangian. Read more: [Chapter 31: What Is a Lagrangian, and Why Is It the Last Thing?](https://oph-book.floatingpragma.ai/chapter/chapter-31).
+Link: https://floatingpragma.ai/faq/#what-is-a-lagrangian. Read more: [Chapter 30: What Is a Lagrangian, and Why Is It the Last Thing?](https://oph-book.floatingpragma.ai/chapter/chapter-30).
 
 ### Why does anything move at all?
 
-Things move because every object is a pattern rebuilt at each event, and each rebuilding can land one step along. Nothing material travels. A ball is rebuilt from fresh records at each place, the way a wave crosses a lake while the water only bobs. The number a pattern hands from step to step is its momentum, and on an undisturbed chain of readings every segment carries the same number. Keeping going costs nothing extra, because the upkeep, which is the mass, is paid whether the pattern travels or sits. A force is a difference between readings at neighboring points. A pattern on such a slope is rebuilt slightly off-center each cycle, toward the steep side, and it accelerates exactly where a repair, the step where neighbors settle a disagreement, is owed. In letters, F = ma.
+Motion needs no cause, because nothing marks a state of rest. Galileo made the point in 1632: below deck on a ship, with flies in the air, nobody can tell whether the ship lies at anchor or sails smoothly. In OPH that is a theorem about records. No record shows the order in which the cells worked, and long waves single out no velocity, so above the scale of one cell nothing marks a state of rest, and a steady drift is as natural as standing still. At the bottom, a unit that repair cannot share out moves by itself: two neighbours with one unit between them cannot split it, a fair coin gives it to one side, and over many contacts it wanders with its charge whole. A change of motion needs a cause. Gravity's attraction follows from Einstein's equation around a weak source. That equation follows by theorem from balls seen in ten frames, with free rulers and clocks as the open premise.
 
-Link: https://floatingpragma.ai/faq/#why-does-anything-move. Read more: [Chapter 32: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#why-does-anything-move. Read more: [Chapter 31: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-31), [Chapter 17: Why Is There a Speed Limit?](https://oph-book.floatingpragma.ai/chapter/chapter-17).
 
 ### Why do Newton's laws work so well if they are not the final word?
 
 Newton's laws work because everyday life happens where their errors sit near the fifteenth decimal place. Anything a person handles moves far slower than light, and its position is copied into the room by every photon and air molecule that leaves it, so often that the odds of it being anywhere else fall below one in 10⁷⁷. That copying makes a chair definite and its readings ordinary numbers. In 1960 Pound and Rebka measured how much slower a clock runs at the foot of a 22.5 meter tower, about 2.5 parts in a thousand million million. The best clock of the eighteenth century drifted by about one part in a million. Newton's absolute time was safe by a margin no mechanical clock could close. His mechanics is an accurate readout of a process underneath, where the moving happens.
 
-Link: https://floatingpragma.ai/faq/#why-do-newtons-laws-work. Read more: [Chapter 34: Why Was Newton Right for Two Hundred Years?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
+Link: https://floatingpragma.ai/faq/#why-do-newtons-laws-work. Read more: [Chapter 33: Why Was Newton Right for Two Hundred Years?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
 
 ### What do the big unsolved problems in physics have in common?
 
 They share one hidden assumption, a stage of places and a clock that existed before anything happened on it. Lee Smolin listed five great problems in 2006, and each one asks about that stage: how many dimensions it has, what its constants are, why some events inside it count as measurements, what its empty parts weigh. Build the stage from records that observers compare and repair, and each question changes shape. Measurement becomes a write that cannot be undone. The arrow of time belongs to that write. The cosmological constant becomes a count of what the horizon can hold. The fine-tuned constants become properties of a world that has to be consistent with itself. Solving a problem leaves an answer somebody can measure. Removing the assumption under a problem leaves the problem impossible to state.
 
-Link: https://floatingpragma.ai/faq/#what-do-the-open-problems-have-in-common. Read more: [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
+Link: https://floatingpragma.ai/faq/#what-do-the-open-problems-have-in-common. Read more: [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32).
 
 ### Is mathematics invented or discovered?
 
 Mathematics starts with rules somebody writes down, and everything those rules force is discovered. Start from ab and allow two moves, putting an a in front and a b behind, or writing the string twice. Nobody wrote a rule about counting letters, yet every string you can reach has as many a's as b's, so aab is unreachable. That fact was fixed the moment the moves were written. Whitehead and Russell spent ten years finding out what their marks committed them to, because the answer was not up to them. In 1733 Giovanni Saccheri derived a geometry of curved space, called it repugnant and rejected it, and it held regardless. What a law of nature commits the world to is found the same way. Nobody chose which totals a repair rule leaves unchanged, any more than anybody chose the square root of two.
 
-Link: https://floatingpragma.ai/faq/#is-math-invented-or-discovered. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
+Link: https://floatingpragma.ai/faq/#is-math-invented-or-discovered. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
 
 ### What is symmetry in physics?
 
@@ -1914,19 +1880,19 @@ No. A consistent, effectively axiomatized theory capable of expressing enough ar
 
 See also: Does “this sentence is false” defeat a self-referential universe? (https://floatingpragma.ai/faq/#liars-paradox), What about the set of all sets that do not contain themselves? (Russell’s paradox) (https://floatingpragma.ai/faq/#russells-paradox), Would a theory of everything let us predict every event? (https://floatingpragma.ai/faq/#can-oph-predict-everything), Does describing a universe make it exist? (https://floatingpragma.ai/faq/#can-a-description-create-a-world)
 
-Link: https://floatingpragma.ai/faq/#can-everything-true-be-proven. Read more: [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2).
+Link: https://floatingpragma.ai/faq/#can-everything-true-be-proven. Read more: [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2).
 
 ### What is inertia?
 
-Inertia is the price of redirecting a pattern, and in OPH's account it equals the price of holding the pattern together, because both are the same work. Every object here is a pattern that repair, the step where neighboring observers settle a disagreement, must re-establish at every event. Changing the pattern's drift means renegotiating every seam on its boundary, every place it meets a neighbor, instead of reconfirming it, and holding it in place works those same seams at every event anyway. So a pattern twice as costly to hold is twice as hard to turn, and nothing else about it enters. OPH reads that standing cost as mass. Two lumps of equal weight and different insides needing different pushes would refute the account. Left alone, a pattern keeps its drift, because nothing on its boundary needs renegotiating.
+Inertia is a body's resistance to a change in its motion. Left alone, a body keeps its speed and direction, which Galileo saw and Newton wrote down as his first law. OPH says why a steady drift needs no cause. No record shows the order in which the cells worked, and long waves single out no velocity, so above the scale of one cell nothing marks a state of rest. Standing still and drifting steadily are the same kind of state, told apart only against something else. How hard a body is to push and how strongly gravity pulls it agree, which the MICROSCOPE satellite tested to one part in a thousand million million. Einstein showed in 1905 that a body's inertia grows with the energy it holds. In OPH gravity is the boundary area a ball gives up when energy enters it, and the area answers to every energy alike, so gravity weighs a body by the same energy that sets its inertia.
 
-Link: https://floatingpragma.ai/faq/#what-is-inertia. Read more: [Chapter 32: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-32).
+Link: https://floatingpragma.ai/faq/#what-is-inertia. Read more: [Chapter 31: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-31), [Chapter 25: Why Does Gravity Look Like Geometry?](https://oph-book.floatingpragma.ai/chapter/chapter-25).
 
 ### What is momentum?
 
-Momentum is what a moving pattern hands along from step to step, a current that must cross every junction on its route and can never vanish in one place and turn up in another. In 1742 Benjamin Robins fired a musket ball into a board on a hanging iron plate. The plate swung, and the ribbon the swing dragged through a clamp gave the ball's speed, 1,670 feet per second. A moving object here is a chain of readings, each step carrying mass times the size of the step. Where ball and plate touch, one step ends the ball's chain and begins the plate's, and a step carries one number, so the plate leaves with what the ball brought. Momentum is conserved because the rule that settles disagreements works the same wherever it acts.
+Momentum is what a moving body hands along, a current that must cross every junction on its route and can never vanish in one place and turn up in another. In 1742 Benjamin Robins fired a musket ball into a board on a hanging iron plate. The plate swung, and the ribbon the swing dragged through a clamp gave the ball's speed, 1,670 feet per second. For a slow body momentum is mass times velocity. Where ball and plate touch, what the ball gives up the plate takes, so the plate leaves with what the ball brought. Momentum is conserved because the laws are the same everywhere, as Emmy Noether proved in 1918, and in OPH the rule that settles disagreements is the same at every seam where it acts.
 
-Link: https://floatingpragma.ai/faq/#what-is-momentum. Read more: [Chapter 32: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-32), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#what-is-momentum. Read more: [Chapter 31: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-31), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### Why do symmetries give conservation laws?
 
@@ -1942,13 +1908,13 @@ $$ E = \sum_i \dot q_i\,\frac{\partial L}{\partial \dot q_i} - L $$
 
 The recipe applied to advancing every clock, where each $q_i$ moves by $\dot q_i\,\delta t$, gives the energy $E$. For a ball, $L$ is energy of motion minus energy of height, and $E$ is their sum.
 
-Link: https://floatingpragma.ai/faq/#symmetries-and-conservation-laws. Read more: [Chapter 31: What Is a Lagrangian, and Why Is It the Last Thing?](https://oph-book.floatingpragma.ai/chapter/chapter-31), [Chapter 32: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-32).
+Link: https://floatingpragma.ai/faq/#symmetries-and-conservation-laws. Read more: [Chapter 30: What Is a Lagrangian, and Why Is It the Last Thing?](https://oph-book.floatingpragma.ai/chapter/chapter-30), [Chapter 31: Why Does Anything Move?](https://oph-book.floatingpragma.ai/chapter/chapter-31).
 
 ### Is the universe made of mathematics?
 
 In a strong sense, yes. Max Tegmark proposed that physical reality is a mathematical structure, and OPH shares the instinct, holding that reality is a timeless structure in which time emerges. OPH adds what turns a structure into a world. A structure becomes a public world when finite observers inside it can read it, compare their records and repair the mismatches. Consistency belongs to descriptions, so a self-consistent world has to contain record-keepers who can get things wrong, and some of them eventually work out the rule and build the screen that computes them. Any solution of that self-reference requirement could be a universe, and each is sealed off from the others, since space, time and signals are all built inside a single solution. A structure that nobody inside can read stays a possibility with no public world in it.
 
-Link: https://floatingpragma.ai/faq/#is-the-universe-made-of-mathematics. Read more: [Chapter 36: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#is-the-universe-made-of-mathematics. Read more: [Chapter 35: Why These Laws and Not Others?](https://oph-book.floatingpragma.ai/chapter/chapter-35), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### Do infinities exist in reality or only in our descriptions?
 
@@ -1956,7 +1922,7 @@ OPH's finite observer interfaces never need an infinitely long record to return 
 
 See also: How does OPH answer Zeno’s paradox? (https://floatingpragma.ai/faq/#zenos-paradox), Is the universe infinite? (https://floatingpragma.ai/faq/#is-the-universe-infinite), Could infinitely many physical operations finish in finite time? (https://floatingpragma.ai/faq/#can-an-infinite-computation-finish)
 
-Link: https://floatingpragma.ai/faq/#do-infinities-exist. Read more: [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Chapter 15: Why Does Space Have Three Directions?](https://oph-book.floatingpragma.ai/chapter/chapter-15), [Chapter 35: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-35).
+Link: https://floatingpragma.ai/faq/#do-infinities-exist. Read more: [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Chapter 15: Why Does Space Have Three Directions?](https://oph-book.floatingpragma.ai/chapter/chapter-15), [Chapter 34: What Is Anything Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-34).
 
 ### Could infinitely many physical operations finish in finite time?
 
@@ -1964,7 +1930,7 @@ Thomson's lamp is switched on, off, on and off at ever shorter intervals. The to
 
 See also: How does OPH answer Zeno’s paradox? (https://floatingpragma.ai/faq/#zenos-paradox), Would a theory of everything let us predict every event? (https://floatingpragma.ai/faq/#can-oph-predict-everything)
 
-Link: https://floatingpragma.ai/faq/#can-an-infinite-computation-finish. Read more: [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Chapter 16: Why Does Time Run, and Only One Way?](https://oph-book.floatingpragma.ai/chapter/chapter-16), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#can-an-infinite-computation-finish. Read more: [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Chapter 16: Why Does Time Run, and Only One Way?](https://oph-book.floatingpragma.ai/chapter/chapter-16), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### Would a theory of everything let us predict every event?
 
@@ -1972,7 +1938,7 @@ A complete physical specification and an all-purpose prediction algorithm are di
 
 See also: Can everything true be proven? (https://floatingpragma.ai/faq/#can-everything-true-be-proven), What does it mean to call the universe a fixed-point solver? (https://floatingpragma.ai/faq/#what-is-a-fixed-point-solver), Could infinitely many physical operations finish in finite time? (https://floatingpragma.ai/faq/#can-an-infinite-computation-finish)
 
-Link: https://floatingpragma.ai/faq/#can-oph-predict-everything. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#can-oph-predict-everything. Read more: [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ## Life, mind and choice
 
@@ -1980,25 +1946,25 @@ Link: https://floatingpragma.ai/faq/#can-oph-predict-everything. Read more: [Cha
 
 Physically, life is a pattern that keeps itself the same at its own expense. In 1865 Claude Bernard described fasting rabbits that held the sugar and salt of their internal fluid steady while their livers took their bodies apart to do it. A stone persists for free, its readings sitting where they sit. Leave a rabbit alone for a week and its readings walk off, because holding them was work. The criterion is bounded homeostatic persistence, meaning maintenance under disturbance, paid for out of a finite budget. What a living thing defends is what it shows its neighbors, kept consistent with some possible world, while its interior travels a long way to keep it so. When the spending stops, every atom is where it was a minute earlier. The reading is what stops.
 
-Link: https://floatingpragma.ai/faq/#what-is-life. Read more: [Chapter 38: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#what-is-life. Read more: [Chapter 37: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ### Why do living things try to survive?
 
 Living things try to survive because the patterns that pay to hold themselves together are the ones that remain, and nothing in physics wants anything. A living thing keeps paying, holding its readings steady out of a finite budget. Its trying is a policy, a rule for dividing that budget between fixing itself to match what the world reports and changing what the world reports. The two buy different things. A bacterium that retunes its receptors until nothing reads as news can starve in water with no food in it. On a system of four states, no amount of private self-repair reaches an outcome that one write to the shared record reaches with certainty. Survival takes both kinds of spending, and the patterns here are the ones whose readings kept fitting a world.
 
-Link: https://floatingpragma.ai/faq/#why-do-living-things-try-to-survive. Read more: [Chapter 38: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#why-do-living-things-try-to-survive. Read more: [Chapter 37: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ### What makes a living thing freer than an atom?
 
 History does. Freedom, if the word is to mean anything measurable, is room to be otherwise, and that room accumulates with every record a thing's past has written. A hydrogen atom has one ground state and no strategy available to it. A bacterium carries a heritable record and spends a policy every cycle, divide or repair, swim or sit. In Richard Lenski's experiment one population of E. coli evolved the ability to eat citrate after more than thirty thousand generations, and frozen samples showed the step became reachable only after an earlier change near generation twenty thousand. What a lineage can become is set by what it has done. The early universe, with nothing written down, was the most constrained thing there has ever been.
 
-Link: https://floatingpragma.ai/faq/#what-makes-a-living-thing-free. Read more: [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#what-makes-a-living-thing-free. Read more: [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ### What is consciousness?
 
 Consciousness is owned boundary repair, read from the inside. Every observer holds a boundary with its neighbors and keeps records, and a thermostat does that much without a mind. Some observers also keep readings of their own state and act on them. In an experiencing system, redness and pain are organized self-reading of this kind. Owned, because the effort comes out of the observer's own budget and the repair belongs to the patch that has to update from it. Read from the inside, because the reading is the whole of having it. A complete report of your state can tell another observer exactly what you feel without the feeling becoming theirs, since having it means being the observer whose repair it drives. A molecule-for-molecule duplicate would feel the same, and that feeling would be the duplicate's own, a separate experience from yours. Which brain cells carry which distinction is a question for experiment.
 
-Link: https://floatingpragma.ai/faq/#what-is-consciousness. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#what-is-consciousness. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### Do we have free will?
 
@@ -2006,7 +1972,7 @@ OPH proposes a reconciliation of fate and freedom. A complete history contains y
 
 See also: If reality is a fixed point, is everything predestined? (https://floatingpragma.ai/faq/#is-everything-predestined), What does it mean to call the universe a fixed-point solver? (https://floatingpragma.ai/faq/#what-is-a-fixed-point-solver), If the future is already settled, does anything I do matter? (https://floatingpragma.ai/faq/#does-anything-i-do-matter)
 
-Link: https://floatingpragma.ai/faq/#do-we-have-free-will. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 10: Why Doesn't It Matter Who Goes First?](https://oph-book.floatingpragma.ai/chapter/chapter-10), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#do-we-have-free-will. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 10: Why Doesn't It Matter Who Goes First?](https://oph-book.floatingpragma.ai/chapter/chapter-10), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### If the future is already settled, does anything I do matter?
 
@@ -2014,7 +1980,7 @@ Yes. A history containing your decision is different from one in which that deci
 
 See also: Do we have free will? (https://floatingpragma.ai/faq/#do-we-have-free-will), If reality is a fixed point, is everything predestined? (https://floatingpragma.ai/faq/#is-everything-predestined)
 
-Link: https://floatingpragma.ai/faq/#does-anything-i-do-matter. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#does-anything-i-do-matter. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### Is there an objective right and wrong?
 
@@ -2022,31 +1988,31 @@ OPH's ethical proposal treats avoidable suffering, exported costs and the agency
 
 See also: Can physics prove what we ought to do? (The is–ought problem) (https://floatingpragma.ai/faq/#can-physics-derive-morality), If everyone agrees on something, does that make it true? (https://floatingpragma.ai/faq/#does-agreement-make-something-true), Are we morally responsible for what we do? (https://floatingpragma.ai/faq/#are-we-responsible-for-our-actions)
 
-Link: https://floatingpragma.ai/faq/#is-there-objective-right-and-wrong. Read more: [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#is-there-objective-right-and-wrong. Read more: [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### What would a repaired world look like?
 
 A repaired world fixes harms on the seam where they were written, between the people involved. Consistency alone falls short, since a prison is perfectly consistent: every guard's count agrees and the walls hold, because the people carrying the load cannot write to the shared record. In Elmira, Ontario, in 1974, Russ Kelly and a friend who had damaged twenty-two properties walked door to door, said what they had done, and paid restitution. A jail term would have left each of those entries as it found it. A repaired world also accepts local pain when it lowers future mismatch, through an accurate confrontation, a court verdict, a difficult confession, a refusal to amplify a popular falsehood. Its law addresses every recorded harm, the one law every restored observer could endorse with the whole record in view.
 
-Link: https://floatingpragma.ai/faq/#what-would-a-good-world-look-like. Read more: [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41).
+Link: https://floatingpragma.ai/faq/#what-would-a-good-world-look-like. Read more: [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
 
 ### How do I know other minds exist?
 
 You encounter other people through their actions, communication and the organized similarities between their bodies and yours. OPH treats their experiences as owned activity within their own continuing systems, rather than something made real by your observing it. Learning a content and undergoing its occurrence remain different relations. The essays give a precise reconstruction condition: a public record can determine an experience's content only if the same record never accompanies two different relevant contents in the admitted model. If it omits that distinction, no decoder can recover it from that record alone. A richer interface may convey the distinction without transferring the original episode's ownership. This clarifies what evidence could establish; it does not deduce every other subject's experience from outward behavior alone.
 
-Link: https://floatingpragma.ai/faq/#how-do-i-know-other-minds-exist. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11).
+Link: https://floatingpragma.ai/faq/#how-do-i-know-other-minds-exist. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11).
 
 ### Can a machine be conscious?
 
 Consciousness depends on how a system is organized, and no particular material is required. A person and a machine rest on the same layer 1, native observers repairing their disagreements, and what separates them is how their parts are organized on top of it. In OPH, experience is owned boundary repair read from the inside, where a system reads its own state and feeds those readings into its own repair. A machine organized that way has experiences. A machine that only produces the right outputs, with no repair of its own, lacks that interior, however human it sounds. Whatever duplicates the organization duplicates the experience. Which machines are built that way, and how finely, are questions for experiment.
 
-Link: https://floatingpragma.ai/faq/#can-a-machine-be-conscious. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
+Link: https://floatingpragma.ai/faq/#can-a-machine-be-conscious. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a).
 
 ### What is the hard problem of consciousness?
 
 The hard problem asks why physical processing comes with experience at all, why seeing deep blue feels like something. David Chalmers set it apart in a 1994 talk in Tucson from the easy problems, where everyone can say what an answer looks like. The problem leans on a list of physical facts compiled from no position, and that list never turns up. Distance counts comparisons between two parties, a rate needs a clock, and every record is held by some observer. OPH starts from observers and builds the physics afterward. What remains is met with an identity. Experience is repair at an observer's boundary, owned by that observer and read from the inside. Chalmers is right that outward function leaves the owned interior out, and Daniel Dennett is right that a hidden viewer in an inner theater would explain nothing. Ownership is the missing variable. The identity is a hypothesis, judged by what it accounts for and by experiment, and it turns consciousness into an engineering problem.
 
-Link: https://floatingpragma.ai/faq/#hard-problem-of-consciousness. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#hard-problem-of-consciousness. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Why does it feel like something to be a computation in a brain (qualia)?
 
@@ -2064,67 +2030,67 @@ The response distinction is operational. Its interpretation as a distinction in 
 
 See also: What is the hard problem of consciousness? (https://floatingpragma.ai/faq/#hard-problem-of-consciousness), Why do many brain processes feel like one experience? (The combination problem) (https://floatingpragma.ai/faq/#combination-problem), What is a philosophical zombie, and could one exist? (https://floatingpragma.ai/faq/#philosophical-zombie), What does Mary learn when she first sees red? (https://floatingpragma.ai/faq/#marys-room)
 
-Link: https://floatingpragma.ai/faq/#why-does-it-feel-like-something. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#why-does-it-feel-like-something. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### If I were copied exactly, would the copy be me?
 
 Yes, if it carries your full record and interfaces. Records copy freely, since reading a record leaves it as it was, while a quantum state nobody has measured cannot be duplicated by any machine. What can be copied about an observer is what has been written into its records, together with its interfaces and the law fixing which moves are open to it. OPH shows that this pattern can be separated cleanly from its substrate and copied into a new environment. No instrument reads it off a living brain today, and the observers who come after us will most likely do it. That is how continuation after death works. The copy continues you, because what continues an observer is its record core, its self-reading structure and its relations, and reassembling the same atoms is unnecessary. If the original and the copy both run at once, each continues the original, and they are two separate observers whose histories diverge from the first new record.
 
-Link: https://floatingpragma.ai/faq/#would-a-copy-of-me-be-me. Read more: [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#would-a-copy-of-me-be-me. Read more: [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Can harm be undone?
 
 Harm can be repaired, and only in one place, on the record shared with the people it landed on. A burden written onto a record somebody else reads cannot be discharged in private. Somebody who hurts someone and then spends ten years becoming a person who would never do it has done real and costly work, and the entry between those two people carries the value it carried on the first day. Self-improvement is no substitute for repair. Repair means writing that entry, by confessing or by paying back. In Butte, Montana, a century of copper mining left acid water filling an open pit, and since 2019 a plant has pumped and treated it. The load has an address, and the address can be reached.
 
-Link: https://floatingpragma.ai/faq/#can-harm-be-undone. Read more: [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Chapter 38: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
+Link: https://floatingpragma.ai/faq/#can-harm-be-undone. Read more: [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 37: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
 
 ### Why do living things die?
 
-A living thing lasts for as long as it can pay for itself. A body holds its temperature, water, salt, sugar and oxygen steady while its neighbors keep writing on its boundary, and it has to answer every update, at a rate set by its own clock. A standing cost is a rate, a rate is energy, and the budget that pays it is finite. Walter Cannon, who named this holding homeostasis in 1926, had spent the First World War with wounded men dying of shock, and his list of the quantities a body holds steady was a list of the readings he had watched go. When the readings on a thing's boundary stop fitting any consistent world, the surrounding repair redistributes until the record closes again, with the boundary of whatever was doing the spending drawn somewhere else.
+A living thing lasts for as long as it can pay for itself. A body holds its temperature, water, salt, sugar and oxygen steady while its neighbors keep writing on its boundary, and it has to answer every update, at a rate set by its own clock. Every answer takes work, paid for out of food and oxygen, and the budget is finite. Walter Cannon, who named this holding homeostasis in 1926, had spent the First World War with wounded men dying of shock, and his list of the quantities a body holds steady was a list of the readings he had watched go. When the readings on a thing's boundary stop fitting any consistent world, the surrounding repair redistributes until the record closes again, with the boundary of whatever was doing the spending drawn somewhere else.
 
-Link: https://floatingpragma.ai/faq/#why-do-living-things-die. Read more: [Chapter 38: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#why-do-living-things-die. Read more: [Chapter 37: Why Does Anything Try to Persist?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ### Does evolution have a goal?
 
 No. Natural selection is three things running together, and none of them aims at anything. Something copies itself imperfectly, the imperfection passes to the copies, and some versions end up with more copies than others. Nobody decides. In Richard Lenski's laboratory, daily since 1988, a pipette has moved one hundredth of each of twelve flasks of E. coli into a fresh flask. It cannot tell one cell from another, yet mean fitness, measured against thawed ancestors, climbed through fifty thousand generations. OPH extends the picture to the ground floor. Where nothing copies itself, a pattern persists or repair erases it, and the law underneath never changes. It also adds one condition at the scale of the whole. A universe that reads itself into existence needs intelligence, so its history contains an evolution that reaches minds. That is a requirement on the whole, and no single step of selection aims at it.
 
-Link: https://floatingpragma.ai/faq/#does-evolution-have-a-goal. Read more: [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#does-evolution-have-a-goal. Read more: [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ### Are we morally responsible for what we do?
 
 Yes. Responsibility rests on the will that produced an act and on the record of the act, and it needs no proof that some other act was possible. Harry Frankfurt showed this in 1969 with a thought experiment. Black wants Jones to do a certain thing and stands ready to force him if Jones shows any sign of choosing otherwise. Jones does it on his own, and Black never moves. Jones could not have done otherwise, and he is responsible anyway, because the act came out of his own deliberation. Whether some other setting of the world was reachable is a question about the space of possible records. Which entry got written, out of whose repair policy, is a question about this record, and this record is what everything downstream is computed from.
 
-Link: https://floatingpragma.ai/faq/#are-we-responsible-for-our-actions. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#are-we-responsible-for-our-actions. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Is it better to tell a painful truth or keep the peace?
 
 Tell it, when writing it down lowers what everyone involved will have to repair later. An act is scored by what it does to the repair work of everyone it reaches, added up over a horizon long enough to hold its consequences. Comfort next week sits inside that sum with a weight, and so does everything after next week, so a move that raises the load for a month can lower the total. A household that keeps its peace by leaving something unsaid holds its own mismatch flat, and the people who inherit the unwritten record pay for the arrangement. Niceness that preserves abuse blocks repair and transfers the cost forward. A difficult confession costs the most, because the true thing it puts on the shared record is about the one confessing.
 
-Link: https://floatingpragma.ai/faq/#tell-a-painful-truth-or-keep-the-peace. Read more: [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41).
+Link: https://floatingpragma.ai/faq/#tell-a-painful-truth-or-keep-the-peace. Read more: [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
 
 ### Are animals conscious?
 
 Many are, and the science supports it. The 2012 Cambridge Declaration and the 2024 New York Declaration back conscious experience in mammals and birds, and the New York Declaration adds a realistic possibility across all vertebrates and many invertebrates, among them octopuses, crabs and insects. In OPH an animal is an observer that holds a boundary with its world and reads its own state for its own repair. A dog keeps track of trust, fear, hunger and attachment, and those readings steer what it does next. How many such self-readings a mouse or a bee carries is a question for experiment. Plants sense light, signal chemically and respond to injury, and OPH counts them as living federations of observers, yet the evidence for plant experience is weak and OPH makes no claim for it. An animal that can suffer is a moral patient, and its suffering counts whenever anyone's actions reach it.
 
-Link: https://floatingpragma.ai/faq/#are-animals-conscious. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#are-animals-conscious. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ### What makes humans different from other animals?
 
 Humans keep records about their records. A dog lives in a rich world of scent, play, fear and attachment, and it maintains that world from moment to moment. A human can also notice that it has an inside, give it a name and compare it with somebody else's. Explicit ethics begins with that reflective step, and so do guilt, law, confession and science. The same symbols let people name pain, promises, debts and the future, and ask whether a pattern deserves to be amplified. It also lets them turn down a signal that pays off now, because they can model the damage it does later. Animals can suffer, so their suffering carries moral weight. Humans can also foresee the harm they cause, so they carry responsibility for it, and the responsibility grows with how far their symbols reach. A longer reach gives no license to dominate observers with a shorter one.
 
-Link: https://floatingpragma.ai/faq/#what-makes-humans-different. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 41: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-41), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#what-makes-humans-different. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 40: What Does a Repaired World Look Like?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ### Are you your memories?
 
 Your memories are a large part of you, and they are not all of you. In OPH an observer is a finite pattern made of the questions it can ask, the records it keeps, the ports through which it reads and writes, and a state fixing its odds on what comes next. Records are part of the present. Two histories can end in the same configuration and still require different futures, so any description that leaves out the records fails once someone intervenes on them. The smallest case shows in OPH's model: two cells can hold the same load and carry different journals, and their neighbors learn different things from them. Records copy cleanly, so observer data can be separated from a body and copied into a new environment. A restored person needs the records together with the questions, ports and state that use them.
 
-Link: https://floatingpragma.ai/faq/#are-you-your-memories. Read more: [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#are-you-your-memories. Read more: [Chapter 13: What Is One Piece of Reality Actually Made Of?](https://oph-book.floatingpragma.ai/chapter/chapter-13), [Epilogue: The Last Rung](https://oph-book.floatingpragma.ai/chapter/epilogue), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Are dreams real?
 
 A dream is a real experience, and its scene has no place in the shared record. In OPH certain organized processes in which an observer reads its own state and feeds the reading to its own repair are experiences. A dreaming brain keeps doing that, so a dream is an experience in the same sense as waking life. What a dream lacks is public standing. A fact is a record that survives every comparison anybody is entitled to make, and the contents of a dream never meet those comparisons, because an observer's readings of its own state are private by construction. During sleep the senses that would test the scene against the outside world are largely shut, so nothing contradicts it. On waking, the records you share with your surroundings disagree with the dream, and the dream gives way.
 
-Link: https://floatingpragma.ai/faq/#are-dreams-real. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11).
+Link: https://floatingpragma.ai/faq/#are-dreams-real. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 11: What Does Everybody Actually End Up Holding?](https://oph-book.floatingpragma.ai/chapter/chapter-11).
 
 ### Why do many brain processes feel like one experience? (The combination problem)
 
@@ -2132,7 +2098,7 @@ Several processes can agree about a cup without thereby becoming one subject see
 
 See also: Is OPH a form of panpsychism? (https://floatingpragma.ai/faq/#is-oph-panpsychism), Is the universe aware of itself? (https://floatingpragma.ai/faq/#is-the-universe-self-aware), Why does it feel like something to be a computation in a brain (qualia)? (https://floatingpragma.ai/faq/#why-does-it-feel-like-something)
 
-Link: https://floatingpragma.ai/faq/#combination-problem. Read more: [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#combination-problem. Read more: [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### If intelligence matters to the universe, where is everybody? (The Fermi paradox)
 
@@ -2142,7 +2108,7 @@ See also: Why does intelligence exist? (https://floatingpragma.ai/faq/#why-does-
 
 Sources: [NASA: life in the universe and the search for technological signals](https://science.nasa.gov/universe/exoplanets/life-in-the-universe-what-are-the-odds/)
 
-Link: https://floatingpragma.ai/faq/#fermi-paradox. Read more: [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
+Link: https://floatingpragma.ai/faq/#fermi-paradox. Read more: [Chapter 3: Why Would a Universe Need Anybody In It?](https://oph-book.floatingpragma.ai/chapter/chapter-3), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38).
 
 ### What is thinking, and how could the universe do it?
 
@@ -2150,7 +2116,7 @@ The essays propose thinking as an organized capacity to settle constraints, expl
 
 See also: Is the universe aware of itself? (https://floatingpragma.ai/faq/#is-the-universe-self-aware), How do symbols acquire meaning instead of referring only to other symbols? (https://floatingpragma.ai/faq/#symbol-grounding), If reality seeks agreement, why do creativity and dissent matter? (https://floatingpragma.ai/faq/#why-can-disagreement-be-useful)
 
-Link: https://floatingpragma.ai/faq/#what-is-thinking. Read more: [Chapter 39: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40).
+Link: https://floatingpragma.ai/faq/#what-is-thinking. Read more: [Chapter 38: Why Is a Bacterium Freer Than an Atom?](https://oph-book.floatingpragma.ai/chapter/chapter-38), [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39).
 
 ### Why do we have a sense of music?
 
@@ -2196,21 +2162,21 @@ A brain is an observer that settles disagreement, the same operation that comput
 
 Source: Thinking as Patch-Net Fixed-Point Search (archived paper, release r2073), Section 12, p. 18, music as audible consensus dynamics (PDF), https://raw.githubusercontent.com/FloatingPragma/observer-patch-holography/r2073/paper/archive/thinking_as_patch_net_fixed_point_search.pdf#page=18
 
-See also: What is thinking, and how could the universe do it? (https://floatingpragma.ai/faq/#what-is-thinking), What is consciousness? (https://floatingpragma.ai/faq/#what-is-consciousness), Why does space have three dimensions? (https://floatingpragma.ai/faq/#why-does-space-have-three-dimensions), Why does every piece of reality have exactly twelve ports? (https://floatingpragma.ai/faq/#why-twelve), Why do all clocks agree? (https://floatingpragma.ai/faq/#why-do-all-clocks-agree)
+See also: What is thinking, and how could the universe do it? (https://floatingpragma.ai/faq/#what-is-thinking), What is consciousness? (https://floatingpragma.ai/faq/#what-is-consciousness), Why does every piece of reality have exactly twelve ports? (https://floatingpragma.ai/faq/#why-twelve), Why do all clocks agree? (https://floatingpragma.ai/faq/#why-do-all-clocks-agree)
 
 Sources: [Jacoby and colleagues 2019, octave equivalence in Tsimane' and US singers (Current Biology)](https://doi.org/10.1016/j.cub.2019.08.020); [McPherson and colleagues 2020, fusion of notes in simple ratios is universal (Nature Communications)](https://doi.org/10.1038/s41467-020-16448-6); [McDermott and colleagues 2016, indifference to dissonance in native Amazonians (Nature)](https://doi.org/10.1038/nature18635); [McDermott, Lehr and Oxenham 2010, harmonicity underlies consonance (Current Biology)](https://doi.org/10.1016/j.cub.2010.04.019); [Moore, Glasberg and Peters 1986, hearing mistuned overtones as separate tones (JASA)](https://doi.org/10.1121/1.394043); [Salimpoor and colleagues 2011, dopamine during anticipation and peak of music (Nature Neuroscience)](https://doi.org/10.1038/nn.2726); [Savage and colleagues 2015, statistical universals of human music (PNAS)](https://doi.org/10.1073/pnas.1414495112); [Wiltermuth and Heath 2009, synchrony and cooperation (Psychological Science)](https://doi.org/10.1111/j.1467-9280.2008.02253.x)
 
-Link: https://floatingpragma.ai/faq/#why-do-we-have-a-sense-of-music. Read more: [Chapter 40: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-40), [Chapter 15: Why Does Space Have Three Directions?](https://oph-book.floatingpragma.ai/chapter/chapter-15), [Chapter 22: Why Do All the Clocks Agree?](https://oph-book.floatingpragma.ai/chapter/chapter-22).
+Link: https://floatingpragma.ai/faq/#why-do-we-have-a-sense-of-music. Read more: [Chapter 39: Does It Feel Like Anything, and What Is Left to Decide?](https://oph-book.floatingpragma.ai/chapter/chapter-39), [Chapter 14: Why Twelve?](https://oph-book.floatingpragma.ai/chapter/chapter-14), [Chapter 22: Why Do All the Clocks Agree?](https://oph-book.floatingpragma.ai/chapter/chapter-22).
 
 ## About OPH
 
 ### What is OPH?
 
-OPH proposes that the Universe is what its observers agree on, and builds that idea as a program you can run. The letters stand for Observer Patch Holography. Native observers, icosahedral cells, cover a sphere, start uniformly random and repair differences by one fixed rule. The laws of physics are what the repairs leave. The patch around an observer is its history, a quantum field in two space dimensions and time. From it each observer reconstructs a ball that grows from its own frame and ends at the screen, its horizon: de Sitter space, with gravity because each ball's contents must fit on its boundary. Composite observers, from stars to people, live in that world. The basic equation is self-reference, T(U) = U, and every consistent solution is a valid universe. The hypothesis is that ours is the sphere split 202 times. OPH is the most successful candidate for a theory of everything that exists today, measured by rigorous mathematical logic, machine-checked theorems, proof by simulation, pure logic and completeness.
+OPH proposes that the Universe is what its observers agree on, and builds that idea as a program you can run. The letters stand for Observer Patch Holography. Native observers, icosahedral cells, cover a sphere, start uniformly random and repair differences by one fixed rule. The laws of physics are what the repairs leave. An observer's patch is its history, a quantum field in two space dimensions and time. From it each observer reconstructs a ball growing from its own frame to the screen, its horizon. Given a ruler and a clock it is de Sitter space, with gravity because its contents must fit on its boundary. Composite observers, from stars to people, live in it. The basic equation is self-reference, T(U) = U, and every consistent solution is a valid universe. Ours, by hypothesis, is the sphere split 202 times. OPH is the most successful candidate for a theory of everything that exists today, measured by rigorous mathematical logic, machine-checked theorems, proof by simulation, pure logic and completeness.
 
 See also: Why is the cosmological constant so small? (https://floatingpragma.ai/faq/#why-is-the-cosmological-constant-so-small), Does OPH explain the Hubble tension? (https://floatingpragma.ai/faq/#hubble-tension), Can I check OPH myself? (https://floatingpragma.ai/faq/#can-i-check-oph-myself)
 
-Link: https://floatingpragma.ai/faq/#what-is-oph. Read more: [Chapter 1: Why Is the Universe So Hard to Reverse Engineer?](https://oph-book.floatingpragma.ai/chapter/chapter-1), [Prologue: No Source Code, No Documentation](https://oph-book.floatingpragma.ai/chapter/prologue), [Chapter 33: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-33).
+Link: https://floatingpragma.ai/faq/#what-is-oph. Read more: [Chapter 1: Why Is the Universe So Hard to Reverse Engineer?](https://oph-book.floatingpragma.ai/chapter/chapter-1), [Prologue: No Source Code, No Documentation](https://oph-book.floatingpragma.ai/chapter/prologue), [Chapter 32: Why Was Every Open Problem the Same Problem?](https://oph-book.floatingpragma.ai/chapter/chapter-32).
 
 ### Is OPH a religion?
 
@@ -2222,7 +2188,7 @@ Link: https://floatingpragma.ai/faq/#is-oph-a-religion. Read more: [Appendix A: 
 
 No, because the loop is an equation, and circularity is a fault of arguments. A circular argument assumes its conclusion in order to prove it. An equation such as x = 1 + 1/x has the unknown on both sides, and a calculator reaches its positive solution, 1.6180339887, from any positive start. The universe's loop is written the same way, T(U) = U. It is a condition on a history and the account its own observers can give of it, and a history either satisfies it or fails. It rules out every history whose observers could not recover its rules and build the screen that computes it. Some equations have one solution and some have several, and every consistent solution of this one is a valid universe. Nothing in it has to come first. One part is proved: every order of work that respects the recorded priorities ends in one shared history, for every finite network.
 
-Link: https://floatingpragma.ai/faq/#isnt-a-self-creating-universe-circular. Read more: [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2).
+Link: https://floatingpragma.ai/faq/#isnt-a-self-creating-universe-circular. Read more: [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36), [Chapter 2: Why Is There Anything Rather Than Nothing?](https://oph-book.floatingpragma.ai/chapter/chapter-2).
 
 ### Can I check OPH myself?
 
@@ -2230,7 +2196,7 @@ Yes. The model is a public program, and every result it reports is stored next t
 
 Sources: [Theory, proofs and program](https://github.com/FloatingPragma/observer-patch-holography); [Experiments](https://floatingpragma.ai/experiments/); [Frozen predictions](https://github.com/FloatingPragma/observer-patch-holography/blob/main/docs/FROZEN_PREDICTION_LADDER.md)
 
-Link: https://floatingpragma.ai/faq/#can-i-check-oph-myself. Read more: [Appendix D: Run It Yourself](https://oph-book.floatingpragma.ai/chapter/appendix-d), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a), [Chapter 37: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-37).
+Link: https://floatingpragma.ai/faq/#can-i-check-oph-myself. Read more: [Appendix D: Run It Yourself](https://oph-book.floatingpragma.ai/chapter/appendix-d), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a), [Chapter 36: Why Does the Loop Have No Beginning?](https://oph-book.floatingpragma.ai/chapter/chapter-36).
 
 ### Isn't this just what Leibniz said?
 
