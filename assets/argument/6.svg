@@ -5,7 +5,7 @@
 <text x="660.0" y="948.0" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1d1f22" text-anchor="middle" font-weight="normal" font-style="normal">Two readings on the surface are</text>
 <text x="660.0" y="974.0" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1d1f22" text-anchor="middle" font-weight="normal" font-style="normal">enough to move inward. The screen</text>
 <text x="660.0" y="1000.0" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" fill="#1d1f22" text-anchor="middle" font-weight="normal" font-style="normal">carries the field of a whole ball.</text>
-<text x="660.0" y="1062.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#4f6f8f" text-anchor="middle" font-weight="normal" font-style="italic">proved; measuring the two readings remains</text>
+<text x="660.0" y="1062.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" fill="#4f6f8f" text-anchor="middle" font-weight="normal" font-style="italic">proved; the depth is a prediction</text>
 <circle cx="660.0" cy="798.0" r="108.0" fill="url(#ball)" stroke="#1d1f22" stroke-width="1.7"/>
 <ellipse cx="660.0" cy="798" rx="108" ry="30" fill="none" stroke="#8b929b" stroke-width="1" stroke-dasharray="4 4"/>
 <path d="M552.0,798 A108,30 0 0 0 768.0,798" fill="none" stroke="#8b929b" stroke-width="1"/>
