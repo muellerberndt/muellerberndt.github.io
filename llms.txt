@@ -24,7 +24,6 @@ Theorems and the records of the running model carry parts 1 to 3. The size of th
 - [OPH in 60 seconds](https://floatingpragma.ai/oph/): the story in five parts, the holographic chain from the screen to gravity in four pictures, the argument in eight pictures, what OPH claims and answers to common questions
 - [Experiments](https://floatingpragma.ai/experiments/): the evidence for each part of the story, measured on the reciprocal seam law
 - [The Collider](https://ldc.floatingpragma.ai/): the reciprocal seam law on the Level 202 screen, with the holographic world its observers reconstruct from their records, in the browser
-- [OPH simulation](https://floatingpragma.ai/oph/simulation/): what the simulator computes and how to open it
 - [Reality FAQ](https://floatingpragma.ai/faq/): questions about reality (God, death, free will, time, the Big Bang, consciousness, dark matter, whether reality is digital) answered by OPH, with an on-page chat with OPH Sage, one page per question, each linked to its book chapter; Markdown at https://floatingpragma.ai/faq/reality-faq.md
 - [The book: Reverse Engineering Reality](https://oph-book.floatingpragma.ai/): one question per chapter, free online
 - [The OPH textbooks](https://learn.floatingpragma.ai/)
