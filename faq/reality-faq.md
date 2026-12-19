@@ -4,6 +4,8 @@ OPH proposes that the Universe is what its observers agree on, and builds that i
 
 225 questions about reality, answered by OPH (Observer Patch Holography). Web page: https://floatingpragma.ai/faq/. Every answer has its own link (the page URL plus #id) and points to the chapter of the free book Reverse Engineering Reality (https://oph-book.floatingpragma.ai/) that explains it in full.
 
+[AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/)
+
 ## The big questions
 
 ### Why is there something rather than nothing?

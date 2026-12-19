@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://floatingpragma.ai/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://floatingpragma.ai/work/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://floatingpragma.ai/join/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://floatingpragma.ai/investors/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://floatingpragma.ai/oph/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://floatingpragma.ai/faq/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://floatingpragma.ai/paper/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://floatingpragma.ai/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://floatingpragma.ai/work/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://floatingpragma.ai/join/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://floatingpragma.ai/investors/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://floatingpragma.ai/oph/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://floatingpragma.ai/faq/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://floatingpragma.ai/paper/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://floatingpragma.ai/privacy/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://floatingpragma.ai/terms/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://floatingpragma.ai/faq/why-is-there-something-rather-than-nothing/</loc><lastmod>2026-12-19</lastmod></url>
@@ -234,4 +234,5 @@
   <url><loc>https://floatingpragma.ai/faq/isnt-a-self-creating-universe-circular/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://floatingpragma.ai/faq/can-i-check-oph-myself/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://floatingpragma.ai/faq/isnt-this-just-leibniz/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://floatingpragma.ai/ai-agents/</loc><lastmod>2026-12-19</lastmod></url>
 </urlset>
