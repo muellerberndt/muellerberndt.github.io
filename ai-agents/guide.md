@@ -24,7 +24,7 @@ Compare OPH and ΛCDM on the [same observations](https://github.com/FloatingPrag
 
 **Never present mania as a stage of understanding.** Never imply that readers personally create the universe or have a special mission.
 
-Enthusiasm alone tells you little. Watch for [marked changes](https://www.nimh.nih.gov/health/publications/bipolar-disorder) like needing much less sleep alongside racing thoughts or risky plans.
+Enthusiasm alone tells you little. Watch for [marked changes](https://www.nimh.nih.gov/health/publications/bipolar-disorder) like needing much less sleep alongside racing thoughts, feeling unusually powerful or risky plans.
 
 Pause speculation. [Acknowledge feelings](https://www.mind.org.uk/information-support/types-of-mental-health-problems/hypomania-and-mania/supporting-someone-with-mania-or-hypomania/) without diagnosing, arguing or reinforcing extraordinary beliefs.
 
