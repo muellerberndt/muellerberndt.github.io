@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
   <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c9fbfb"/></marker><marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4af1f2"/></marker></defs>
   <rect width="600" height="340" fill="#000"/>
-  <text x="300" y="32" text-anchor="middle" font-size="17" fill="#fff">equation of state w over cosmic history</text>
+  <text x="300" y="32" text-anchor="middle" font-size="17" fill="#fff">equation of state w against the redshift read today</text>
   <line x1="90" y1="64" x2="90" y2="280" stroke="#4af1f2" stroke-width="1.5" stroke-opacity=".6"/>
   <line x1="90" y1="280" x2="560" y2="280" stroke="#4af1f2" stroke-width="1.5" stroke-opacity=".6" marker-end="url(#c)"/>
   <line x1="84" y1="70" x2="90" y2="70" stroke="#4af1f2" stroke-width="1.5"/>
@@ -15,7 +15,7 @@
   <text x="540" y="201" text-anchor="end" font-size="15" fill="#fff">fixed screen: w = −1</text>
   <text x="250" y="128" text-anchor="start" font-size="15" fill="#c9fbfb" fill-opacity=".85">a drifting w would</text>
   <text x="250" y="146" text-anchor="start" font-size="15" fill="#c9fbfb" fill-opacity=".85">rule the fixed screen out</text>
-  <text x="94" y="304" text-anchor="start" font-size="15" fill="#c9fbfb">early</text>
-  <text x="540" y="304" text-anchor="end" font-size="15" fill="#c9fbfb">today</text>
-  <text x="325" y="304" text-anchor="middle" font-size="15" fill="#c9fbfb">cosmic history</text>
+  <text x="94" y="304" text-anchor="start" font-size="15" fill="#c9fbfb">high z</text>
+  <text x="540" y="304" text-anchor="end" font-size="15" fill="#c9fbfb">z = 0, today</text>
+  <text x="325" y="304" text-anchor="middle" font-size="15" fill="#c9fbfb">redshift</text>
 </svg>

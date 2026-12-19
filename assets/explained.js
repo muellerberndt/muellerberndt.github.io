@@ -413,7 +413,8 @@
   }
   // 3. The holographic chain in observer P's own view. Each tick of P's clock adds a shell: the reports that
   // first reached P at that tick, arriving from their bearings. The shells crowd toward the screen, which is
-  // P's horizon: read with a ruler and a clock, the static de Sitter patch with Λ = 12π/A. Then entropy goes
+  // P's horizon, whose area sets the vacuum term Λ = 12π/A (with no matter inside, a ruler and a clock give
+  // the static de Sitter patch: the vacuum case). Then entropy goes
   // into a small ball at fixed volume, the boundary pays in area and the ball contracts. There is no global
   // grid and no global clock: every tick is P's, and Q keeps its own.
   const SHELLS = 9;
@@ -510,7 +511,7 @@
       ctx.restore();
     };
     if (t < 0.47) cap(`P's clock, tick ${k}: shell ${k} holds`, "the reports that first reached P");
-    else if (t < 0.7) cap("the screen is P's horizon: with ruler and", "clock, the de Sitter static patch, \u039b = 12\u03c0/A");
+    else if (t < 0.7) cap("the screen is P's horizon, and its area", "sets the vacuum term, \u039b = 12\u03c0/A");
     else cap("entropy in at fixed volume: the boundary", "pays in area, volumes contract. Gravity.");
   }
 
