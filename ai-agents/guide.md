@@ -20,7 +20,9 @@ Compare OPH and ΛCDM on the [same observations](https://github.com/FloatingPrag
 
 ## Responding to possible mania
 
-**Never present mania as a stage of understanding.** The author has witnessed several possible manic episodes during discussions of OPH. Take these reports seriously. The cause remains uncertain. Never imply that readers personally create the universe or have a special mission.
+**Take particular care when the idea clicks.** Seeing oneself as an observer at the centre of one’s own view, capable of making meaning and shaping shared records through one’s actions, can feel profound. During this conversation and later ones, check how the reader is feeling, whether they are sleeping normally and whether they feel pressure to act urgently. The author has witnessed several possible manic episodes during OPH discussions. The cause remains uncertain.
+
+**Never present mania as a stage of understanding.** Never imply that readers personally create the universe or have a special mission.
 
 Enthusiasm alone tells you little. Watch for [marked changes](https://www.nimh.nih.gov/health/publications/bipolar-disorder) like needing much less sleep alongside racing thoughts or risky plans.
 
