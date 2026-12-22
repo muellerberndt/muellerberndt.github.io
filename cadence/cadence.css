@@ -30,6 +30,8 @@
   cursor: pointer;
   transition: color .15s, border-color .15s, box-shadow .15s;
 }
+.cad-tabs button b { display: block; font-weight: 500; }
+.cad-tabs button small { display: block; margin-top: 5px; font-size: .62rem; letter-spacing: .14em; opacity: .75; }
 .cad-tabs button:hover { color: var(--glow); }
 .cad-tabs button:focus-visible { outline: 1px dashed var(--glow); outline-offset: 5px; }
 .cad-tabs button[aria-selected="true"] {
@@ -102,15 +104,26 @@
 .cad-life span { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; }
 
 .doc .cad-legend { margin-top: 12px; font-size: .72rem; color: var(--dim); text-align: center; }
-.doc .cad-extra {
-  max-width: 44em;
-  margin: 30px auto 0;
-  padding: 14px 18px;
+.cad-key {
+  position: relative;
+  max-width: 46em;
+  margin: 34px auto 0;
+  padding: 18px 22px 20px;
   text-align: center;
-  color: var(--ink);
-  border: 1px solid rgba(74, 241, 242, .16);
-  border-width: 1px 0;
+  background: rgba(74, 241, 242, .05);
+  border: 1px solid rgba(74, 241, 242, .5);
+  box-shadow: 0 0 24px rgba(74, 241, 242, .1);
 }
+.cad-key-label { font-size: .66rem; letter-spacing: .3em; text-transform: uppercase; color: var(--glow); }
+.cad-key h3 {
+  margin: 6px 0 8px;
+  font-size: clamp(1.02rem, 2.8vw, 1.25rem);
+  font-weight: 500;
+  line-height: 1.35;
+  color: #fff;
+  text-shadow: 0 0 10px var(--glow-soft);
+}
+.doc .cad-key p { color: var(--ink); }
 .cad-fine { max-width: 46em; margin: 22px auto 0; font-size: .76rem; line-height: 1.7; color: var(--dim); }
 .cad-fine summary { width: max-content; margin: 0 auto; cursor: pointer; letter-spacing: .18em; text-transform: lowercase; }
 .cad-fine summary:hover { color: var(--glow); }
