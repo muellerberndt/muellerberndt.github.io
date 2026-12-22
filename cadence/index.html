@@ -43,7 +43,7 @@
 <script src="/assets/consent.js?v=2" defer></script>
 <script src="/assets/xpixel.js?v=1" data-id="r90vy" defer></script>
 <link rel="stylesheet" href="/assets/stealth.css?v=13">
-<link rel="stylesheet" href="/cadence/cadence.css?v=2">
+<link rel="stylesheet" href="/cadence/cadence.css?v=3">
 <script src="/assets/stealth.js?v=5" defer></script>
 <script src="/cadence/cadence.js?v=1" defer></script>
 </head>
@@ -60,7 +60,8 @@
   </header>
 
   <section class="cad-intro" aria-label="What Cadence adds">
-    <p class="cad-lead">Today’s most capable robots run on vision-language-action models (VLAs): large AI models that are trained once and then frozen. Cadence adds small artificial brains beside the VLA. They work like biological brains, with a world model, memory, and learning throughout life.</p>
+    <p class="cad-lead">Today’s most capable robots run on vision-language-action models (VLAs): large AI models that are trained once and then frozen. Cadence is the robot’s System 1: a fast, biologically inspired brain with a world model, memory and learning throughout life. It uses the VLA for reasoning.</p>
+    <p class="cad-sim">Two experiments in simulation show the difference. Tests on a physical robot are next.</p>
   </section>
 
   <div class="cad-tabs" role="tablist" aria-label="Two advantages">
@@ -139,7 +140,8 @@
     <aside class="cad-key" aria-label="Key advantage">
       <span class="cad-key-label">key advantage</span>
       <h3>Learning on the job</h3>
-      <p>A VLA stops learning when its training ends. Like a biological brain, Cadence never freezes its connections. The robot keeps learning for its whole working life, with no retraining.</p>
+      <p>A VLA stops learning when its training ends. Like a biological brain, Cadence never freezes its connections. The robot keeps learning as it works, with no retraining.</p>
+      <p class="cad-worth"><b>In practice</b> A robot that adapts to a bad repair keeps working instead of waiting for a technician.</p>
     </aside>
 
     <details class="cad-fine">
@@ -199,18 +201,26 @@
       </article>
     </div>
     <p class="cad-legend">One square is one test run. A lit square is the right cup.</p>
+    <p class="cad-base">Asked right away, both find the cube: 93 and 94 of 100. After ten busy minutes, only the robot with Cadence still does.</p>
 
     <aside class="cad-key" aria-label="Key advantage">
       <span class="cad-key-label">key advantage</span>
       <h3>A memory like a brain’s</h3>
       <p>Like a biological brain, Cadence has short-term and long-term memory. It keeps a map of its surroundings in its neurons, so it knows where things are even when they are out of sight.</p>
+      <p class="cad-worth"><b>In practice</b> A robot that is called away to another job comes back and still knows where it left things.</p>
     </aside>
 
     <details class="cad-fine">
       <summary>about this experiment</summary>
-      <p>A simulated seven-joint arm on two tasks of the public RoboMME benchmark, with ten minutes of arm movement added between the last shuffle and the pick. Both sides ran the same 100 test episodes. Without Cadence: SimpleMemVLA with its 60-second video window. With Cadence: the frozen π0.5 model, a hand-written detector and a Cadence settling network that serves as a map and tells it where to reach. With no wait the two score 93 and 94. A plain list of positions fed by the same detector remembers as well as the map.</p>
+      <p>A simulated seven-joint arm on two tasks of the public RoboMME benchmark, with ten minutes of arm movement added between the last shuffle and the pick. Both sides ran the same 100 test episodes. Without Cadence: SimpleMemVLA with its 60-second video window. With Cadence: the frozen π0.5 model, a hand-written detector and a Cadence settling network that serves as a map and tells it where to reach. A plain list of positions fed by the same detector remembers as well as the map.</p>
     </details>
   </section>
+
+  <aside class="cad-key cad-why" aria-label="Why Cadence">
+    <span class="cad-key-label">why Cadence</span>
+    <h3>One brain for all of it</h3>
+    <p>A simple program written for one problem can pass one of these tests: a list of positions for the cups, a lookup table for the arm. A robot at work meets all of its problems at once. With Cadence, a single unified, biologically inspired neural settling network makes up for the weaknesses of a VLA at the same time, in real time and on a CPU.</p>
+  </aside>
 
   <section class="cad-end" aria-label="More">
     <p class="cad-source">Results from simulation, reported in “Augmenting a vision-language-action policy with settling networks for spatial memory and motor adaptation” (Mueller, manuscript, December 2026).</p>
