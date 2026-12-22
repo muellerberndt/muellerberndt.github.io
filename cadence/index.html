@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cadence Neural Networks for robots | Pragma Research</title>
+<meta name="description" content="What a robot gains when its vision-language-action model is paired with Cadence: a lasting memory of where things are, and learning on the job.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://floatingpragma.ai/cadence/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pragma Research">
+<meta property="og:title" content="Cadence Neural Networks for robots">
+<meta property="og:description" content="What a robot gains when its vision-language-action model is paired with Cadence: a lasting memory of where things are, and learning on the job.">
+<meta property="og:url" content="https://floatingpragma.ai/cadence/">
+<meta property="og:image" content="https://floatingpragma.ai/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Pragma Research caret glowing on black.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://floatingpragma.ai/assets/og.png">
+<link rel="icon" href="/favicon.ico?v=8" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg?v=8" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=8" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest?v=8">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Cadence Neural Networks for robots", "url": "https://floatingpragma.ai/cadence/", "description": "What a robot gains when its vision-language-action model is paired with Cadence: a lasting memory of where things are, and learning on the job.", "about": {"@id": "https://cadence.floatingpragma.ai/#cadence"}, "publisher": {"@id": "https://floatingpragma.ai/#org"}}, {"@type": "Organization", "@id": "https://floatingpragma.ai/#org", "name": "Pragma Research", "url": "https://floatingpragma.ai/", "email": "info@floatingpragma.ai", "logo": "https://floatingpragma.ai/apple-touch-icon.png", "brand": [{"@type": "Brand", "name": "Observer Patch Holography", "alternateName": "OPH"}, {"@type": "Brand", "name": "Cadence Neural Networks", "alternateName": "Cadence"}]}]}</script>
+<!-- Google tags. Consent defaults come first; EEA, UK and CH start denied until the visitor chooses. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500, region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH'] });
+  try {
+    var fpc = localStorage.getItem('fp_consent');
+    if (fpc) { var g = fpc === 'granted' ? 'granted' : 'denied'; gtag('consent', 'update', { ad_storage: g, ad_user_data: g, ad_personalization: g, analytics_storage: g }); }
+  } catch (e) {}
+  gtag('js', new Date());
+  gtag('config', 'G-HLGH209WMG', { cookie_domain: 'floatingpragma.ai' });
+  gtag('config', 'AW-18551449316');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HLGH209WMG"></script>
+<script src="/assets/consent.js?v=2" defer></script>
+<script src="/assets/xpixel.js?v=1" data-id="r90vy" defer></script>
+<link rel="stylesheet" href="/assets/stealth.css?v=13">
+<link rel="stylesheet" href="/cadence/cadence.css?v=1">
+<script src="/assets/stealth.js?v=5" defer></script>
+<script src="/cadence/cadence.js?v=1" defer></script>
+</head>
+<body class="doc-page cad">
+<main class="doc">
+  <header class="doc-head">
+    <a class="mark" id="mark" href="/" aria-label="Pragma Research home">
+      <svg class="layer base" viewBox="-1 -1 17 16" aria-hidden="true"><use href="#caret"/></svg>
+      <svg class="layer r" viewBox="-1 -1 17 16" aria-hidden="true"><use href="#caret"/></svg>
+      <svg class="layer b" viewBox="-1 -1 17 16" aria-hidden="true"><use href="#caret"/></svg>
+    </a>
+    <h1 class="word"><span data-scramble>CADENCE</span><span class="cursor" aria-hidden="true"></span></h1>
+    <p class="tagline">robots that remember and learn on the job</p>
+  </header>
+
+  <section class="cad-intro" aria-label="What Cadence adds">
+    <p class="cad-lead">Today’s most capable robots run on vision-language-action models (VLAs): large AI models that are trained once and then frozen. Cadence adds small, brain-inspired networks beside the VLA. They give the robot a lasting memory of where things are, and they keep learning while it works.</p>
+  </section>
+
+  <div class="cad-tabs" role="tablist" aria-label="Two advantages">
+    <button type="button" role="tab" id="tab-remember" aria-controls="remember" aria-selected="true">01 remember</button>
+    <button type="button" role="tab" id="tab-adapt" aria-controls="adapt" aria-selected="false" tabindex="-1">02 adapt</button>
+  </div>
+
+  <!-- ─────────────── 01 · remember ─────────────── -->
+  <section id="remember" class="cad-panel" role="tabpanel" aria-labelledby="tab-remember">
+    <h2 class="cad-title">It still knows where things are.</h2>
+    <p class="cad-story">A cube goes under a cup. The cups are shuffled. The robot then spends ten minutes on other work. Which cup hides the cube?</p>
+
+    <div class="cad-versus">
+      <article class="cad-side without">
+        <h3>Without Cadence</h3>
+        <svg class="cad-scene s1" viewBox="0 0 300 160" role="img" aria-label="Three cups are shuffled with a cube under one of them. Ten minutes later the robot lifts an empty cup.">
+          <g class="loop">
+            <text class="cap c1" x="150" y="13">hide</text>
+            <text class="cap c2" x="150" y="13">shuffle</text>
+            <text class="cap c3" x="150" y="13">ten minutes of other work</text>
+            <text class="cap c4" x="150" y="13">which cup?</text>
+            <line class="table" x1="16" y1="142" x2="284" y2="142"/>
+            <g transform="translate(150 142)"><rect class="cube" x="-8" y="-17" width="16" height="16"/></g>
+            <g transform="translate(60 142)"><path class="cup cup-a" d="M-24 0L-17-46H17L24 0Z"/></g>
+            <g transform="translate(150 142)"><path class="cup cup-b" d="M-24 0L-17-46H17L24 0Z"/></g>
+            <g transform="translate(240 142)"><path class="cup cup-c" d="M-24 0L-17-46H17L24 0Z"/></g>
+            <g class="wait" transform="translate(150 50)"><circle r="14"/><line class="hand" y2="-10"/></g>
+            <path class="mark no" transform="translate(150 34)" d="M-7-7L7 7M7-7L-7 7"/>
+          </g>
+        </svg>
+        <p class="cad-says">A VLA with video memory keeps its last minute of pictures. The hiding is long gone, so it guesses.</p>
+        <p class="cad-num"><b>17</b> of 100 right</p>
+        <div class="cad-dots" data-dots="video" aria-hidden="true"></div>
+      </article>
+
+      <article class="cad-side with">
+        <h3>With Cadence</h3>
+        <svg class="cad-scene s1" viewBox="0 0 300 160" role="img" aria-label="Three cups are shuffled with a cube under one of them. Ten minutes later the robot lifts the cup that hides the cube.">
+          <g class="loop">
+            <text class="cap c1" x="150" y="13">hide</text>
+            <text class="cap c2" x="150" y="13">shuffle</text>
+            <text class="cap c3" x="150" y="13">ten minutes of other work</text>
+            <text class="cap c4" x="150" y="13">which cup?</text>
+            <line class="table" x1="16" y1="142" x2="284" y2="142"/>
+            <g transform="translate(150 142)"><rect class="cube" x="-8" y="-17" width="16" height="16"/></g>
+            <g transform="translate(60 142)"><path class="cup cup-a" d="M-24 0L-17-46H17L24 0Z"/></g>
+            <g transform="translate(150 142)"><path class="cup cup-b" d="M-24 0L-17-46H17L24 0Z"/></g>
+            <g transform="translate(240 142)"><path class="cup cup-c" d="M-24 0L-17-46H17L24 0Z"/></g>
+            <g class="wait" transform="translate(150 50)"><circle r="14"/><line class="hand" y2="-10"/></g>
+            <path class="mark ok" transform="translate(240 34)" d="M-8 0l5 6 11-13"/>
+          </g>
+        </svg>
+        <p class="cad-says">A VLA with a Cadence map. The map follows each cube as the cups move and keeps its place while the robot works.</p>
+        <p class="cad-num"><b>97</b> of 100 right</p>
+        <div class="cad-dots" data-dots="map" aria-hidden="true"></div>
+      </article>
+    </div>
+    <p class="cad-legend">One square is one test run. A lit square is the right cup.</p>
+
+    <p class="cad-extra">The map runs on one processor core. An update takes about 7 milliseconds, in the first minute and in the tenth.</p>
+
+    <details class="cad-fine">
+      <summary>about this experiment</summary>
+      <p>A simulated seven-joint arm on two tasks of the public RoboMME benchmark, with ten minutes of arm movement added between the last shuffle and the pick. Both sides ran the same 100 test episodes. Without Cadence: SimpleMemVLA with its 60-second video window. With Cadence: the frozen π0.5 model, a hand-written detector and a Cadence map that tells it where to reach. With no wait the two score 93 and 94. A plain list of positions fed by the same detector remembers as well as the map.</p>
+    </details>
+  </section>
+
+  <!-- ─────────────── 02 · adapt ─────────────── -->
+  <section id="adapt" class="cad-panel" role="tabpanel" aria-labelledby="tab-adapt">
+    <h2 class="cad-title">It keeps working when its body changes.</h2>
+    <p class="cad-story">A joint gets miswired, as after a bad repair. Nobody tells the robot what went wrong. Can it still lift the cup?</p>
+
+    <div class="cad-versus">
+      <article class="cad-side without">
+        <h3>Without Cadence</h3>
+        <svg class="cad-scene s2" viewBox="0 0 300 170" role="img" aria-label="A robot arm lifts a cup. Then its elbow is miswired and folds the wrong way on every try.">
+          <g class="loop">
+            <text class="cap left h1" x="16" y="14">healthy</text>
+            <text class="cap left h2" x="16" y="14">joint miswired</text>
+            <line class="table" x1="16" y1="150" x2="284" y2="150"/>
+            <g transform="translate(170 150)"><path class="cup lift" d="M-14 0L-10-28H10L14 0Z"/></g>
+            <rect class="foot" x="38" y="150" width="24" height="7"/>
+            <g class="upper">
+              <line class="link" x1="50" y1="150" x2="120" y2="150"/>
+              <g class="fore">
+                <line class="link" x1="120" y1="150" x2="190" y2="150"/>
+                <path class="grip" d="M190 142v16M190 142h8M190 158h8"/>
+              </g>
+              <circle class="ring" cx="120" cy="150" r="6"/>
+              <circle class="joint elbow" cx="120" cy="150" r="5"/>
+            </g>
+            <circle class="joint" cx="50" cy="150" r="6"/>
+            <path class="mark ok m0" transform="translate(206 26)" d="M-6 0l4 5 8-10"/>
+            <path class="mark no m1" transform="translate(228 26)" d="M-5-5L5 5M5-5L-5 5"/>
+            <path class="mark no m2" transform="translate(250 26)" d="M-5-5L5 5M5-5L-5 5"/>
+            <path class="mark no m3" transform="translate(272 26)" d="M-5-5L5 5M5-5L-5 5"/>
+          </g>
+        </svg>
+        <p class="cad-says">The VLA alone. It learned on a healthy arm and its weights are frozen, so it repeats the same failed move.</p>
+        <p class="cad-num"><b>6%</b> of cups lifted on the miswired arm</p>
+        <div class="cad-lives" data-lives="alone" aria-hidden="true"></div>
+      </article>
+
+      <article class="cad-side with">
+        <h3>With Cadence</h3>
+        <svg class="cad-scene s2" viewBox="0 0 300 170" role="img" aria-label="A robot arm lifts a cup. Then its elbow is miswired. It misses once, then reaches the cup and lifts it again.">
+          <g class="loop">
+            <text class="cap left h1" x="16" y="14">healthy</text>
+            <text class="cap left h2" x="16" y="14">joint miswired</text>
+            <line class="table" x1="16" y1="150" x2="284" y2="150"/>
+            <g transform="translate(170 150)"><path class="cup lift" d="M-14 0L-10-28H10L14 0Z"/></g>
+            <rect class="foot" x="38" y="150" width="24" height="7"/>
+            <g class="upper">
+              <line class="link" x1="50" y1="150" x2="120" y2="150"/>
+              <g class="fore">
+                <line class="link" x1="120" y1="150" x2="190" y2="150"/>
+                <path class="grip" d="M190 142v16M190 142h8M190 158h8"/>
+              </g>
+              <circle class="ring" cx="120" cy="150" r="6"/>
+              <circle class="joint elbow" cx="120" cy="150" r="5"/>
+            </g>
+            <circle class="joint" cx="50" cy="150" r="6"/>
+            <path class="mark ok m0" transform="translate(206 26)" d="M-6 0l4 5 8-10"/>
+            <path class="mark no m1" transform="translate(228 26)" d="M-5-5L5 5M5-5L-5 5"/>
+            <path class="mark ok m2" transform="translate(250 26)" d="M-6 0l4 5 8-10"/>
+            <path class="mark ok m3" transform="translate(272 26)" d="M-6 0l4 5 8-10"/>
+          </g>
+        </svg>
+        <p class="cad-says">The same VLA with a small Cadence network between model and motors. It feels how the joints answer, learns which correction works, and keeps it.</p>
+        <p class="cad-num"><b>88%</b> of cups lifted on the miswired arm</p>
+        <div class="cad-lives" data-lives="cadence" aria-hidden="true"></div>
+      </article>
+    </div>
+    <p class="cad-legend">One row is one robot life of 105 tries. A lit square is a lifted cup.</p>
+
+    <p class="cad-extra">When the same fault comes back later, the fix is usually there on the first try. Learning takes 15 milliseconds per decision on one processor core, and the VLA is never retrained.</p>
+
+    <details class="cad-fine">
+      <summary>about this experiment</summary>
+      <p>A simulated seven-joint arm driven by the frozen π0.5 model, over twelve lives of 105 tries: 10 healthy, 40 with one fault, 40 with another, 10 with the first fault again and 5 repaired. A fault is one joint running backwards or two joints swapped. The percentages count the last ten tries of each fault. Before each try the arm nudges its joints to feel how they answer, and after it the learner hears whether the cup was lifted. It picks among 29 given corrections. A value table and a small network trained by backpropagation learn this task as well. Right after the repair Cadence often kept its last correction for one more try.</p>
+    </details>
+  </section>
+
+  <section class="cad-end" aria-label="More">
+    <p class="cad-source">Results from simulation, reported in “Augmenting a vision-language-action policy with settling networks for spatial memory and motor adaptation” (Mueller, manuscript, December 2026).</p>
+    <span class="links"><a href="/investors/">talk to us</a><a href="https://cadence.floatingpragma.ai/" target="_blank" rel="noopener">cadence web</a><a href="https://github.com/muellerberndt/cadence" target="_blank" rel="noopener">github</a></span>
+  </section>
+
+  <footer class="doc-foot">
+    <a class="mark" href="/" aria-label="Pragma Research home"><svg class="layer base" viewBox="-1 -1 17 16" aria-hidden="true"><use href="#caret"/></svg></a>
+    <span>PRAGMA RESEARCH</span>
+    <span class="links"><a href="mailto:info@floatingpragma.ai">info@floatingpragma.ai</a><a href="/privacy/">privacy</a><a href="/terms/">terms</a><a href="#cookies">cookies</a></span>
+  </footer>
+</main>
+<canvas class="grain" id="grain" aria-hidden="true"></canvas>
+<div class="crt" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="caret" fill="currentColor" shape-rendering="crispEdges">
+      <rect x="6" y="0" width="3" height="2"/>
+      <rect x="5" y="2" width="5" height="2"/>
+      <rect x="4" y="4" width="3" height="2"/><rect x="8" y="4" width="3" height="2"/>
+      <rect x="3" y="6" width="3" height="2"/><rect x="9" y="6" width="3" height="2"/>
+      <rect x="2" y="8" width="3" height="2"/><rect x="10" y="8" width="3" height="2"/>
+      <rect x="1" y="10" width="3" height="2"/><rect x="11" y="10" width="3" height="2"/>
+      <rect x="0" y="12" width="3" height="2"/><rect x="12" y="12" width="3" height="2"/>
+    </g>
+  </defs>
+</svg>
+</body>
+</html>

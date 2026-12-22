@@ -1,0 +1,234 @@
+/* /cadence/ : two animated comparisons, VLA without and with Cadence.
+   The unanimated state of every scene is its outcome, so reduced motion shows the result. */
+
+.cad .doc { width: min(960px, 100%); }
+.cad .doc-head .tagline { letter-spacing: .14em; }
+
+.doc section.cad-intro { margin-top: 56px; }
+.doc .cad-lead {
+  max-width: 46em;
+  margin: 0 auto;
+  font-size: .95rem;
+  line-height: 1.8;
+  color: var(--ink);
+  text-align: center;
+}
+
+/* Tabs */
+.cad-tabs { display: flex; justify-content: center; gap: 12px; margin-top: 48px; }
+.cad-tabs button {
+  font: inherit;
+  font-size: .78rem;
+  letter-spacing: .22em;
+  text-transform: lowercase;
+  color: var(--dim);
+  background: rgba(0, 0, 0, .7);
+  border: 1px solid rgba(74, 241, 242, .28);
+  border-radius: 0;
+  padding: 11px 20px;
+  padding-right: calc(20px - .22em);
+  cursor: pointer;
+  transition: color .15s, border-color .15s, box-shadow .15s;
+}
+.cad-tabs button:hover { color: var(--glow); }
+.cad-tabs button:focus-visible { outline: 1px dashed var(--glow); outline-offset: 5px; }
+.cad-tabs button[aria-selected="true"] {
+  color: #fff;
+  border-color: var(--glow);
+  text-shadow: 0 0 8px var(--glow-soft);
+  box-shadow: 0 0 18px rgba(74, 241, 242, .22), inset 0 0 16px rgba(74, 241, 242, .08);
+}
+
+/* Panels */
+.doc section.cad-panel { margin-top: 40px; }
+.cad-panel[hidden] { display: none; }
+.doc h2.cad-title {
+  display: block;
+  margin: 0 0 12px;
+  padding: 0;
+  border: 0;
+  font-size: clamp(1.25rem, 3.8vw, 1.8rem);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: .01em;
+  color: #fff;
+  text-align: center;
+  text-shadow: 0 0 12px var(--glow-soft);
+}
+.doc h2.cad-title::before, .doc h2.cad-title::after { content: none; }
+.doc .cad-story { max-width: 40em; margin: 0 auto; text-align: center; color: rgba(201, 251, 251, .82); }
+
+.cad-versus { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 32px; }
+.cad-side {
+  min-width: 0;
+  padding: 16px 18px 20px;
+  background: rgba(0, 0, 0, .62);
+  border: 1px solid rgba(74, 241, 242, .16);
+}
+.cad-side.with { border-color: rgba(74, 241, 242, .6); box-shadow: 0 0 26px rgba(74, 241, 242, .13); }
+.cad-side h3 {
+  margin: 0;
+  font-size: .72rem;
+  font-weight: 500;
+  letter-spacing: .26em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+.cad-side.with h3 { color: var(--glow); text-shadow: 0 0 8px var(--glow-soft); }
+.doc .cad-says { margin-top: 4px; min-height: 6.2em; font-size: .84rem; line-height: 1.65; }
+.doc .cad-num { margin-top: 14px; font-size: .8rem; color: var(--dim); }
+.cad-num b {
+  margin-right: .18em;
+  font-size: 2.5rem;
+  font-weight: 500;
+  line-height: 1;
+  color: rgba(201, 251, 251, .7);
+}
+.with .cad-num b { color: var(--glow); text-shadow: 0 0 14px var(--glow-soft); }
+
+/* One square per recorded run or try */
+.cad-dots { display: grid; grid-template-columns: repeat(20, 1fr); gap: 3px; margin-top: 12px; }
+.cad-dots i, .cad-life i { display: block; background: rgba(74, 241, 242, .11); }
+.cad-dots i { aspect-ratio: 1; }
+.cad-dots i.on, .cad-life i.on { background: var(--glow); box-shadow: 0 0 5px var(--glow-soft); }
+.without .cad-dots i.on, .without .cad-life i.on { background: rgba(201, 251, 251, .75); box-shadow: none; }
+
+.cad-lives { margin-top: 12px; }
+.cad-phases, .cad-life { display: grid; grid-template-columns: 10fr 40fr 40fr 10fr 5fr; column-gap: 3px; }
+.cad-phases { margin-bottom: 5px; font-size: .58rem; letter-spacing: 0; color: var(--dim); white-space: nowrap; }
+.cad-phases span { overflow: hidden; border-top: 1px solid rgba(74, 241, 242, .3); padding-top: 2px; }
+.cad-phases span.fault { border-top-color: var(--red); }
+.cad-life { height: 7px; margin-top: 2px; }
+.cad-life span { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; }
+
+.doc .cad-legend { margin-top: 12px; font-size: .72rem; color: var(--dim); text-align: center; }
+.doc .cad-extra {
+  max-width: 44em;
+  margin: 30px auto 0;
+  padding: 14px 18px;
+  text-align: center;
+  color: var(--ink);
+  border: 1px solid rgba(74, 241, 242, .16);
+  border-width: 1px 0;
+}
+.cad-fine { max-width: 46em; margin: 22px auto 0; font-size: .76rem; line-height: 1.7; color: var(--dim); }
+.cad-fine summary { width: max-content; margin: 0 auto; cursor: pointer; letter-spacing: .18em; text-transform: lowercase; }
+.cad-fine summary:hover { color: var(--glow); }
+.cad-fine p { margin-top: 10px; }
+
+.doc section.cad-end { margin-top: 56px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.doc .cad-source { max-width: 46em; font-size: .72rem; color: var(--dim); }
+
+/* ── Scenes ─────────────────────────────────────────────────────────── */
+.cad-scene { display: block; width: 100%; height: auto; margin: 10px 0 8px; overflow: visible; }
+.cad-scene .table { stroke: rgba(74, 241, 242, .38); stroke-width: 1.5; }
+.cad-scene .cup { fill: rgba(0, 14, 16, .7); stroke: var(--glow); stroke-width: 1.6; stroke-linejoin: round; }
+.cad-scene .cube { fill: #fff; filter: drop-shadow(0 0 4px var(--glow)); }
+.cad-scene .cap { fill: var(--dim); font: 500 8.5px var(--mono); letter-spacing: .16em; text-anchor: middle; text-transform: lowercase; }
+.cad-scene .cap.left { text-anchor: start; }
+.cad-scene .mark { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.cad-scene .mark.ok { stroke: var(--glow); filter: drop-shadow(0 0 4px var(--glow)); }
+.cad-scene .mark.no { stroke: var(--red); filter: drop-shadow(0 0 4px var(--red)); }
+.cad-scene .loop { animation: cad-loop var(--t) linear infinite; }
+.cad-scene .loop * { animation-duration: var(--t); animation-iteration-count: infinite; animation-timing-function: ease-in-out; }
+@keyframes cad-loop { 0% { opacity: 0; } 3%, 95% { opacity: 1; } 100% { opacity: 0; } }
+
+/* Scene 1: hide, shuffle, wait, pick */
+.s1 { --t: 14s; }
+.s1 .cube { transform: translate(90px, 0); animation-name: s1-cube; }
+.s1 .cup-c { transform: translate(-180px, 0); animation-name: s1-c; }
+.without .s1 .cup-a { transform: translate(90px, -46px); animation-name: s1-a-pick; }
+.without .s1 .cup-b { transform: translate(90px, 0); animation-name: s1-b; }
+.with .s1 .cup-a { transform: translate(90px, 0); animation-name: s1-a; }
+.with .s1 .cup-b { transform: translate(90px, -46px); animation-name: s1-b-pick; }
+.s1 .wait { opacity: 0; animation-name: s1-wait; }
+.s1 .wait circle { fill: none; stroke: var(--dim); stroke-width: 1.5; }
+.s1 .wait .hand { stroke: var(--glow); stroke-width: 2; stroke-linecap: round; animation-name: s1-hand; }
+.s1 .mark { animation-name: s1-mark; }
+.s1 .c1 { opacity: 0; animation-name: s1-c1; }
+.s1 .c2 { opacity: 0; animation-name: s1-c2; }
+.s1 .c3 { opacity: 0; animation-name: s1-c3; }
+.s1 .c4 { animation-name: s1-c4; }
+
+@keyframes s1-cube { 0%, 16% { transform: translate(0, 0); } 22% { transform: translate(45px, -8px); } 28%, 100% { transform: translate(90px, 0); } }
+@keyframes s1-b { 0%, 4% { transform: translate(0, -46px); } 12%, 16% { transform: translate(0, 0); } 22% { transform: translate(45px, -8px); } 28%, 100% { transform: translate(90px, 0); } }
+@keyframes s1-b-pick { 0%, 4% { transform: translate(0, -46px); } 12%, 16% { transform: translate(0, 0); } 22% { transform: translate(45px, -8px); } 28%, 75% { transform: translate(90px, 0); } 84%, 100% { transform: translate(90px, -46px); } }
+@keyframes s1-c { 0%, 16% { transform: translate(0, 0); } 22% { transform: translate(-45px, 8px); } 28%, 32% { transform: translate(-90px, 0); } 38% { transform: translate(-135px, -8px); } 44%, 100% { transform: translate(-180px, 0); } }
+@keyframes s1-a { 0%, 32% { transform: translate(0, 0); } 38% { transform: translate(45px, 8px); } 44%, 100% { transform: translate(90px, 0); } }
+@keyframes s1-a-pick { 0%, 32% { transform: translate(0, 0); } 38% { transform: translate(45px, 8px); } 44%, 75% { transform: translate(90px, 0); } 84%, 100% { transform: translate(90px, -46px); } }
+@keyframes s1-wait { 0%, 47% { opacity: 0; } 50%, 69% { opacity: 1; } 72%, 100% { opacity: 0; } }
+@keyframes s1-hand { 0%, 49% { transform: rotate(0deg); } 70%, 100% { transform: rotate(1440deg); } }
+@keyframes s1-mark { 0%, 84% { opacity: 0; } 87%, 100% { opacity: 1; } }
+@keyframes s1-c1 { 0%, 1% { opacity: 0; } 3%, 13% { opacity: 1; } 15%, 100% { opacity: 0; } }
+@keyframes s1-c2 { 0%, 15% { opacity: 0; } 17%, 44% { opacity: 1; } 46%, 100% { opacity: 0; } }
+@keyframes s1-c3 { 0%, 47% { opacity: 0; } 50%, 69% { opacity: 1; } 72%, 100% { opacity: 0; } }
+@keyframes s1-c4 { 0%, 72% { opacity: 0; } 74%, 100% { opacity: 1; } }
+
+/* Scene 2: a healthy lift, a miswired elbow, three more tries */
+.s2 { --t: 16s; }
+.s2 .link { stroke: var(--ink); stroke-width: 5; stroke-linecap: round; }
+.s2 .grip { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.s2 .foot { fill: rgba(74, 241, 242, .38); }
+.s2 .joint { fill: #000; stroke: var(--glow); stroke-width: 2; }
+.s2 .upper { transform-origin: 50px 150px; }
+.s2 .fore { transform-origin: 120px 150px; }
+.s2 .elbow { fill: var(--red); stroke: var(--red); animation-name: s2-elbow; }
+.s2 .ring { fill: none; stroke: var(--red); stroke-width: 2; opacity: 0; transform-origin: 120px 150px; animation-name: s2-ring; }
+.s2 .h1 { opacity: 0; animation-name: s2-h1; }
+.s2 .h2 { fill: var(--red); animation-name: s2-h2; }
+.s2 .m0 { animation-name: s2-m0; }
+.s2 .m1 { animation-name: s2-m1; }
+.s2 .m2 { animation-name: s2-m2; }
+.s2 .m3 { animation-name: s2-m3; }
+.without .s2 .upper { transform: rotate(-42.4deg); animation-name: s2-upper; }
+.without .s2 .fore { transform: rotate(205deg); animation-name: s2-fore; }
+.without .s2 .lift { animation-name: s2-cup; }
+.with .s2 .upper { transform: rotate(-40.8deg); animation-name: s2-upper-fix; }
+.with .s2 .fore { transform: rotate(24deg); animation-name: s2-fore-fix; }
+.with .s2 .lift { transform: translate(0, -34px); animation-name: s2-cup-fix; }
+
+@keyframes s2-upper {
+  0%, 3% { transform: rotate(-80deg); } 9% { transform: rotate(-42.4deg); } 14% { transform: rotate(-40.8deg); } 18% { transform: rotate(-42.4deg); }
+  22%, 30% { transform: rotate(-80deg); } 36%, 40% { transform: rotate(-42.4deg); } 44% { transform: rotate(-80deg); }
+  50%, 59% { transform: rotate(-42.4deg); } 63% { transform: rotate(-80deg); } 69%, 78% { transform: rotate(-42.4deg); } 82%, 100% { transform: rotate(-80deg); }
+}
+@keyframes s2-upper-fix {
+  0%, 3% { transform: rotate(-80deg); } 9% { transform: rotate(-42.4deg); } 14% { transform: rotate(-40.8deg); } 18% { transform: rotate(-42.4deg); }
+  22%, 30% { transform: rotate(-80deg); } 36%, 40% { transform: rotate(-42.4deg); } 44% { transform: rotate(-80deg); }
+  50% { transform: rotate(-42.4deg); } 55% { transform: rotate(-40.8deg); } 59% { transform: rotate(-42.4deg); } 63% { transform: rotate(-80deg); }
+  69% { transform: rotate(-42.4deg); } 74% { transform: rotate(-40.8deg); } 78% { transform: rotate(-42.4deg); } 82%, 100% { transform: rotate(-80deg); }
+}
+@keyframes s2-fore {
+  0%, 3% { transform: rotate(130deg); } 9% { transform: rotate(55deg); } 14% { transform: rotate(24deg); } 18% { transform: rotate(55deg); }
+  22%, 30% { transform: rotate(130deg); } 36%, 40% { transform: rotate(205deg); } 44% { transform: rotate(130deg); }
+  50%, 59% { transform: rotate(205deg); } 63% { transform: rotate(130deg); } 69%, 78% { transform: rotate(205deg); } 82%, 100% { transform: rotate(130deg); }
+}
+@keyframes s2-fore-fix {
+  0%, 3% { transform: rotate(130deg); } 9% { transform: rotate(55deg); } 14% { transform: rotate(24deg); } 18% { transform: rotate(55deg); }
+  22%, 30% { transform: rotate(130deg); } 36%, 40% { transform: rotate(205deg); } 44% { transform: rotate(130deg); }
+  50% { transform: rotate(55deg); } 55% { transform: rotate(24deg); } 59% { transform: rotate(55deg); } 63% { transform: rotate(130deg); }
+  69% { transform: rotate(55deg); } 74% { transform: rotate(24deg); } 78% { transform: rotate(55deg); } 82%, 100% { transform: rotate(130deg); }
+}
+@keyframes s2-cup { 0%, 9% { transform: translate(0, 0); } 14% { transform: translate(0, -34px); } 18%, 100% { transform: translate(0, 0); } }
+@keyframes s2-cup-fix {
+  0%, 9% { transform: translate(0, 0); } 14% { transform: translate(0, -34px); } 18%, 50% { transform: translate(0, 0); }
+  55% { transform: translate(0, -34px); } 59%, 69% { transform: translate(0, 0); } 74% { transform: translate(0, -34px); } 78%, 100% { transform: translate(0, 0); }
+}
+@keyframes s2-elbow { 0%, 23% { fill: #000; stroke: var(--glow); } 25%, 100% { fill: var(--red); stroke: var(--red); } }
+@keyframes s2-ring { 0%, 23% { opacity: 0; transform: scale(1); } 24% { opacity: .9; transform: scale(1); } 30%, 100% { opacity: 0; transform: scale(3.6); } }
+@keyframes s2-h1 { 0%, 1% { opacity: 0; } 3%, 21% { opacity: 1; } 23%, 100% { opacity: 0; } }
+@keyframes s2-h2 { 0%, 23% { opacity: 0; } 25%, 100% { opacity: 1; } }
+@keyframes s2-m0 { 0%, 13% { opacity: 0; } 15%, 100% { opacity: 1; } }
+@keyframes s2-m1 { 0%, 37% { opacity: 0; } 39%, 100% { opacity: 1; } }
+@keyframes s2-m2 { 0%, 53% { opacity: 0; } 55%, 100% { opacity: 1; } }
+@keyframes s2-m3 { 0%, 72% { opacity: 0; } 74%, 100% { opacity: 1; } }
+
+@media (max-width: 700px) {
+  .cad-versus { grid-template-columns: 1fr; }
+  .doc .cad-says { min-height: 0; }
+  .cad-tabs button { padding: 10px 14px; padding-right: calc(14px - .22em); }
+}
+@media print {
+  .cad-tabs { display: none; }
+  .cad-panel[hidden] { display: block; }
+}
