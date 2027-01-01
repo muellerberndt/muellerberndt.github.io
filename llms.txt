@@ -127,6 +127,7 @@ OPH and [Cadence Neural Networks](https://cadence.floatingpragma.ai/) are the tw
 - [If reality is a fixed point, is everything predestined?](https://floatingpragma.ai/faq/is-everything-predestined/)
 - [Why does the traveling twin come home younger?](https://floatingpragma.ai/faq/twin-paradox/)
 - [Is anything ever truly forgotten?](https://floatingpragma.ai/faq/is-anything-ever-truly-forgotten/)
+- [Is spacetime a container that we live in?](https://floatingpragma.ai/faq/is-spacetime-a-container/)
 - [What is space?](https://floatingpragma.ai/faq/what-is-space/)
 - [Why does space have three dimensions?](https://floatingpragma.ai/faq/why-does-space-have-three-dimensions/)
 - [If space isn't a container, where is everything happening?](https://floatingpragma.ai/faq/where-is-everything-happening/)

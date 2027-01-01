@@ -2,7 +2,7 @@
 
 OPH proposes that the Universe is what its observers agree on, and builds that idea as a program you can run.
 
-230 questions about reality, answered by OPH (Observer Patch Holography). Web page: https://floatingpragma.ai/faq/. Every answer has its own link (the page URL plus #id) and points to the chapter of the free book Reverse Engineering Reality (https://oph-book.floatingpragma.ai/) that explains it in full.
+231 questions about reality, answered by OPH (Observer Patch Holography). Web page: https://floatingpragma.ai/faq/. Every answer has its own link (the page URL plus #id) and points to the chapter of the free book Reverse Engineering Reality (https://oph-book.floatingpragma.ai/) that explains it in full.
 
 [AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/)
 
@@ -793,6 +793,16 @@ Link: https://floatingpragma.ai/faq/#is-anything-ever-truly-forgotten. Read more
 
 ## Space and light
 
+### Is spacetime a container that we live in?
+
+No, in the same way that nobody lives inside a family tree. People come first, and the tree is how they write down who descends from whom. We usually picture spacetime as a house that would stand there empty, with observers as its tenants. Yet nobody has ever measured the house. Every measurement is a record somebody holds: a clock reading, an echo that came back, a note from a neighbour. OPH starts from records alone, as a program you can run. It holds cells, their neighbours and their notebooks, with no map, no distances and no clock for everybody. When observers compare notebooks, they find the same order of cause and effect, and spacetime is how they describe it. Where certain conditions hold, theorems lead from such records to three directions of space and to gravity as Einstein described it. In the published runs a curved spacetime fits the order, and so do other shapes. Finding the ruler and clock that pick ours is work in progress.
+
+See also: What is spacetime? (https://floatingpragma.ai/faq/#what-is-spacetime), If space isn't a container, where is everything happening? (https://floatingpragma.ai/faq/#where-is-everything-happening), Why does the universe need observers? Wouldn't it run just fine without them? (https://floatingpragma.ai/faq/#why-does-the-universe-need-observers)
+
+Sources: [The repair law: what the program contains](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/level_indexed_repair/SPEC.md); [The executable model: the order observers share (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf); [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
+
+Link: https://floatingpragma.ai/faq/#is-spacetime-a-container. Read more: [Chapter 12: Why Is the World Made of Relations and Not of Things?](https://oph-book.floatingpragma.ai/chapter/chapter-12), [Appendix A: Eighteen Questions](https://oph-book.floatingpragma.ai/chapter/appendix-a), [Chapter 17: Why Is There a Speed Limit?](https://oph-book.floatingpragma.ai/chapter/chapter-17).
+
 ### What is space?
 
 Space is the view each observer reconstructs from its records, as a navigator in fog judges distance by echoes. The records sit on a two-dimensional holographic screen. Where every cell passes its records on at each step, an observer first holds a record after exactly as many steps as contacts separate it from the source, a theorem checked in Lean. On the repair law a record travels one contact per payment, and news ends where the payments end. An observer's part of the screen is its history, a quantum field in two space dimensions and time, and two readings of that field supply a third direction. So the observer reads a ball around itself, growing by one ring of reports per step. With a ruler and a clock and no matter, the ball is the static patch of de Sitter space, with the screen as its horizon. On the repair law both are work in progress, and the order of events fits a curved 3+1D spacetime among other shapes.
@@ -949,7 +959,7 @@ Link: https://floatingpragma.ai/faq/#what-is-the-holographic-principle. Read mor
 
 Two hikers with different maps agree where their maps overlap. Spacetime is that kind of account, which observers reconstruct from their records. The usual picture makes it a stage that exists first, yet no instrument reads a stage. Who read whose record is one order of cause and effect for all observers, and counting its events measures four-volume. Each observer reads its own part of a holographic screen, a two-dimensional surface whose records describe the three-dimensional world. That part is its history, a quantum field in two directions of space and one of time. From it the observer reconstructs a ball of space that grows out of its own frame as its clock ticks. In the vacuum case, with a ruler and a clock and no matter, the ball is the static patch of de Sitter space with the screen as its horizon, a theorem and one comparison among others. What a ball holds must fit on its boundary, so the shared spacetime has gravity.
 
-See also: What is space? (https://floatingpragma.ai/faq/#what-is-space), What is time? (https://floatingpragma.ai/faq/#what-is-time), How can continuous space and smooth motion emerge from discrete records? (https://floatingpragma.ai/faq/#continuum-from-discrete), How can two different descriptions of nature both be right? (https://floatingpragma.ai/faq/#how-can-two-descriptions-both-be-right), What is special relativity, and where does it come from? (https://floatingpragma.ai/faq/#what-is-special-relativity)
+See also: Is spacetime a container that we live in? (https://floatingpragma.ai/faq/#is-spacetime-a-container), What is space? (https://floatingpragma.ai/faq/#what-is-space), What is time? (https://floatingpragma.ai/faq/#what-is-time), How can continuous space and smooth motion emerge from discrete records? (https://floatingpragma.ai/faq/#continuum-from-discrete), How can two different descriptions of nature both be right? (https://floatingpragma.ai/faq/#how-can-two-descriptions-both-be-right), What is special relativity, and where does it come from? (https://floatingpragma.ai/faq/#what-is-special-relativity)
 
 Sources: [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency (PDF)](https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf); [The repair law: the causal order observers share](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/level_indexed_repair/SPEC.md#observer-notebooks-and-agreement)
 
